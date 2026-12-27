@@ -71,3 +71,14 @@
 [2026-12-27 15:59:27] [INFO] [acc_2] Opera VPN ready (EU) on :18083 -> IP 77.111.247.27
 [2026-12-27 15:59:31] [INFO] [acc_2] Performing initial login (up to 2 min timeout)...
 [2026-12-27 16:01:16] [INFO] === Deep Grind v1.6 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 16:01:24] [INFO] Launched real Google Chrome (/usr/bin/google-chrome-stable, headless=False).
+[2026-12-27 16:01:27] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-27 16:01:30] [INFO] [acc_3] Opera VPN ready (EU) on :18084 -> IP 77.111.247.42
+[2026-12-27 16:01:34] [INFO] [acc_3] Starting native Chrome login (CDP=:26413, proxy=http://127.0.0.1:18084)...
+[2026-12-27 16:01:35] [INFO] [acc_3] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
+[2026-12-27 16:01:42] [INFO] [acc_3] Native login stage: SSO_WAIT_INPUTS (tsLen=-)
+[2026-12-27 16:01:43] [INFO] [acc_3] Native login stage: SSO_FORM (tsLen=0)
+[2026-12-27 16:02:50] [WARN] [acc_3] Retrying native Chrome login (attempt 2/2)...
+[2026-12-27 16:02:50] [INFO] [acc_3] Starting native Chrome login (CDP=:26413, proxy=http://127.0.0.1:18084)...
+[2026-12-27 16:02:51] [INFO] [acc_3] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
+[2026-12-27 16:02:52] [INFO] [acc_3] Native login stage: SSO_FORM (tsLen=0)
