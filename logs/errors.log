@@ -118,3 +118,6 @@ Please use the Async API instead.
 Call log:
   - navigating to "https://senkuro.com/", waiting until "domcontentloaded"
 
+[2026-12-27 17:11:35] [ERROR] [acc_4] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+[2026-12-27 17:11:35] [WARN] [acc_4] Rotating to fresh Opera VPN IP for attempt 2/2...
