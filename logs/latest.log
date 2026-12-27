@@ -114,3 +114,4 @@
 [2026-12-27 16:12:45] [INFO] [acc_8] Native login: SENKURO_WAIT|ts=-|u=-|p=-|
 [2026-12-27 16:12:46] [INFO] [acc_8] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
 [2026-12-27 16:12:48] [INFO] [acc_8] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
+[2026-12-27 16:14:04] [ERROR] [acc_8] Login failed after native Chrome attempts.
