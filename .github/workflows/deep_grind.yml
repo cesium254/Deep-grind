@@ -1,0 +1,107 @@
+name: Deep Grind Automation
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    # Watchdog every 30 minutes: restarts automatically if GitHub abruptly interrupts a runner
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: deep-grind-farm
+  # Immediately stop old version when a new version is pushed to main; never interrupt on cron/relay
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+
+jobs:
+  farm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 270
+    steps:
+      - name: Notify Telegram on new version push
+        if: github.event_name == 'push' && secrets.TELEGRAM_BOT_KEY != '' && secrets.TELEGRAM_USER_ID != ''
+        env:
+          TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
+          TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
+            -d "chat_id=${TELEGRAM_USER_ID}" \
+            --data-urlencode "text=🔄 Получена новая версия Deep Grind — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies & Chromium
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Download Opera Proxy
+        run: |
+          curl -sSL "https://github.com/Snawoot/opera-proxy/releases/latest/download/opera-proxy.linux-amd64" -o opera-proxy
+          chmod +x opera-proxy
+          ./opera-proxy -version || true
+
+      - name: Checkout or initialize db branch
+        run: |
+          git config --global user.name "deep-grind-bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin db >/dev/null 2>&1; then
+            git clone --branch db --single-branch "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state_db
+          else
+            mkdir -p state_db
+            cd state_db
+            git init
+            git checkout --orphan db
+            git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            echo '{"version":"1.2","paused":false}' > state.json
+            git add state.json
+            git commit -m "db: initialize state branch"
+            git push -u origin db
+          fi
+
+      - name: Run Deep Grind v1.2
+        env:
+          TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
+          TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
+          PASS_FOR_ACC: ${{ secrets.PASS_FOR_ACC }}
+          STATE_DIR: state_db
+          EVENT_NAME: ${{ github.event_name }}
+        run: python3 main.py
+
+      - name: Final DB & Logs Flush
+        if: always()
+        run: |
+          cd state_db
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "db: final session flush"
+            git push origin db || (git pull --rebase origin db && git push origin db)
+          fi
+
+      - name: Trigger Next Session Relay
+        if: always() && !cancelled() && secrets.GH_PAT != ''
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          PAUSED=$(python3 -c "import json; print(json.load(open('state_db/state.json')).get('paused', False))" 2>/dev/null || echo "False")
+          if [ "$PAUSED" = "True" ]; then
+            echo "Farm is paused due to outage. Skipping relay trigger."
+            exit 0
+          fi
+          curl -sS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_PAT}" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/deep_grind.yml/dispatches" \
+            -d '{"ref":"main"}'
