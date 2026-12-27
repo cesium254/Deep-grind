@@ -1,11 +1,11 @@
 {
   "version": "2.4",
-  "updated_at": "2026-12-27 19:46:22",
+  "updated_at": "2026-12-27 19:48:01",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:17",
+          "ts": "2026-12-27 19:47:58",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -27,7 +27,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:09",
+          "ts": "2026-12-27 19:47:50",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -36,7 +36,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:46",
+          "ts": "2026-12-27 19:47:25",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -122,7 +122,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:13",
+          "ts": "2026-12-27 19:47:54",
           "ok": true,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -133,7 +133,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:09",
+        "ts": "2026-12-27 19:47:50",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -156,7 +156,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:22",
+          "ts": "2026-12-27 19:47:59",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -178,7 +178,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:12",
+          "ts": "2026-12-27 19:47:51",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -187,7 +187,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:49",
+          "ts": "2026-12-27 19:47:25",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -273,7 +273,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:17",
+          "ts": "2026-12-27 19:47:56",
           "ok": true,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -284,7 +284,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:12",
+        "ts": "2026-12-27 19:47:51",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -307,7 +307,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:21",
+          "ts": "2026-12-27 19:48:00",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -329,7 +329,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:13",
+          "ts": "2026-12-27 19:47:50",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -338,7 +338,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:49",
+          "ts": "2026-12-27 19:47:26",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -424,7 +424,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:17",
+          "ts": "2026-12-27 19:47:55",
           "ok": true,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -435,7 +435,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:13",
+        "ts": "2026-12-27 19:47:50",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -458,7 +458,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:19",
+          "ts": "2026-12-27 19:48:00",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -480,7 +480,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:10",
+          "ts": "2026-12-27 19:47:52",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -489,7 +489,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:45",
+          "ts": "2026-12-27 19:47:27",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -575,7 +575,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:14",
+          "ts": "2026-12-27 19:47:56",
           "ok": true,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -586,7 +586,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:10",
+        "ts": "2026-12-27 19:47:52",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -609,7 +609,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:18",
+          "ts": "2026-12-27 19:47:59",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -631,7 +631,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:10",
+          "ts": "2026-12-27 19:47:49",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -640,7 +640,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:45",
+          "ts": "2026-12-27 19:47:24",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -726,7 +726,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:14",
+          "ts": "2026-12-27 19:47:54",
           "ok": true,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -737,7 +737,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:10",
+        "ts": "2026-12-27 19:47:49",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -760,7 +760,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:20",
+          "ts": "2026-12-27 19:47:58",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -782,7 +782,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:11",
+          "ts": "2026-12-27 19:47:50",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -791,7 +791,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:47",
+          "ts": "2026-12-27 19:47:25",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -877,7 +877,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:15",
+          "ts": "2026-12-27 19:47:54",
           "ok": true,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -888,7 +888,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:11",
+        "ts": "2026-12-27 19:47:50",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -911,7 +911,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:19",
+          "ts": "2026-12-27 19:47:57",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -933,7 +933,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:11",
+          "ts": "2026-12-27 19:47:48",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -942,7 +942,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:46",
+          "ts": "2026-12-27 19:47:24",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1028,7 +1028,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:15",
+          "ts": "2026-12-27 19:47:52",
           "ok": true,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -1039,7 +1039,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:11",
+        "ts": "2026-12-27 19:47:48",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
@@ -1062,7 +1062,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:46:22",
+          "ts": "2026-12-27 19:48:01",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1084,7 +1084,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:46:14",
+          "ts": "2026-12-27 19:47:53",
           "ok": false,
           "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
@@ -1093,7 +1093,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:45:48",
+          "ts": "2026-12-27 19:47:29",
           "ok": false,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1179,7 +1179,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:46:19",
+          "ts": "2026-12-27 19:47:57",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
@@ -1190,7 +1190,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:46:14",
+        "ts": "2026-12-27 19:47:53",
         "step": "bookmarks",
         "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
