@@ -1,0 +1,114 @@
+{
+  "version": "2.3",
+  "updated_at": "2026-12-27 19:21:23",
+  "accounts": {
+    "acc_4": {
+      "steps": {
+        "profile_sync": {
+          "ts": "2026-12-27 19:21:20",
+          "ok": true,
+          "url": "https://senkuro.com/users/longer",
+          "detail": {
+            "slug": "longer",
+            "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
+            "level": 0,
+            "coins": 64,
+            "cards_total": 0,
+            "cards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
+            },
+            "viewer_errs": []
+          }
+        }
+      },
+      "last_error": null
+    },
+    "acc_3": {
+      "steps": {
+        "profile_sync": {
+          "ts": "2026-12-27 19:21:22",
+          "ok": true,
+          "url": "https://senkuro.com/users/vortex",
+          "detail": {
+            "slug": "vortex",
+            "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
+            "level": 0,
+            "coins": 64,
+            "cards_total": 0,
+            "cards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
+            },
+            "viewer_errs": []
+          }
+        }
+      },
+      "last_error": null
+    },
+    "acc_2": {
+      "steps": {
+        "profile_sync": {
+          "ts": "2026-12-27 19:21:22",
+          "ok": true,
+          "url": "https://senkuro.com/users/sadly",
+          "detail": {
+            "slug": "sadly",
+            "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
+            "level": 0,
+            "coins": 64,
+            "cards_total": 0,
+            "cards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
+            },
+            "viewer_errs": []
+          }
+        }
+      },
+      "last_error": null
+    },
+    "acc_1": {
+      "steps": {
+        "profile_sync": {
+          "ts": "2026-12-27 19:21:23",
+          "ok": true,
+          "url": "https://senkuro.com/users/veter",
+          "detail": {
+            "slug": "veter",
+            "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
+            "level": 0,
+            "coins": 74,
+            "cards_total": 0,
+            "cards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
+            },
+            "viewer_errs": []
+          }
+        }
+      },
+      "last_error": null
+    }
+  }
+}
