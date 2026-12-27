@@ -1,18 +1,18 @@
 {
   "version": "2.6",
-  "updated_at": "2026-12-27 20:21:17",
+  "updated_at": "2026-12-27 20:22:14",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:24",
+          "ts": "2026-12-27 20:22:07",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -128,9 +128,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:16",
+          "ts": "2026-12-27 20:22:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -138,110 +138,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:05",
-          "ok": false,
-          "url": "https://senkuro.com/users/longer",
+          "ts": "2026-12-27 20:22:03",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Долгий",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 131,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 248,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 582,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 679,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 788,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1221,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1261,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1301,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1349,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 937,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 916,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 959,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Долгий 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -390,25 +296,25 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
-        "last_ip": "77.111.246.14",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:25",
+          "ts": "2026-12-27 20:22:14",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -524,9 +430,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:17",
+          "ts": "2026-12-27 20:22:11",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -534,110 +440,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:06",
-          "ok": false,
-          "url": "https://senkuro.com/users/vortex",
+          "ts": "2026-12-27 20:22:09",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Ворлак",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 83,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 200,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 534,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 631,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 740,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1173,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1213,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1253,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1301,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 889,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 868,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 911,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Ворлак 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -786,10 +598,10 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
         "last_ip": "77.111.244.209",
         "session_ok": true
       }
@@ -797,14 +609,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:25",
+          "ts": "2026-12-27 20:22:14",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -920,9 +732,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:18",
+          "ts": "2026-12-27 20:22:11",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -930,110 +742,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:07",
-          "ok": false,
-          "url": "https://senkuro.com/users/sadly",
+          "ts": "2026-12-27 20:22:10",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Скучаю",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 46,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 163,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 497,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 594,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 703,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1136,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1176,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1216,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1264,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 852,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 831,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 874,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 Скучаю 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -1182,10 +900,10 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
         "last_ip": "77.111.244.210",
         "session_ok": true
       }
@@ -1193,14 +911,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:26",
+          "ts": "2026-12-27 20:22:10",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 136,
+            "coins": 153,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1316,9 +1034,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:16",
+          "ts": "2026-12-27 20:22:07",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1326,110 +1044,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:04",
-          "ok": false,
-          "url": "https://senkuro.com/users/veter",
+          "ts": "2026-12-27 20:22:06",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Veter",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 20,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 137,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 454,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 551,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 660,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1075,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1115,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1155,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1203,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 791,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 770,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 814,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 7 7 7 Veter 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги "
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -1578,10 +1202,10 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 136,
+        "coins": 153,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
         "last_ip": "77.111.244.37",
         "session_ok": true
       }
@@ -1589,14 +1213,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:24",
+          "ts": "2026-12-27 20:22:14",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1712,9 +1336,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:18",
+          "ts": "2026-12-27 20:22:11",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1722,110 +1346,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:07",
-          "ok": false,
-          "url": "https://senkuro.com/users/sunni",
+          "ts": "2026-12-27 20:22:10",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Под солнцем",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 163,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 280,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 614,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 711,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 820,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1253,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1293,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1333,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1381,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 969,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 948,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 991,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Под солнцем 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека "
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -1974,25 +1504,25 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
-        "last_ip": "77.111.246.17",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:24",
+          "ts": "2026-12-27 20:22:06",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2108,9 +1638,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:14",
+          "ts": "2026-12-27 20:22:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2118,110 +1648,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:03",
-          "ok": false,
-          "url": "https://senkuro.com/users/forge99",
+          "ts": "2026-12-27 20:22:02",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Пекарь",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 43,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 160,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 494,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 591,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 700,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1133,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1173,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1213,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1261,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 849,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 828,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 871,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Пекарь 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -2370,25 +1806,25 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
-        "last_ip": "77.111.246.26",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:25",
+          "ts": "2026-12-27 20:22:11",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2504,9 +1940,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:19",
+          "ts": "2026-12-27 20:22:08",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2514,110 +1950,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:08",
-          "ok": false,
-          "url": "https://senkuro.com/users/macler",
+          "ts": "2026-12-27 20:22:07",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Lecler",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 20,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 137,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 454,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 551,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 660,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1075,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1115,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1155,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1203,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 791,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 770,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 814,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Lecler 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека манги"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -2766,25 +2108,25 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
-        "last_ip": "77.111.246.27",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
+        "last_ip": "77.111.246.18",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:20:27",
+          "ts": "2026-12-27 20:22:01",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 126,
+            "coins": 143,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2900,9 +2242,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:15:19",
+          "ts": "2026-12-27 20:21:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2910,110 +2252,16 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:15:08",
-          "ok": false,
-          "url": "https://senkuro.com/users/natervibe",
+          "ts": "2026-12-27 20:21:57",
+          "ok": true,
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "error": "Locator.inner_text: Timeout 3000ms exceeded.\nCall log:\n  - waiting for locator(\"[role='dialog'], main\").first\n",
-            "dom": {
-              "title": "Живность",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Редактировать профиль",
-                "more options",
-                "Открыть задания",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 83,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 200,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 534,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 631,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 740,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1173,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1213,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1253,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1301,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                },
-                {
-                  "t": "Все карточки",
-                  "x": 889,
-                  "y": 682,
-                  "w": 135,
-                  "h": 36
-                },
-                {
-                  "t": "Все достижения",
-                  "x": 868,
-                  "y": 764,
-                  "w": 156,
-                  "h": 36
-                },
-                {
-                  "t": "Вся манга",
-                  "x": 911,
-                  "y": 934,
-                  "w": 112,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 5 5 5 Живность 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 4 Все достижения Библиотека ман"
-            }
+            "active_executed": [
+              "share_titles",
+              "like_comments",
+              "subscribe_team",
+              "contest_votes"
+            ]
           }
         },
         "farm_drop": {
@@ -3162,11 +2410,11 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 126,
+        "coins": 143,
         "cards_total": 0,
-        "drops_today": 0,
-        "quests_checked_date": "",
-        "last_ip": "77.111.246.21",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-27",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     }
