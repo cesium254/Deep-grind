@@ -450,3 +450,16 @@
 [2026-12-27 16:59:37] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=True|load=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
 [2026-12-27 16:59:41] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=False|load=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
 [2026-12-27 17:01:33] [INFO] === Deep Grind v2.0 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 17:01:45] [INFO] Launched real Google Chrome (/usr/bin/google-chrome-stable, headless=False).
+[2026-12-27 17:01:48] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-27 17:02:11] [INFO] [acc_8] Opera VPN ready (EU #3) on :18089 -> IP 77.111.244.209
+[2026-12-27 17:02:20] [INFO] [acc_8] Starting Camoufox anti-detect Firefox login v2.0 (proxy=http://127.0.0.1:18089)...
+[2026-12-27 17:02:20] [ERROR] [acc_8] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+[2026-12-27 17:02:20] [WARN] [acc_8] Rotating to fresh Opera VPN IP for attempt 2/2...
+[2026-12-27 17:02:48] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.126
+[2026-12-27 17:02:48] [INFO] [acc_8] Starting Camoufox anti-detect Firefox login v2.0 (proxy=http://127.0.0.1:18089)...
+[2026-12-27 17:02:48] [ERROR] [acc_8] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+[2026-12-27 17:02:48] [ERROR] [acc_8] Login failed after native Chrome attempts. Diag: CAMOUFOX_EXC|It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
