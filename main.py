@@ -177,24 +177,33 @@ def _handle_site_error(state: dict, err_text: str):
 def _run_parallel_worker(acc: dict, proxy_pool: OperaProxyPool, state: dict, sessions: dict, is_sunday: bool, diag_tracker: dict):
     """Runs a single account cycle in its own Playwright browser thread with its dedicated unique Opera VPN IP."""
     proxy_url = proxy_pool.ensure_proxy(acc["key"], acc["index"])
-    with sync_playwright() as p:
-        browser = _launch_browser(p)
-        try:
-            run_account_cycle(
-                browser=browser,
-                acc=acc,
-                proxy_url=proxy_url,
-                state=state,
-                sessions=sessions,
-                is_sunday=is_sunday,
-                proxy_pool=proxy_pool,
-                diag_tracker=diag_tracker,
-            )
-        finally:
+    for attempt in range(1, 3):
+        with sync_playwright() as p:
+            browser = _launch_browser(p)
             try:
-                browser.close()
-            except Exception:
-                pass
+                run_account_cycle(
+                    browser=browser,
+                    acc=acc,
+                    proxy_url=proxy_url,
+                    state=state,
+                    sessions=sessions,
+                    is_sunday=is_sunday,
+                    proxy_pool=proxy_pool,
+                    diag_tracker=diag_tracker,
+                )
+                return
+            except Exception as e:
+                err_s = str(e)
+                if attempt == 1 and any(k in err_s for k in ("ERR_TUNNEL_CONNECTION_FAILED", "ERR_PROXY_CONNECTION_FAILED", "ERR_CONNECTION_RESET")):
+                    log(f"[{acc['key']}] Proxy tunnel dropped ({err_s[:90]}); rotating Opera VPN IP and retrying...", "WARN")
+                    proxy_url = proxy_pool.rotate_proxy(acc["key"], acc["index"])
+                    continue
+                raise
+            finally:
+                try:
+                    browser.close()
+                except Exception:
+                    pass
 
 
 def _bootstrap_missing_sessions(accounts: list[dict], proxy_pool: OperaProxyPool, sessions: dict, diag_tracker: dict, start_ts: float):
@@ -286,9 +295,14 @@ def main():
             is_sunday = _is_sunday_mode(state, now)
             log(f"Phase 2 (Parallel work, workers={PARALLEL_WORKERS}, sunday={is_sunday}): {[a['key'] for a in due_accounts]}")
 
-            # Pre-allocate guaranteed unique Opera VPN IPs in deterministic order 1->8 before launching threads
-            for acc in due_accounts:
-                proxy_pool.ensure_proxy(acc["key"], acc["index"])
+            # Pre-allocate guaranteed unique Opera VPN IPs in parallel (thread-safe collision lock) for fast startup
+            with ThreadPoolExecutor(max_workers=len(due_accounts)) as pre_exec:
+                pre_futs = [pre_exec.submit(proxy_pool.ensure_proxy, acc["key"], acc["index"]) for acc in due_accounts]
+                for pf in pre_futs:
+                    try:
+                        pf.result()
+                    except Exception as e:
+                        log(f"Proxy pre-alloc warning: {e}", "WARN")
 
             with ThreadPoolExecutor(max_workers=min(PARALLEL_WORKERS, len(due_accounts))) as executor:
                 future_map = {

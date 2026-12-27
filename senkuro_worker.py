@@ -443,9 +443,23 @@ def classify_quests(modal_text: str) -> dict[str, bool]:
     return flags
 
 
-def _create_context(browser: Browser, proxy_url: str | None, stored_state: dict | None) -> BrowserContext:
+_ACCOUNT_FINGERPRINTS = [
+    {"viewport": {"width": 1280, "height": 800}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1366, "height": 768}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1440, "height": 900}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1536, "height": 864}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1600, "height": 900}, "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1360, "height": 768}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1280, "height": 900}, "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+    {"viewport": {"width": 1440, "height": 810}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.6723.92 Safari/537.36"},
+]
+
+
+def _create_context(browser: Browser, proxy_url: str | None, stored_state: dict | None, acc_index: int = 1) -> BrowserContext:
+    fp = _ACCOUNT_FINGERPRINTS[(max(1, int(acc_index)) - 1) % len(_ACCOUNT_FINGERPRINTS)]
     kwargs: dict = {
-        "viewport": {"width": 1280, "height": 900},
+        "viewport": fp["viewport"],
+        "user_agent": fp["ua"],
         "locale": "ru-RU",
         "timezone_id": "Europe/Kyiv",
     }
@@ -453,7 +467,9 @@ def _create_context(browser: Browser, proxy_url: str | None, stored_state: dict 
         kwargs["proxy"] = {"server": proxy_url}
     if stored_state:
         kwargs["storage_state"] = stored_state
-    return browser.new_context(**kwargs)
+    ctx = browser.new_context(**kwargs)
+    ctx.add_init_script("Object.defineProperty(navigator, 'webdriver', { get: () => undefined });")
+    return ctx
 
 
 def _dismiss_age_gate(page: Page):
@@ -496,58 +512,38 @@ def _is_logged_in(page: Page) -> bool:
 
 def _open_profile_menu(page: Page, acc_key: str) -> bool:
     """
-    Opens the top-right user profile dropdown so 'Задания' / 'Активировать промокод' are visible.
-    Tries explicit selectors first, then top-right header bounding-box heuristic.
+    Opens the top-right user profile dropdown (.nav-avatar) so 'Задания' / 'Активировать промокод' are visible.
+    Never clicks Уведомление / Сообщения / Закладки.
     """
     if page.locator("text=Задания").first.is_visible(timeout=600):
         return True
 
-    selectors = [
-        "header [class*='avatar' i]",
-        "header button:has(img)",
-        "header img[alt]",
-        "header [class*='user' i]",
-        "header [class*='profile' i]",
+    # 1. Exact verified live class from Senkuro header DOM: .nav-avatar
+    avatar_selectors = [
+        "header .nav-avatar",
+        ".nav-avatar",
+        "header [class*='nav-avatar' i]",
         "[data-testid='user-menu']",
     ]
-    for sel in selectors:
+    for sel in avatar_selectors:
         try:
-            el = page.locator(sel).last
-            if el.is_visible(timeout=900):
+            el = page.locator(sel).first
+            if el.is_visible(timeout=1500):
                 el.click()
-                _human_pause(0.7, 1.2)
-                if page.locator("text=Задания").first.is_visible(timeout=1800):
+                _human_pause(0.9, 1.5)
+                if page.locator("text=Задания").first.is_visible(timeout=2500):
                     return True
+                # Some builds require real mouse click at the center of .nav-avatar
+                box = el.bounding_box()
+                if box and box["width"] > 0:
+                    page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+                    _human_pause(0.9, 1.5)
+                    if page.locator("text=Задания").first.is_visible(timeout=2500):
+                        return True
+                # Stop immediately after clicking .nav-avatar so we capture its exact dropdown DOM
+                break
         except Exception:
             continue
-
-    # Bounding-box heuristic: click rightmost small clickable control in header (avatar button)
-    try:
-        candidates = page.evaluate(
-            """() => {
-                const vw = window.innerWidth || 1280;
-                const els = Array.from(document.querySelectorAll('header button, header a, header [role="button"], nav button'));
-                const hits = [];
-                for (let i = 0; i < els.length; i++) {
-                    const el = els[i];
-                    const r = el.getBoundingClientRect();
-                    const txt = (el.innerText || '').trim();
-                    if (r.width >= 24 && r.width <= 160 && r.height >= 24 && r.height <= 70 && r.top >= 0 && r.top < 80 && r.right > vw - 220) {
-                        if (txt === 'Войти' || txt === 'Вход') continue;
-                        hits.push({ x: r.left + r.width / 2, y: r.top + r.height / 2, right: r.right });
-                    }
-                }
-                hits.sort((a, b) => b.right - a.right);
-                return hits.slice(0, 3);
-            }"""
-        )
-        for pt in candidates or []:
-            page.mouse.click(pt["x"], pt["y"])
-            _human_pause(0.7, 1.2)
-            if page.locator("text=Задания").first.is_visible(timeout=1800):
-                return True
-    except Exception as e:
-        log(f"[{acc_key}] Header menu fallback warning: {e}", "WARN")
 
     trace_event(acc_key, "open_profile_menu", False, page.url, _dom_snapshot(page))
     return False
@@ -684,7 +680,7 @@ def _check_title_valid(page: Page, slug: str, state: dict) -> bool:
         return False
 
 
-def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, min_count: int = 3):
+def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, min_count: int = 5):
     slug = rec.get("slug")
     if not slug:
         return
@@ -707,8 +703,9 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
             "els => [...new Set(els.map(e => e.getAttribute('href')))].slice(0, 25)",
         )
         added = len(existing_slugs)
+        consecutive_misses = 0
         for href in catalog_links:
-            if added >= min_count:
+            if added >= min_count or consecutive_misses >= 3:
                 break
             t_slug = _normalize_manga_slug(href)
             if not t_slug or t_slug in existing_slugs:
@@ -716,20 +713,77 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
             if not _check_title_valid(page, t_slug, state):
                 continue
             try:
-                add_btn = page.locator("button:has-text('Добавить в список'), button.bookmark-collection__ellipsis").first
-                if add_btn.is_visible(timeout=2500):
+                # If already in 'Читаю', count it and move on
+                if page.locator("button:has-text('Читаю')").first.is_visible(timeout=800):
+                    existing_slugs.add(t_slug)
+                    added += 1
+                    consecutive_misses = 0
+                    continue
+
+                add_btn = page.locator(
+                    "button:has-text('Добавить в закладки'), "
+                    "button:has-text('Добавить в список'), "
+                    "button:has-text('В закладки'), "
+                    "button:has-text('В список'), "
+                    "button.bookmark-collection__ellipsis, "
+                    "button[class*='bookmark' i]"
+                ).first
+                clicked_add = False
+                if add_btn.is_visible(timeout=2200):
                     add_btn.click()
-                    _human_pause(0.6, 1.2)
-                    opt = page.locator("button:has-text('Читаю'), [role='menuitem']:has-text('Читаю'), text=Читаю").first
-                    if opt.is_visible(timeout=2000):
-                        opt.click()
-                        _human_pause(1.2, 2.0)
-                        existing_slugs.add(t_slug)
-                        added += 1
-                        log(f"[{acc_key}] Added MANHUA bookmark: {t_slug}")
+                    clicked_add = True
+                else:
+                    # Geometric fallback: dark button directly below red 'Читать'/'Начать читать'/'Продолжить' in left sidebar
+                    pt = page.evaluate(
+                        """() => {
+                            const btns = Array.from(document.querySelectorAll('button, [role="button"]'));
+                            const readBtn = btns.find(b => {
+                                const t = (b.innerText || '').trim();
+                                const r = b.getBoundingClientRect();
+                                return r.left < 450 && r.width > 120 && /(Читать|Начать|Продолжить)/i.test(t);
+                            });
+                            if (!readBtn) return null;
+                            const rr = readBtn.getBoundingClientRect();
+                            const below = btns.find(b => {
+                                if (b === readBtn) return false;
+                                const r = b.getBoundingClientRect();
+                                return Math.abs(r.left - rr.left) < 40 && r.top >= rr.bottom - 4 && r.top <= rr.bottom + 80 && r.width > 100;
+                            });
+                            if (!below) return null;
+                            const br = below.getBoundingClientRect();
+                            return { x: br.left + br.width / 2, y: br.top + br.height / 2, text: (below.innerText || '').trim() };
+                        }"""
+                    )
+                    if pt:
+                        page.mouse.click(pt["x"], pt["y"])
+                        clicked_add = True
+
+                if not clicked_add:
+                    consecutive_misses += 1
+                    if consecutive_misses == 1:
+                        trace_event(acc_key, "bookmarks_btn_miss", False, page.url, _dom_snapshot(page))
+                    continue
+
+                _human_pause(0.7, 1.3)
+                opt = page.locator(
+                    "button:has-text('Читаю'), [role='menuitem']:has-text('Читаю'), "
+                    "[role='option']:has-text('Читаю'), li:has-text('Читаю'), text=Читаю"
+                ).first
+                if opt.is_visible(timeout=2200):
+                    opt.click()
+                    _human_pause(1.2, 2.0)
+                    existing_slugs.add(t_slug)
+                    added += 1
+                    consecutive_misses = 0
+                    log(f"[{acc_key}] Added MANHUA bookmark: {t_slug}")
+                else:
+                    consecutive_misses += 1
+                    if consecutive_misses == 1:
+                        trace_event(acc_key, "bookmarks_opt_miss", False, page.url, _dom_snapshot(page))
             except Exception:
+                consecutive_misses += 1
                 continue
-        trace_event(acc_key, "bookmarks", True, page.url, {"count": added, "slugs": sorted(existing_slugs)[:10]})
+        trace_event(acc_key, "bookmarks", added >= min_count or added > 0, page.url, {"count": added, "slugs": sorted(existing_slugs)[:10]})
     except Exception as e:
         log(f"[{acc_key}] Bookmark setup warning: {e}", "WARN")
         trace_event(acc_key, "bookmarks", False, page.url, {"error": str(e), "dom": _dom_snapshot(page)})
@@ -803,7 +857,7 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         read_btn = page.locator(
             "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
             "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
-            "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
+            "button:has-text('Начать читать'), a:has-text('Начать читать'), a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
         ).first
         if not read_btn.is_visible(timeout=4000):
             return False
@@ -1285,7 +1339,7 @@ def ensure_account_session(
     proxy_url = proxy_pool.ensure_proxy(acc_key, acc["index"])
     if sessions.get(acc_key):
         # Quick verify existing session on senkuro.com
-        ctx = _create_context(browser, proxy_url, sessions.get(acc_key))
+        ctx = _create_context(browser, proxy_url, sessions.get(acc_key), acc.get("index", 1))
         page = ctx.new_page()
         try:
             page.goto(URLS["home"], wait_until="domcontentloaded", timeout=35_000)
@@ -1326,7 +1380,7 @@ def ensure_account_session(
             send_photo_bytes(err_png, f"Диагностика входа ({acc_key}): {last_diag[:260]}")
         return False
 
-    ctx = _create_context(browser, active_proxy, None)
+    ctx = _create_context(browser, active_proxy, None, acc.get("index", 1))
     page = ctx.new_page()
     try:
         ctx.add_cookies(pw_cookies)
@@ -1369,7 +1423,7 @@ def run_account_cycle(
     if proxy_pool is not None:
         rec["last_ip"] = proxy_pool.get_ip(acc_key)
 
-    ctx = _create_context(browser, proxy_url, sessions.get(acc_key))
+    ctx = _create_context(browser, proxy_url, sessions.get(acc_key), acc.get("index", 1))
     page = ctx.new_page()
     try:
         try:
@@ -1389,8 +1443,7 @@ def run_account_cycle(
         _sync_profile_and_cards(page, acc, rec)
         _activate_pending_promos(page, acc_key, state)
 
-        # Populate MANHUA bookmarks if empty, and run Personal quests every day (including Sunday)
-        _ensure_manhua_bookmarks(page, acc_key, rec, state)
+        # Run Personal quests every day (including Sunday); bookmarks are populated on-demand in _farm_one_card_drop
         if rec.get("quests_checked_date") != today_str or (
             float(rec.get("contest_retry_ts", 0)) > 0
             and time.time() >= float(rec.get("contest_retry_ts", 0))

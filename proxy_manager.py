@@ -119,8 +119,10 @@ class OperaProxyPool:
             if existing:
                 proc = self.procs.get(acc_key)
                 if proc and proc.poll() is None:
-                    return existing["url"]
-                # Process died; re-acquire
+                    if self._verify_ip(existing["url"]):
+                        return existing["url"]
+                    log(f"[{acc_key}] Opera VPN tunnel on {existing['url']} went stale; rotating to fresh unique IP...", "WARN")
+                # Process died or tunnel stale; re-acquire
                 self.proxies.pop(acc_key, None)
                 self._stop_one(acc_key)
 

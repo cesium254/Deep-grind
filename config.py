@@ -1,7 +1,7 @@
 import os
 from zoneinfo import ZoneInfo
 
-BOT_VERSION = "2.3"
+BOT_VERSION = "2.4"
 KYIV_TZ = ZoneInfo("Europe/Kyiv")
 
 BASE_URL = "https://senkuro.com"
@@ -49,7 +49,7 @@ DAILY_REPORT_MINUTE = 30
 MAX_SESSION_SECONDS = 4 * 3600 + 10 * 60  # 4h 10m graceful shutdown before 4.5h cap
 DB_SYNC_INTERVAL_SECONDS = 120  # Commit & push DB every 2 minutes
 FIRST_LOGIN_TIMEOUT_MS = 120_000  # 2 minutes for initial login
-PARALLEL_WORKERS = 4  # Concurrent browser workers (each with its own unique Opera VPN IP)
+PARALLEL_WORKERS = 8  # Concurrent browser workers (each with its own unique Opera VPN IP)
 
 # Farming rules
 DROP_COOLDOWN_SECONDS = 3 * 3600 + 120  # 3h 02m (handles site 58->59m rounding quirk)
