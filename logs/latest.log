@@ -589,3 +589,9 @@ Please use the Async API instead.
 Please use the Async API instead.
 [2026-12-27 17:15:43] [WARN] [acc_5] Rotating to fresh Opera VPN IP for attempt 2/2...
 [2026-12-27 17:17:17] [INFO] === Deep Grind v2.1 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 17:17:23] [INFO] Launched real Google Chrome (/usr/bin/google-chrome-stable, headless=False).
+[2026-12-27 17:17:28] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-27 17:17:54] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.126
+[2026-12-27 17:17:59] [INFO] [acc_8] Starting Camoufox anti-detect Firefox login v2.1 (proxy=http://127.0.0.1:18089)...
+[2026-12-27 17:18:36] [INFO] [acc_8] Camoufox login SUCCEEDED! (token len=420)
+[2026-12-27 17:18:39] [INFO] [acc_8] Session verified on senkuro.com and saved.
