@@ -426,3 +426,35 @@ Call log:
 Call log:
   - waiting for locator("[role='dialog'], main").first
 
+[2026-12-27 20:09:44] [WARN] [acc_4] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:45] [WARN] [acc_2] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:46] [WARN] [acc_1] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:46] [WARN] [acc_5] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:46] [WARN] [acc_6] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:47] [WARN] [acc_7] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:48] [WARN] [acc_3] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:09:48] [WARN] [acc_8] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
