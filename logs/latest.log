@@ -588,3 +588,4 @@ Please use the Async API instead.
 [2026-12-27 17:15:43] [ERROR] [acc_5] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
 Please use the Async API instead.
 [2026-12-27 17:15:43] [WARN] [acc_5] Rotating to fresh Opera VPN IP for attempt 2/2...
+[2026-12-27 17:17:17] [INFO] === Deep Grind v2.1 started (event=push) | Accounts: 8 | Paused: False ===
