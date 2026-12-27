@@ -1,11 +1,11 @@
 {
   "version": "2.3",
-  "updated_at": "2026-12-27 19:37:19",
+  "updated_at": "2026-12-27 19:38:04",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:34:48",
+          "ts": "2026-12-27 19:38:03",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -237,7 +237,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:34:59",
+          "ts": "2026-12-27 19:38:02",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -473,7 +473,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:34:56",
+          "ts": "2026-12-27 19:38:03",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -697,7 +697,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:34:57",
+          "ts": "2026-12-27 19:38:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
