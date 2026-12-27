@@ -24,14 +24,16 @@ jobs:
     timeout-minutes: 270
     steps:
       - name: Notify Telegram on new version push
-        if: github.event_name == 'push' && secrets.TELEGRAM_BOT_KEY != '' && secrets.TELEGRAM_USER_ID != ''
+        if: github.event_name == 'push'
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
         run: |
-          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
-            -d "chat_id=${TELEGRAM_USER_ID}" \
-            --data-urlencode "text=🔄 Получена новая версия Deep Grind — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+          if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
+            curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
+              -d "chat_id=${TELEGRAM_USER_ID}" \
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.2 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+          fi
 
       - name: Checkout main
         uses: actions/checkout@v4
@@ -91,10 +93,14 @@ jobs:
           fi
 
       - name: Trigger Next Session Relay
-        if: always() && !cancelled() && secrets.GH_PAT != ''
+        if: always() && !cancelled()
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: |
+          if [ -z "$GH_PAT" ]; then
+            echo "GH_PAT not set. Skipping relay trigger."
+            exit 0
+          fi
           PAUSED=$(python3 -c "import json; print(json.load(open('state_db/state.json')).get('paused', False))" 2>/dev/null || echo "False")
           if [ "$PAUSED" = "True" ]; then
             echo "Farm is paused due to outage. Skipping relay trigger."
