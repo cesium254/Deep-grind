@@ -925,3 +925,35 @@ Call log:
 [2026-12-27 19:48:00] [INFO] [acc_2] (sadly) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 19:48:01] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 19:48:34] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-27 19:48:53] [INFO] [acc_3] (vortex) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:54] [INFO] [acc_5] (sunni) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:54] [INFO] [acc_4] (longer) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:54] [INFO] [acc_2] (sadly) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:54] [INFO] [acc_6] (forge99) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:56] [INFO] [acc_1] (veter) Lv.0 | Coins: 74 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:56] [INFO] [acc_7] (macler) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:48:57] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:01] [WARN] [acc_2] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:02] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:02] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:02] [WARN] [acc_6] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:04] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:04] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:04] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:05] [INFO] [acc_2] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:06] [INFO] [acc_6] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:06] [INFO] [acc_4] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:06] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-27 19:49:07] [INFO] [acc_3] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:08] [INFO] [acc_7] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:08] [INFO] [acc_5] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:08] [INFO] [acc_1] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:11] [INFO] [acc_8] Populating MANHUA bookmarks (0/5)...
+[2026-12-27 19:49:33] [INFO] [acc_2] (sadly) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:33] [INFO] [acc_6] (forge99) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:35] [INFO] [acc_4] (longer) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:35] [INFO] [acc_5] (sunni) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:35] [INFO] [acc_3] (vortex) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:36] [INFO] [acc_1] (veter) Lv.0 | Coins: 74 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:36] [INFO] [acc_7] (macler) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 19:49:38] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 64 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
