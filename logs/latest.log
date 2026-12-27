@@ -122,3 +122,8 @@
 [2026-12-27 16:14:30] [INFO] [acc_6] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
 [2026-12-27 16:14:31] [INFO] [acc_6] Native login: SSO_WAIT_INPUTS|ts=-|u=-|p=-|
 [2026-12-27 16:14:32] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
+[2026-12-27 16:15:44] [WARN] [acc_6] Retrying native Chrome login (attempt 2/2)...
+[2026-12-27 16:15:44] [INFO] [acc_6] Starting native Chrome login (CDP=:26416, proxy=http://127.0.0.1:18087)...
+[2026-12-27 16:15:45] [INFO] [acc_6] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
+[2026-12-27 16:15:47] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
+[2026-12-27 16:17:03] [ERROR] [acc_6] Login failed after native Chrome attempts.
