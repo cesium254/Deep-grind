@@ -1,1 +1,3 @@
 [2026-12-27 15:16:43] [INFO] === Deep Grind v1.2 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 15:16:50] [ERROR] [acc_6] Failed to launch opera-proxy: [Errno 8] Exec format error: './opera-proxy'
+[2026-12-27 15:16:52] [INFO] [acc_6] Performing initial login (up to 2 min timeout)...
