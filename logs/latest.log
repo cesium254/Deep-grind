@@ -1646,3 +1646,4 @@ Call log:
 [2026-12-27 20:15:22] [INFO] [acc_5] (sunni) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:15:23] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:15:23] [INFO] [acc_7] (macler) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:15:56] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
