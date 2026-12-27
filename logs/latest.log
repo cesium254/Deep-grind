@@ -146,3 +146,7 @@
 [2026-12-27 16:21:27] [INFO] [acc_4] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
 [2026-12-27 16:21:29] [INFO] [acc_4] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
 [2026-12-27 16:22:44] [ERROR] [acc_4] Login failed after native Chrome attempts.
+[2026-12-27 16:23:03] [INFO] [acc_3] Opera VPN ready (AM) on :18084 -> IP 77.111.246.60
+[2026-12-27 16:23:06] [INFO] [acc_3] Starting native Chrome login (CDP=:26413, proxy=http://127.0.0.1:18084)...
+[2026-12-27 16:23:07] [INFO] [acc_3] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
+[2026-12-27 16:23:09] [INFO] [acc_3] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
