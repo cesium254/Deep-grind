@@ -449,3 +449,4 @@
 [2026-12-27 16:59:34] [INFO] [acc_6] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|btnDis=-|load=-|errs=[]|ifr=0|
 [2026-12-27 16:59:37] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=True|load=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
 [2026-12-27 16:59:41] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=False|load=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
+[2026-12-27 17:01:33] [INFO] === Deep Grind v2.0 started (event=push) | Accounts: 8 | Paused: False ===
