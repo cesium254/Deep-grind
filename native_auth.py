@@ -111,11 +111,10 @@ def _run_xdotool(args_list: list[str]) -> None:
 
 def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
     """
-    Native Google Chrome login (ported from working old_check_senkuro.py v43.0):
-    Launches /usr/bin/google-chrome-stable WITHOUT Playwright attached,
-    fills credentials via single-shot CDP Runtime.evaluate + xdotool fallback,
-    logs full untruncated SSO diagnostics (btnDisabled, errors/toasts, iframes),
-    and returns (access_token, cdp_cookies, err_png_bytes, last_diag).
+    Native Google Chrome login (v1.9):
+    - Uses SwiftShader WebGL (no --disable-gpu) so Cloudflare Turnstile client checks don't fail with 300010.
+    - Clicks 'Войти' ONCE and waits patiently while 'Загружаем капчу...' completes without interrupting it.
+    - Retries only if 'Ошибка при прохождении капчи' explicitly appears.
     """
     chrome_bin = next(
         (
@@ -199,7 +198,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                     authEnterTs = Date.now();
                     sessionStorage.setItem('senkuro_auth_enter_ts', String(authEnterTs));
                 }}
-                if (bodyTxt.includes('Отсутствуют важные данные') || (Date.now() - authEnterTs > 12000)) {{
+                if (bodyTxt.includes('Отсутствуют важные данные') || (Date.now() - authEnterTs > 15000)) {{
                     sessionStorage.removeItem('senkuro_auth_enter_ts');
                     sessionStorage.removeItem('senkuro_login_click_ts');
                     window.location.href = 'https://senkuro.com/';
@@ -222,7 +221,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                 const r = loginBtn.getBoundingClientRect();
                 const bBox = toX11(r, r.width / 2, r.height / 2);
                 const lastClickTs = parseInt(sessionStorage.getItem('senkuro_login_click_ts') || '0', 10);
-                if (Date.now() - lastClickTs > 11000) {{
+                if (Date.now() - lastClickTs > 12000) {{
                     sessionStorage.setItem('senkuro_login_click_ts', String(Date.now()));
                     loginBtn.click();
                 }}
@@ -236,19 +235,6 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
         }}
 
         if (host.includes('sso.senkuro.')) {{
-            if (!window.__skShadowHooked) {{
-                window.__skShadowHooked = true;
-                window.__tsHosts = window.__tsHosts || [];
-                try {{
-                    const origAttach = Element.prototype.attachShadow;
-                    Element.prototype.attachShadow = function(init) {{
-                        const sr = origAttach.call(this, init);
-                        try {{ window.__tsHosts.push({{ host: this, shadow: sr }}); }} catch (e) {{}}
-                        return sr;
-                    }};
-                }} catch (e) {{}}
-            }}
-
             if (path.includes('/account') || bodyTxt.includes('Популярные действия') || bodyTxt.includes('Выйти')) {{
                 window.location.href = 'https://senkuro.com/';
                 return JSON.stringify({{ stage: 'SSO_ACCOUNT_REDIRECT', url: location.href }});
@@ -268,13 +254,19 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                 const allInputs = Array.from(document.querySelectorAll('input:not([type="hidden"]):not([type="password"]):not([type="checkbox"])')).filter(i => i.offsetParent !== null);
                 const userInput = allInputs[0];
 
-                if (userInput && userInput.value !== LOGIN_STR) setNativeVal(userInput, LOGIN_STR);
-                if (passInput.value !== PASS_STR) setNativeVal(passInput, PASS_STR);
+                const isCaptchaLoading = bodyTxt.includes('Загружаем капчу');
+                const hasCaptchaErr = bodyTxt.includes('Ошибка при прохождении капчи');
+
+                // Only fill inputs when not currently loading captcha
+                if (!isCaptchaLoading) {{
+                    if (userInput && userInput.value !== LOGIN_STR) setNativeVal(userInput, LOGIN_STR);
+                    if (passInput.value !== PASS_STR) setNativeVal(passInput, PASS_STR);
+                }}
 
                 const submitBtn = Array.from(document.querySelectorAll('button')).find(b => {{
                     const t = (b.innerText || b.textContent || '').trim().toLowerCase();
                     return t === 'войти' || t === 'продолжить' || t === 'вход' || t === 'login' || t.includes('войти');
-                }}) || document.querySelector('button[type="submit"]');
+                }}) || document.querySelector('button[type="submit"]') || document.querySelector('form button');
 
                 let tsToken = '';
                 try {{
@@ -287,23 +279,19 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
 
                 const pr = passInput.getBoundingClientRect();
                 const br = submitBtn ? submitBtn.getBoundingClientRect() : null;
-                let tsBox = null;
-                const cand = document.querySelector('.cf-turnstile, [id*="turnstile"], [class*="turnstile"], [class*="captcha"]');
-                if (cand && cand.getBoundingClientRect().height > 20) {{
-                    const cr = cand.getBoundingClientRect();
-                    tsBox = toX11(cr, 28, cr.height / 2);
-                }} else if (br && (br.top - pr.bottom) >= 45) {{
-                    tsBox = toX11({{ left: pr.left, top: pr.bottom + 8, width: pr.width, height: br.top - pr.bottom - 16 }}, 28, (br.top - pr.bottom - 16) / 2);
-                }}
+                const btnDisabled = submitBtn ? (submitBtn.disabled || submitBtn.className.includes('disabled')) : null;
 
+                // Click submit ONCE and wait up to 35s while invisible captcha runs; never spam-click during loading
                 const lastSub = parseInt(sessionStorage.getItem('senkuro_sso_submit_ts') || '0', 10);
-                if (Date.now() - lastSub > 8500) {{
+                const elapsedSub = Date.now() - lastSub;
+                const shouldSubmit = !isCaptchaLoading && !btnDisabled && (
+                    lastSub === 0 || (hasCaptchaErr && elapsedSub > 12000) || elapsedSub > 35000
+                );
+                if (shouldSubmit && submitBtn) {{
                     sessionStorage.setItem('senkuro_sso_submit_ts', String(Date.now()));
                     setTimeout(() => {{
-                        if (userInput && userInput.value !== LOGIN_STR) setNativeVal(userInput, LOGIN_STR);
-                        if (passInput && passInput.value !== PASS_STR) setNativeVal(passInput, PASS_STR);
-                        if (submitBtn) submitBtn.click();
-                    }}, 750);
+                        if (submitBtn && !submitBtn.disabled) submitBtn.click();
+                    }}, 800);
                 }}
 
                 const errs = Array.from(document.querySelectorAll('[class*="error" i], [class*="alert" i], [class*="toast" i], [role="alert"], [class*="notification" i]'))
@@ -311,7 +299,6 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                     .filter(Boolean)
                     .slice(0, 3);
                 const iframes = Array.from(document.querySelectorAll('iframe')).map(f => (f.src || '').slice(0, 60)).filter(Boolean).slice(0, 3);
-                const btnDisabled = submitBtn ? (submitBtn.disabled || submitBtn.className.includes('disabled')) : null;
                 const cleanTxt = bodyTxt.replace(/\\s+/g, ' ').trim();
 
                 return JSON.stringify({{
@@ -322,7 +309,8 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                     pBox: toX11(pr, 60, 18),
                     btnDisabled: btnDisabled,
                     btnBox: br ? toX11(br, br.width / 2, br.height / 2) : null,
-                    tsBox: tsBox,
+                    captchaLoading: isCaptchaLoading,
+                    captchaErr: hasCaptchaErr,
                     tsLen: (tsToken || '').length,
                     errs: errs,
                     ifr: iframes,
@@ -336,19 +324,19 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
     }})();
     """
 
+    # Enable SwiftShader WebGL instead of --disable-gpu so Cloudflare Turnstile invisible check can execute WebGL
     args = [
         chrome_bin,
         "--no-sandbox",
         "--disable-setuid-sandbox",
-        "--test-type",
         "--disable-dev-shm-usage",
-        "--disable-gpu",
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-webgl",
+        "--ignore-gpu-blocklist",
         "--password-store=basic",
         "--disable-save-password-bubble",
         "--disable-features=PasswordManagerOnboarding,PasswordImport",
-        "--disable-SmoothScrolling",
-        "--wm-window-animations-disabled",
-        "--animation-duration-scale=0",
         f"--user-data-dir={prof_dir}",
         f"--disk-cache-dir={cache_dir}",
         "--disk-cache-size=67108864",
@@ -366,7 +354,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
         args.extend([f"--proxy-server={proxy_url}", "--proxy-bypass-list=<-loopback>"])
     args.append("https://senkuro.com/")
 
-    log(f"[{acc_key}] Starting native Chrome login (CDP=:{cdp_port}, proxy={proxy_url})...")
+    log(f"[{acc_key}] Starting native Chrome login v1.9 (CDP=:{cdp_port}, proxy={proxy_url})...")
     proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     access_token_found: str | None = None
@@ -374,17 +362,17 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
     err_png: bytes | None = None
     last_stage = ""
     last_ws_url = ""
-    clicked_ts_time = 0.0
     clicked_btn_time = 0.0
     typed_fallback_done = False
 
     try:
         start_t = time.time()
-        while time.time() - start_t < 70.0:
+        while time.time() - start_t < 90.0:
             if proc.poll() is not None:
                 log(f"[{acc_key}] Native Chrome exited early (code={proc.poll()})", "WARN")
                 break
-            time.sleep(1.2)
+            # Poll calmly (2.5s) so we don't spam CDP during Turnstile's invisible check
+            time.sleep(2.5)
 
             try:
                 with urllib.request.urlopen(f"http://127.0.0.1:{cdp_port}/json/list", timeout=1.5) as r:
@@ -419,7 +407,8 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
             ifr = st.get("ifr") or []
             sig = (
                 f"{stage}|ts={st.get('tsLen', '-')}|u={st.get('uOk', '-')}|p={st.get('pOk', '-')}"
-                f"|btnDis={st.get('btnDisabled', '-')}|errs={errs}|ifr={len(ifr)}|{cur_txt}"
+                f"|btnDis={st.get('btnDisabled', '-')}|load={st.get('captchaLoading', '-')}"
+                f"|errs={errs}|ifr={len(ifr)}|{cur_txt[:180]}"
             )
             if sig != last_stage:
                 last_stage = sig
@@ -430,28 +419,20 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                 log(f"[{acc_key}] Native Chrome login SUCCEEDED! (token len={len(access_token_found)})")
                 break
 
-            if stage == "CLICK_LOGIN_BTN" and st.get("btnBox") and (time.time() - clicked_btn_time > 4.5):
+            if stage == "CLICK_LOGIN_BTN" and st.get("btnBox") and (time.time() - clicked_btn_time > 6.0):
                 clicked_btn_time = time.time()
                 lb = st["btnBox"]
                 _run_xdotool(["mousemove", "--sync", str(lb["x"]), str(lb["y"]), "sleep", "0.12", "click", "1"])
 
             if stage == "SSO_FORM":
-                # If button is still disabled despite uOk/pOk, send real X11 keystroke to trigger Vue v-model
-                if st.get("btnDisabled") and not typed_fallback_done and st.get("uBox") and st.get("pBox"):
+                # Only use xdotool typing if button is disabled AND captcha is NOT loading
+                if st.get("btnDisabled") and not st.get("captchaLoading") and not typed_fallback_done and st.get("uBox") and st.get("pBox"):
                     typed_fallback_done = True
                     ub, pb = st["uBox"], st["pBox"]
                     _run_xdotool(["mousemove", "--sync", str(ub["x"]), str(ub["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
                     _run_xdotool(["type", "--delay", "25", acc["email"]])
                     _run_xdotool(["mousemove", "--sync", str(pb["x"]), str(pb["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
                     _run_xdotool(["type", "--delay", "25", acc["password"]])
-                ts_box = st.get("tsBox")
-                if ts_box and int(st.get("tsLen") or 0) == 0 and (time.time() - clicked_ts_time > 5.0):
-                    clicked_ts_time = time.time()
-                    _run_xdotool(["mousemove", "--sync", str(ts_box["x"]), str(ts_box["y"]), "sleep", "0.12", "click", "1"])
-                btn_box = st.get("btnBox")
-                if btn_box and st.get("uOk") and st.get("pOk") and (time.time() - clicked_btn_time > 8.5):
-                    clicked_btn_time = time.time()
-                    _run_xdotool(["mousemove", "--sync", str(btn_box["x"]), str(btn_box["y"]), "sleep", "0.12", "click", "1"])
 
         if last_ws_url:
             ck_res = _cdp_ws_call_sync(last_ws_url, "Network.getAllCookies", {}, timeout_sec=3.5)
