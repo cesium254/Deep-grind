@@ -1,11 +1,11 @@
 {
   "version": "2.5",
-  "updated_at": "2026-12-27 20:04:17",
+  "updated_at": "2026-12-27 20:04:32",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:26",
+          "ts": "2026-12-27 20:04:28",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -128,9 +128,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:37",
+          "ts": "2026-12-27 20:04:23",
           "ok": true,
-          "url": "https://senkuro.com/users/longer/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -360,21 +360,21 @@
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:30",
+          "ts": "2026-12-27 20:04:32",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -389,12 +389,18 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:57:33",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "ts": "2026-12-27 20:04:20",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 5,
+            "slugs": [
+              "quanzhi-fashi",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye",
+              "wu-lian-dian-feng",
+              "xing-wu-shen-jue"
+            ]
           }
         },
         "open_profile_menu": {
@@ -484,9 +490,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:38",
+          "ts": "2026-12-27 20:04:29",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -712,7 +718,7 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -723,14 +729,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:29",
+          "ts": "2026-12-27 20:04:30",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -745,12 +751,18 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:57:31",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "ts": "2026-12-27 20:04:20",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 5,
+            "slugs": [
+              "quanzhi-fashi",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye",
+              "wu-lian-dian-feng",
+              "xing-wu-shen-jue"
+            ]
           }
         },
         "open_profile_menu": {
@@ -840,9 +852,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:35",
+          "ts": "2026-12-27 20:04:27",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1068,7 +1080,7 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -1079,7 +1091,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:28",
+          "ts": "2026-12-27 20:04:27",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,9 +1214,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:34",
+          "ts": "2026-12-27 20:04:23",
           "ok": true,
-          "url": "https://senkuro.com/users/veter/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1441,14 +1453,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:28",
+          "ts": "2026-12-27 20:04:31",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1463,12 +1475,18 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:57:37",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "ts": "2026-12-27 20:04:20",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 5,
+            "slugs": [
+              "quanzhi-fashi",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye",
+              "wu-lian-dian-feng",
+              "xing-wu-shen-jue"
+            ]
           }
         },
         "open_profile_menu": {
@@ -1558,9 +1576,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:42",
+          "ts": "2026-12-27 20:04:28",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1786,25 +1804,25 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
-        "last_ip": "77.111.246.10",
+        "last_ip": "77.111.246.17",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:28",
+          "ts": "2026-12-27 20:04:27",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1920,9 +1938,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:39",
+          "ts": "2026-12-27 20:04:24",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2148,25 +2166,25 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
-        "last_ip": "77.111.246.14",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:28",
+          "ts": "2026-12-27 20:04:31",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2181,12 +2199,18 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:57:34",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "ts": "2026-12-27 20:04:20",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 5,
+            "slugs": [
+              "quanzhi-fashi",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye",
+              "wu-lian-dian-feng",
+              "xing-wu-shen-jue"
+            ]
           }
         },
         "open_profile_menu": {
@@ -2276,9 +2300,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:38",
+          "ts": "2026-12-27 20:04:28",
           "ok": true,
-          "url": "https://senkuro.com/users/macler/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2504,25 +2528,25 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
-        "last_ip": "77.111.246.21",
+        "last_ip": "77.111.246.27",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:03:27",
+          "ts": "2026-12-27 20:04:29",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 64,
+            "coins": 74,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2638,9 +2662,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:57:41",
+          "ts": "2026-12-27 20:04:24",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe/bookmarks",
+          "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2866,11 +2890,11 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 64,
+        "coins": 74,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
-        "last_ip": "77.111.246.24",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     }
