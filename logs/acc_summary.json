@@ -1,11 +1,11 @@
 {
   "version": "2.3",
-  "updated_at": "2026-12-27 19:38:04",
+  "updated_at": "2026-12-27 19:40:21",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:38:03",
+          "ts": "2026-12-27 19:40:15",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -27,7 +27,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:34:43",
+          "ts": "2026-12-27 19:40:10",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -36,7 +36,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:33:45",
+          "ts": "2026-12-27 19:39:14",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -124,7 +124,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:34:45",
+          "ts": "2026-12-27 19:40:13",
           "ok": true,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -135,7 +135,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:33:45",
+        "ts": "2026-12-27 19:39:14",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
@@ -237,7 +237,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:38:02",
+          "ts": "2026-12-27 19:40:18",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -259,7 +259,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:34:52",
+          "ts": "2026-12-27 19:40:12",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -268,7 +268,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:33:53",
+          "ts": "2026-12-27 19:39:11",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -358,7 +358,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:34:56",
+          "ts": "2026-12-27 19:40:15",
           "ok": true,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -369,7 +369,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:33:53",
+        "ts": "2026-12-27 19:39:11",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
@@ -473,7 +473,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:38:03",
+          "ts": "2026-12-27 19:40:21",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -495,7 +495,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:34:50",
+          "ts": "2026-12-27 19:40:14",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -504,7 +504,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:33:50",
+          "ts": "2026-12-27 19:39:15",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -588,7 +588,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:34:54",
+          "ts": "2026-12-27 19:40:18",
           "ok": true,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -599,7 +599,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:33:50",
+        "ts": "2026-12-27 19:39:15",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
@@ -719,7 +719,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:34:52",
+          "ts": "2026-12-27 19:40:17",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -728,7 +728,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:33:50",
+          "ts": "2026-12-27 19:39:15",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -821,7 +821,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:34:55",
+          "ts": "2026-12-27 19:40:21",
           "ok": true,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -832,7 +832,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:33:50",
+        "ts": "2026-12-27 19:39:15",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
