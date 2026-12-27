@@ -154,6 +154,7 @@ def main():
 
     proxy_pool = OperaProxyPool(base_port=18081)
     consecutive_site_errors = 0
+    diag_tracker = {"sent_login_png": False}
 
     log(f"=== Deep Grind v{BOT_VERSION} started (event={EVENT_NAME}) | Accounts: {len(accounts)} | Paused: {state.get('paused')} ===")
 
@@ -206,7 +207,7 @@ def main():
                 )
             try:
                 while (time.time() - start_ts) < MAX_SESSION_SECONDS:
-                    poll_commands(state)
+                    poll_commands(state, sessions)
                     save_state(state)
 
                     if state.get("paused"):
@@ -230,7 +231,7 @@ def main():
                     for acc in due_accounts:
                         if (time.time() - start_ts) >= MAX_SESSION_SECONDS:
                             break
-                        poll_commands(state)
+                        poll_commands(state, sessions)
                         if state.get("paused"):
                             break
 
@@ -243,6 +244,8 @@ def main():
                                 state=state,
                                 sessions=sessions,
                                 is_sunday=_is_sunday_mode(state, now),
+                                proxy_pool=proxy_pool,
+                                diag_tracker=diag_tracker,
                             )
                             consecutive_site_errors = 0
                         except SenkuroSiteError as e:

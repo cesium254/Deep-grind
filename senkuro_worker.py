@@ -22,6 +22,7 @@ from config import (
 )
 from crypto_db import log, save_sessions, save_state
 from native_auth import convert_cdp_cookies_to_playwright, login_via_native_chrome
+from tg_bot import send_photo_bytes
 
 
 class SenkuroSiteError(Exception):
@@ -1014,6 +1015,8 @@ def run_account_cycle(
     state: dict,
     sessions: dict,
     is_sunday: bool,
+    proxy_pool=None,
+    diag_tracker: dict | None = None,
 ):
     acc_key = acc["key"]
     rec = _ensure_acc_record(state, acc_key)
@@ -1036,13 +1039,20 @@ def run_account_cycle(
 
         _human_pause(1.5, 2.5)
         if not _is_logged_in(page):
-            token_val, native_cookies = None, []
+            token_val, native_cookies, err_png, last_diag = None, [], None, ""
+            active_proxy = proxy_url
             for attempt in range(1, 3):
-                token_val, native_cookies = login_via_native_chrome(acc, proxy_url, bypass_cf=(attempt > 1))
+                token_val, native_cookies, err_png, last_diag = login_via_native_chrome(acc, active_proxy)
                 if token_val or any(c.get("name") == "access_token" and c.get("value") for c in (native_cookies or [])):
                     break
                 if attempt == 1:
-                    log(f"[{acc_key}] Retrying native Chrome login (attempt 2/2)...", "WARN")
+                    if proxy_pool is not None:
+                        log(f"[{acc_key}] Rotating to fresh Opera VPN IP for attempt 2/2...", "WARN")
+                        new_proxy = proxy_pool.rotate_proxy(acc_key, acc["index"])
+                        if new_proxy:
+                            active_proxy = new_proxy
+                    else:
+                        log(f"[{acc_key}] Retrying native Chrome login (attempt 2/2)...", "WARN")
 
             pw_cookies = convert_cdp_cookies_to_playwright(token_val, native_cookies)
             if pw_cookies:
@@ -1051,7 +1061,13 @@ def run_account_cycle(
                 _human_pause(2.0, 3.0)
 
             if not _is_logged_in(page):
-                log(f"[{acc_key}] Login failed after native Chrome attempts.", "ERROR")
+                log(f"[{acc_key}] Login failed after native Chrome attempts. Diag: {last_diag[:240]}", "ERROR")
+                if err_png and diag_tracker is not None and not diag_tracker.get("sent_login_png"):
+                    diag_tracker["sent_login_png"] = True
+                    send_photo_bytes(
+                        err_png,
+                        f"Диагностика входа ({acc_key}): {last_diag[:260]}",
+                    )
                 return
             log(f"[{acc_key}] Session verified on senkuro.com and saved.")
             sessions[acc_key] = ctx.storage_state()

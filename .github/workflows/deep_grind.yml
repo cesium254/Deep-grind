@@ -32,7 +32,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
-              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.7 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.8 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
           fi
 
       - name: Checkout main
@@ -49,17 +49,20 @@ jobs:
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Install Opera Proxy
+      - name: Install Opera Proxy (Alexey71 fork with NL 244 pool & 247 blacklist support)
         run: |
-          if command -v go >/dev/null 2>&1; then
-            GOBIN="$PWD" go install github.com/Snawoot/opera-proxy@latest || true
-          fi
-          if [ ! -x ./opera-proxy ]; then
-            curl -fsSL "https://github.com/snawoot-proxies-forks/opera-proxy/releases/latest/download/opera-proxy.linux-amd64" -o opera-proxy || true
-            chmod +x opera-proxy || true
+          curl -fL -sS --connect-timeout 10 --max-time 35 --retry 2 \
+            "https://github.com/Alexey71/opera-proxy/releases/latest/download/opera-proxy.linux-amd64" \
+            -o opera-proxy || true
+          chmod +x opera-proxy 2>/dev/null || true
+          if [ ! -x ./opera-proxy ] || ! ./opera-proxy -h 2>&1 | grep -qi "bind-address"; then
+            rm -f ./opera-proxy
+            if command -v go >/dev/null 2>&1; then
+              GOBIN="$PWD" go install github.com/Snawoot/opera-proxy@latest || true
+            fi
           fi
           file ./opera-proxy || true
-          ./opera-proxy -version || true
+          ./opera-proxy -h 2>&1 | head -n 5 || true
 
       - name: Checkout or initialize db branch
         run: |
@@ -73,13 +76,13 @@ jobs:
             git init
             git checkout --orphan db
             git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-            echo '{"version":"1.7","paused":false}' > state.json
+            echo '{"version":"1.8","paused":false}' > state.json
             git add state.json
             git commit -m "db: initialize state branch"
             git push -u origin db
           fi
 
-      - name: Run Deep Grind v1.7
+      - name: Run Deep Grind v1.8
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}

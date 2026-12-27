@@ -3,7 +3,7 @@ from datetime import datetime
 import requests
 
 from config import KYIV_TZ, RANK_EMOJI, RANK_ORDER, TELEGRAM_BOT_KEY, TELEGRAM_USER_ID
-from crypto_db import log
+from crypto_db import log, save_sessions
 
 
 def send_message(text: str, disable_notification: bool = False) -> bool:
@@ -27,12 +27,27 @@ def send_message(text: str, disable_notification: bool = False) -> bool:
         return False
 
 
-def poll_commands(state: dict) -> list[str]:
+def send_photo_bytes(png_bytes: bytes, caption: str = "") -> bool:
+    if not TELEGRAM_BOT_KEY or not TELEGRAM_USER_ID or not png_bytes:
+        return False
+    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_KEY}/sendPhoto"
+    try:
+        files = {"photo": ("sso_diag.png", png_bytes, "image/png")}
+        data = {"chat_id": TELEGRAM_USER_ID, "caption": caption[:950]}
+        r = requests.post(url, data=data, files=files, timeout=20)
+        return r.status_code == 200
+    except Exception as e:
+        log(f"Telegram sendPhoto error: {e}", "WARN")
+        return False
+
+
+def poll_commands(state: dict, sessions: dict | None = None) -> list[str]:
     """
     Polls Telegram updates from the owner only.
     - `/resume` clears outage pause.
     - `/status` sends a brief current status.
     - `/testfarm` enables full card-drop farming for today only (overrides Sunday pause for testing).
+    - `/token <1..8> <access_token>` stores a verified access_token directly in encrypted sessions.enc.
     - Any plain text (without `/`) is queued as a Senkuro promo code.
     """
     if not TELEGRAM_BOT_KEY or not TELEGRAM_USER_ID:
@@ -81,6 +96,32 @@ def poll_commands(state: dict) -> list[str]:
                     "Запускаю полный цикл (включая чтение глав и дропы карт). Завтра расписание вернётся в обычный режим."
                 )
                 events.append("testfarm")
+            elif low.startswith("/token "):
+                parts = text.split(None, 2)
+                if len(parts) == 3 and parts[1].isdigit() and sessions is not None:
+                    acc_idx = int(parts[1])
+                    tok = parts[2].strip()
+                    if 1 <= acc_idx <= 8 and len(tok) > 15:
+                        acc_key = f"acc_{acc_idx}"
+                        sessions[acc_key] = {
+                            "cookies": [
+                                {
+                                    "name": "access_token",
+                                    "value": tok,
+                                    "domain": dom,
+                                    "path": "/",
+                                    "httpOnly": False,
+                                    "secure": True,
+                                    "sameSite": "Lax",
+                                }
+                                for dom in ("senkuro.com", ".senkuro.com")
+                            ],
+                            "origins": [],
+                        }
+                        save_sessions(sessions)
+                        log(f"[{acc_key}] Stored access_token via /token command (len={len(tok)}).")
+                        send_message(f"Токен для аккаунта #{acc_idx} ({acc_key}) сохранён в зашифрованную базу.")
+                        events.append(f"token:{acc_key}")
             elif not text.startswith("/") and 3 <= len(text) <= 40 and " " not in text:
                 existing = {p["code"] for p in state.get("promo_queue", [])}
                 if text not in existing:

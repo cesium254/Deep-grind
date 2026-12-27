@@ -104,17 +104,18 @@ def _run_xdotool(args_list: list[str]) -> None:
     if not shutil.which("xdotool"):
         return
     try:
-        subprocess.run(["xdotool"] + args_list, timeout=3.0, check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.run(["xdotool"] + args_list, timeout=3.5, check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except Exception:
         pass
 
 
-def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = False) -> tuple[str | None, list[dict]]:
+def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
     """
-    Battle-tested native Google Chrome login (ported from working check_senkuro.py v43.0):
-    Launches /usr/bin/google-chrome-stable WITHOUT Playwright attached (so Cloudflare Turnstile
-    never sees --enable-automation or Runtime.enable), fills credentials via single-shot CDP
-    Runtime.evaluate + real X11 xdotool clicks, and extracts access_token + cookies.
+    Native Google Chrome login (ported from working old_check_senkuro.py v43.0):
+    Launches /usr/bin/google-chrome-stable WITHOUT Playwright attached,
+    fills credentials via single-shot CDP Runtime.evaluate + xdotool fallback,
+    logs full untruncated SSO diagnostics (btnDisabled, errors/toasts, iframes),
+    and returns (access_token, cdp_cookies, err_png_bytes, last_diag).
     """
     chrome_bin = next(
         (
@@ -134,7 +135,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
     )
     if not chrome_bin:
         log(f"[{acc['key']}] Native Chrome binary not found.", "ERROR")
-        return None, []
+        return None, [], None, "Chrome binary not found"
 
     acc_key = acc["key"]
     cdp_port = 26410 + int(acc.get("index", 1))
@@ -168,7 +169,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
             const desc = Object.getOwnPropertyDescriptor(proto, 'value');
             if (desc && desc.set) desc.set.call(el, val);
             else el.value = val;
-            el.dispatchEvent(new Event('input', {{ bubbles: true }}));
+            el.dispatchEvent(new InputEvent('input', {{ bubbles: true, inputType: 'insertText', data: val }}));
             el.dispatchEvent(new Event('change', {{ bubbles: true }}));
         }}
 
@@ -235,6 +236,19 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
         }}
 
         if (host.includes('sso.senkuro.')) {{
+            if (!window.__skShadowHooked) {{
+                window.__skShadowHooked = true;
+                window.__tsHosts = window.__tsHosts || [];
+                try {{
+                    const origAttach = Element.prototype.attachShadow;
+                    Element.prototype.attachShadow = function(init) {{
+                        const sr = origAttach.call(this, init);
+                        try {{ window.__tsHosts.push({{ host: this, shadow: sr }}); }} catch (e) {{}}
+                        return sr;
+                    }};
+                }} catch (e) {{}}
+            }}
+
             if (path.includes('/account') || bodyTxt.includes('Популярные действия') || bodyTxt.includes('Выйти')) {{
                 window.location.href = 'https://senkuro.com/';
                 return JSON.stringify({{ stage: 'SSO_ACCOUNT_REDIRECT', url: location.href }});
@@ -268,6 +282,8 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
                         tsToken = window.turnstile.getResponse() || '';
                     }}
                 }} catch (e) {{}}
+                const tsInput = document.querySelector("input[name='cf-turnstile-response']");
+                if (!tsToken && tsInput && tsInput.value) tsToken = tsInput.value;
 
                 const pr = passInput.getBoundingClientRect();
                 const br = submitBtn ? submitBtn.getBoundingClientRect() : null;
@@ -290,17 +306,30 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
                     }}, 750);
                 }}
 
+                const errs = Array.from(document.querySelectorAll('[class*="error" i], [class*="alert" i], [class*="toast" i], [role="alert"], [class*="notification" i]'))
+                    .map(e => (e.innerText || '').replace(/\\s+/g, ' ').trim())
+                    .filter(Boolean)
+                    .slice(0, 3);
+                const iframes = Array.from(document.querySelectorAll('iframe')).map(f => (f.src || '').slice(0, 60)).filter(Boolean).slice(0, 3);
+                const btnDisabled = submitBtn ? (submitBtn.disabled || submitBtn.className.includes('disabled')) : null;
+                const cleanTxt = bodyTxt.replace(/\\s+/g, ' ').trim();
+
                 return JSON.stringify({{
                     stage: 'SSO_FORM',
                     uOk: !!(userInput && userInput.value === LOGIN_STR),
                     pOk: !!(passInput && passInput.value === PASS_STR),
+                    uBox: userInput ? toX11(userInput.getBoundingClientRect(), 60, 18) : null,
+                    pBox: toX11(pr, 60, 18),
+                    btnDisabled: btnDisabled,
                     btnBox: br ? toX11(br, br.width / 2, br.height / 2) : null,
                     tsBox: tsBox,
                     tsLen: (tsToken || '').length,
-                    txt: bodyTxt.replace(/\\s+/g, ' ').trim().slice(0, 140)
+                    errs: errs,
+                    ifr: iframes,
+                    txt: cleanTxt.slice(0, 320)
                 }});
             }}
-            return JSON.stringify({{ stage: 'SSO_WAIT_INPUTS', url: location.href }});
+            return JSON.stringify({{ stage: 'SSO_WAIT_INPUTS', url: location.href, txt: bodyTxt.replace(/\\s+/g, ' ').trim().slice(0, 200) }});
         }}
 
         return JSON.stringify({{ stage: 'OTHER', url: location.href }});
@@ -334,8 +363,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
         "--window-size=1280,900",
     ]
     if proxy_url:
-        bypass = "<-loopback>;challenges.cloudflare.com" if bypass_cf else "<-loopback>"
-        args.extend([f"--proxy-server={proxy_url}", f"--proxy-bypass-list={bypass}"])
+        args.extend([f"--proxy-server={proxy_url}", "--proxy-bypass-list=<-loopback>"])
     args.append("https://senkuro.com/")
 
     log(f"[{acc_key}] Starting native Chrome login (CDP=:{cdp_port}, proxy={proxy_url})...")
@@ -343,14 +371,16 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
 
     access_token_found: str | None = None
     cdp_cookies: list[dict] = []
+    err_png: bytes | None = None
     last_stage = ""
     last_ws_url = ""
     clicked_ts_time = 0.0
     clicked_btn_time = 0.0
+    typed_fallback_done = False
 
     try:
         start_t = time.time()
-        while time.time() - start_t < 75.0:
+        while time.time() - start_t < 70.0:
             if proc.poll() is not None:
                 log(f"[{acc_key}] Native Chrome exited early (code={proc.poll()})", "WARN")
                 break
@@ -385,7 +415,12 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
 
             stage = st.get("stage", "")
             cur_txt = str(st.get("txt") or "")
-            sig = f"{stage}|ts={st.get('tsLen', '-')}|u={st.get('uOk', '-')}|p={st.get('pOk', '-')}|{cur_txt[:100]}"
+            errs = st.get("errs") or []
+            ifr = st.get("ifr") or []
+            sig = (
+                f"{stage}|ts={st.get('tsLen', '-')}|u={st.get('uOk', '-')}|p={st.get('pOk', '-')}"
+                f"|btnDis={st.get('btnDisabled', '-')}|errs={errs}|ifr={len(ifr)}|{cur_txt}"
+            )
             if sig != last_stage:
                 last_stage = sig
                 log(f"[{acc_key}] Native login: {sig}")
@@ -401,6 +436,14 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
                 _run_xdotool(["mousemove", "--sync", str(lb["x"]), str(lb["y"]), "sleep", "0.12", "click", "1"])
 
             if stage == "SSO_FORM":
+                # If button is still disabled despite uOk/pOk, send real X11 keystroke to trigger Vue v-model
+                if st.get("btnDisabled") and not typed_fallback_done and st.get("uBox") and st.get("pBox"):
+                    typed_fallback_done = True
+                    ub, pb = st["uBox"], st["pBox"]
+                    _run_xdotool(["mousemove", "--sync", str(ub["x"]), str(ub["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
+                    _run_xdotool(["type", "--delay", "25", acc["email"]])
+                    _run_xdotool(["mousemove", "--sync", str(pb["x"]), str(pb["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
+                    _run_xdotool(["type", "--delay", "25", acc["password"]])
                 ts_box = st.get("tsBox")
                 if ts_box and int(st.get("tsLen") or 0) == 0 and (time.time() - clicked_ts_time > 5.0):
                     clicked_ts_time = time.time()
@@ -416,6 +459,10 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
             for c in cdp_cookies:
                 if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
                     access_token_found = str(c["value"])
+            if not access_token_found:
+                sc_res = _cdp_ws_call_sync(last_ws_url, "Page.captureScreenshot", {"format": "png"}, timeout_sec=4.0)
+                if sc_res.get("data"):
+                    err_png = base64.b64decode(sc_res["data"])
     finally:
         try:
             proc.terminate()
@@ -426,7 +473,7 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = 
             except Exception:
                 pass
 
-    return access_token_found, cdp_cookies
+    return access_token_found, cdp_cookies, err_png, last_stage
 
 
 def convert_cdp_cookies_to_playwright(token_val: str | None, cdp_cookies: list[dict]) -> list[dict]:
