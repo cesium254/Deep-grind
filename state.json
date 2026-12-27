@@ -138,7 +138,7 @@
     "acc_1": {
       "slug": "",
       "level": 0,
-      "coins": 0,
+      "coins": 63,
       "cards": {
         "R": 0,
         "S": 0,
@@ -158,7 +158,7 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 0.0
+      "last_active_ts": 1798385885.1965888
     },
     "acc_2": {
       "slug": "",
