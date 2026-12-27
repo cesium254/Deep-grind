@@ -89,3 +89,8 @@
 [2026-12-27 16:04:31] [INFO] [acc_5] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
 [2026-12-27 16:04:32] [INFO] [acc_5] Native login stage: SSO_WAIT_INPUTS (tsLen=-)
 [2026-12-27 16:04:33] [INFO] [acc_5] Native login stage: SSO_FORM (tsLen=0)
+[2026-12-27 16:05:45] [WARN] [acc_5] Retrying native Chrome login (attempt 2/2)...
+[2026-12-27 16:05:45] [INFO] [acc_5] Starting native Chrome login (CDP=:26415, proxy=http://127.0.0.1:18086)...
+[2026-12-27 16:05:46] [INFO] [acc_5] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
+[2026-12-27 16:05:48] [INFO] [acc_5] Native login stage: SSO_FORM (tsLen=0)
+[2026-12-27 16:07:04] [ERROR] [acc_5] Login failed after native Chrome attempts.
