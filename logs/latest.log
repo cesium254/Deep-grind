@@ -1656,3 +1656,42 @@ Call log:
 [2026-12-27 20:18:06] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
 [2026-12-27 20:18:32] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.10
 [2026-12-27 20:18:58] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.14
+[2026-12-27 20:19:32] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.18
+[2026-12-27 20:20:06] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.26
+[2026-12-27 20:20:24] [INFO] [acc_5] (sunni) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:24] [INFO] [acc_6] (forge99) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:24] [INFO] [acc_4] (longer) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:25] [INFO] [acc_2] (sadly) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:25] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:25] [INFO] [acc_7] (macler) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:26] [INFO] [acc_1] (veter) Lv.0 | Coins: 136 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:27] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:20:36] [INFO] [acc_6] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:37] [INFO] [acc_3] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:37] [INFO] [acc_2] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:38] [INFO] [acc_4] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:38] [INFO] [acc_5] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:39] [INFO] [acc_1] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:20:39] [INFO] [acc_7] Removed DMCA/invalid bookmark: wu-lian-dian-feng
+[2026-12-27 20:21:02] [INFO] [acc_8] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:05] [INFO] [acc_6] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:05] [INFO] [acc_4] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/5).
+[2026-12-27 20:21:05] [INFO] [acc_2] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:06] [INFO] [acc_1] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:07] [INFO] [acc_3] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:07] [INFO] [acc_7] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:08] [INFO] [acc_5] Farming cycle done (title=quanzhi-fashi, chapters=1, drop_clicked=False, drops_today=1/4).
+[2026-12-27 20:21:09] [INFO] [acc_8] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:12] [INFO] [acc_6] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:14] [INFO] [acc_1] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:14] [INFO] [acc_4] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:15] [INFO] [acc_2] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:15] [INFO] [acc_3] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:16] [INFO] [acc_7] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:17] [INFO] [acc_5] Personal quests active: ['share_titles', 'like_comments', 'subscribe_team', 'contest_votes']
+[2026-12-27 20:21:18] [INFO] [acc_8] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-27 20:21:20] [INFO] [acc_6] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-27 20:21:22] [INFO] [acc_1] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-27 20:21:22] [INFO] [acc_4] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-27 20:21:24] [INFO] [acc_2] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-27 20:21:24] [INFO] [acc_3] Quest done: subscribe/unsubscribe unnamed_manga.
