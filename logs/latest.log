@@ -680,3 +680,6 @@ Call log:
 [2026-12-27 18:03:19] [INFO] [acc_2] Starting Camoufox anti-detect Firefox login v2.1 (proxy=http://127.0.0.1:18083)...
 [2026-12-27 18:03:49] [INFO] [acc_2] Camoufox login SUCCEEDED! (token len=420)
 [2026-12-27 18:03:52] [INFO] [acc_2] Session verified on senkuro.com and saved.
+[2026-12-27 18:06:15] [INFO] [acc_6] Starting Camoufox anti-detect Firefox login v2.1 (proxy=http://127.0.0.1:18087)...
+[2026-12-27 18:07:36] [INFO] [acc_6] Camoufox login SUCCEEDED! (token len=420)
+[2026-12-27 18:07:38] [INFO] [acc_6] Session verified on senkuro.com and saved.
