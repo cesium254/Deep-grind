@@ -1,11 +1,11 @@
 {
   "version": "2.3",
-  "updated_at": "2026-12-27 19:33:53",
+  "updated_at": "2026-12-27 19:36:20",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:32:36",
+          "ts": "2026-12-27 19:34:48",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -27,7 +27,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:33:37",
+          "ts": "2026-12-27 19:34:43",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -124,7 +124,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:29:00",
+          "ts": "2026-12-27 19:34:45",
           "ok": true,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -237,7 +237,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:32:38",
+          "ts": "2026-12-27 19:34:59",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -259,7 +259,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:33:43",
+          "ts": "2026-12-27 19:34:52",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -358,7 +358,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:29:13",
+          "ts": "2026-12-27 19:34:56",
           "ok": true,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -473,7 +473,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:32:38",
+          "ts": "2026-12-27 19:34:56",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -495,7 +495,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:33:41",
+          "ts": "2026-12-27 19:34:50",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -588,7 +588,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:29:12",
+          "ts": "2026-12-27 19:34:54",
           "ok": true,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -697,7 +697,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:32:38",
+          "ts": "2026-12-27 19:34:57",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -719,7 +719,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:33:41",
+          "ts": "2026-12-27 19:34:52",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -821,7 +821,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 19:29:10",
+          "ts": "2026-12-27 19:34:55",
           "ok": true,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -939,7 +939,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:31:24",
+          "ts": "2026-12-27 19:34:57",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -961,7 +961,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:31:20",
+          "ts": "2026-12-27 19:35:56",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -970,7 +970,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:30:24",
+          "ts": "2026-12-27 19:36:05",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -1069,7 +1069,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:30:24",
+        "ts": "2026-12-27 19:36:05",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
@@ -1171,7 +1171,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:31:36",
+          "ts": "2026-12-27 19:35:07",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1193,7 +1193,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:31:30",
+          "ts": "2026-12-27 19:36:07",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:30:35",
+          "ts": "2026-12-27 19:36:15",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -1301,7 +1301,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:30:35",
+        "ts": "2026-12-27 19:36:15",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
@@ -1403,7 +1403,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 19:31:42",
+          "ts": "2026-12-27 19:35:07",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1425,7 +1425,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 19:31:37",
+          "ts": "2026-12-27 19:36:13",
           "ok": true,
           "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
@@ -1434,7 +1434,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-27 19:30:42",
+          "ts": "2026-12-27 19:36:20",
           "ok": false,
           "url": "https://senkuro.com/notifications/all",
           "detail": {
@@ -1533,7 +1533,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 19:30:42",
+        "ts": "2026-12-27 19:36:20",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/notifications/all",
         "detail": {
