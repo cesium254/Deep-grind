@@ -21,6 +21,7 @@ from config import (
     URLS,
 )
 from crypto_db import log, save_sessions, save_state
+from native_auth import convert_cdp_cookies_to_playwright, login_via_native_chrome
 
 
 class SenkuroSiteError(Exception):
@@ -96,30 +97,17 @@ def classify_quests(modal_text: str) -> dict[str, bool]:
 
 
 def _create_context(browser: Browser, proxy_url: str | None, stored_state: dict | None) -> BrowserContext:
+    # No fake Windows UA and no add_init_script overriding navigator.webdriver (Chrome handles it natively)
     kwargs = {
-        "viewport": {"width": 1366, "height": 820},
+        "viewport": {"width": 1280, "height": 900},
         "locale": "ru-RU",
         "timezone_id": "Europe/Kyiv",
-        "user_agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/131.0.0.0 Safari/537.36"
-        ),
     }
     if proxy_url:
         kwargs["proxy"] = {"server": proxy_url}
     if stored_state:
         kwargs["storage_state"] = stored_state
-    ctx = browser.new_context(**kwargs)
-    ctx.add_init_script(
-        """
-        Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
-        Object.defineProperty(navigator, 'languages', { get: () => ['ru-RU', 'ru', 'uk-UA', 'en-US', 'en'] });
-        Object.defineProperty(navigator, 'plugins', { get: () => [1, 2, 3, 4, 5] });
-        window.chrome = window.chrome || { runtime: {} };
-        """
-    )
-    return ctx
+    return browser.new_context(**kwargs)
 
 
 def _dismiss_age_gate(page: Page):
@@ -1048,8 +1036,24 @@ def run_account_cycle(
 
         _human_pause(1.5, 2.5)
         if not _is_logged_in(page):
-            if not _login_account(page, acc):
+            token_val, native_cookies = None, []
+            for attempt in range(1, 3):
+                token_val, native_cookies = login_via_native_chrome(acc, proxy_url)
+                if token_val or any(c.get("name") == "access_token" and c.get("value") for c in (native_cookies or [])):
+                    break
+                if attempt == 1:
+                    log(f"[{acc_key}] Retrying native Chrome login (attempt 2/2)...", "WARN")
+
+            pw_cookies = convert_cdp_cookies_to_playwright(token_val, native_cookies)
+            if pw_cookies:
+                ctx.add_cookies(pw_cookies)
+                page.goto(URLS["home"], wait_until="domcontentloaded", timeout=35_000)
+                _human_pause(2.0, 3.0)
+
+            if not _is_logged_in(page):
+                log(f"[{acc_key}] Login failed after native Chrome attempts.", "ERROR")
                 return
+            log(f"[{acc_key}] Session verified on senkuro.com and saved.")
             sessions[acc_key] = ctx.storage_state()
             save_sessions(sessions)
 

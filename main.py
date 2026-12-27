@@ -1,3 +1,5 @@
+import os
+import shutil
 import random
 import time
 from datetime import datetime
@@ -164,17 +166,44 @@ def main():
 
     try:
         with sync_playwright() as p:
+            has_display = bool(os.environ.get("DISPLAY"))
             launch_args = [
-                "--disable-blink-features=AutomationControlled",
                 "--no-sandbox",
+                "--disable-setuid-sandbox",
+                "--test-type",
                 "--disable-dev-shm-usage",
+                "--disable-blink-features=AutomationControlled",
+                "--password-store=basic",
+                "--disable-save-password-bubble",
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--disable-background-timer-throttling",
+                "--disable-backgrounding-occluded-windows",
+                "--disable-renderer-backgrounding",
+                "--window-size=1280,900",
             ]
+            chrome_bin = next(
+                (c for c in ("/usr/bin/google-chrome-stable", "/usr/bin/google-chrome", shutil.which("google-chrome-stable"), shutil.which("google-chrome")) if c and os.path.exists(c)),
+                None,
+            )
             try:
-                browser = p.chromium.launch(headless=False, channel="chrome", args=launch_args)
-                log("Launched real headed Google Chrome via Xvfb.")
+                if chrome_bin:
+                    browser = p.chromium.launch(
+                        executable_path=chrome_bin,
+                        headless=not has_display,
+                        ignore_default_args=["--enable-automation"],
+                        args=launch_args,
+                    )
+                    log(f"Launched real Google Chrome ({chrome_bin}, headless={not has_display}).")
+                else:
+                    raise RuntimeError("google-chrome binary not found")
             except Exception as e:
-                log(f"System Chrome unavailable ({e}), falling back to headed Chromium.", "WARN")
-                browser = p.chromium.launch(headless=False, args=launch_args)
+                log(f"System Chrome unavailable ({e}), falling back to Chromium.", "WARN")
+                browser = p.chromium.launch(
+                    headless=not has_display,
+                    ignore_default_args=["--enable-automation"],
+                    args=launch_args,
+                )
             try:
                 while (time.time() - start_ts) < MAX_SESSION_SECONDS:
                     poll_commands(state)
