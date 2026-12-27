@@ -110,7 +110,16 @@ def _create_context(browser: Browser, proxy_url: str | None, stored_state: dict 
         kwargs["proxy"] = {"server": proxy_url}
     if stored_state:
         kwargs["storage_state"] = stored_state
-    return browser.new_context(**kwargs)
+    ctx = browser.new_context(**kwargs)
+    ctx.add_init_script(
+        """
+        Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+        Object.defineProperty(navigator, 'languages', { get: () => ['ru-RU', 'ru', 'uk-UA', 'en-US', 'en'] });
+        Object.defineProperty(navigator, 'plugins', { get: () => [1, 2, 3, 4, 5] });
+        window.chrome = window.chrome || { runtime: {} };
+        """
+    )
+    return ctx
 
 
 def _dismiss_age_gate(page: Page):
@@ -160,33 +169,101 @@ def _login_account(page: Page, acc: dict) -> bool:
 
         # Click header "Войти" button if visible, else navigate to /login
         login_trigger = page.locator("header a:has-text('Войти'), header button:has-text('Войти')").first
-        if login_trigger.is_visible(timeout=3000):
+        if login_trigger.is_visible(timeout=4000):
             login_trigger.click()
-            _human_pause(1.5, 2.5)
+            _human_pause(2.0, 3.0)
         else:
             page.goto(f"{BASE_URL}/login", wait_until="domcontentloaded", timeout=FIRST_LOGIN_TIMEOUT_MS)
-            _human_pause(1.5, 2.5)
+            _human_pause(2.0, 3.0)
 
         email_input = page.locator(
-            "input[type='email'], input[name='email'], input[placeholder*='mail' i], input[placeholder*='почт' i], input[name='login']"
+            "input[type='email'], input[placeholder*='Почт' i], input[name='email'], input[name='login']"
         ).first
         pass_input = page.locator("input[type='password']").first
 
         email_input.wait_for(state="visible", timeout=30_000)
-        email_input.fill(acc["email"])
-        _human_pause(0.6, 1.4)
-        pass_input.fill(acc["password"])
-        _human_pause(0.6, 1.4)
+        email_input.click()
+        email_input.fill("")
+        email_input.press_sequentially(acc["email"], delay=random.randint(25, 55))
+        _human_pause(0.5, 1.1)
 
-        submit_btn = page.locator("button[type='submit'], form button:has-text('Войти')").first
-        submit_btn.click()
+        pass_input.click()
+        pass_input.fill("")
+        pass_input.press_sequentially(acc["password"], delay=random.randint(25, 55))
+        _human_pause(0.8, 1.5)
+
+        # On sso.senkuro.org, "Войти" is <button type="button"> and starts disabled until inputs + Turnstile are ready
+        submit_btn = page.locator("button:has-text('Войти'), button[type='submit']").first
+        submit_btn.wait_for(state="visible", timeout=15_000)
+
+        # Wait up to 20s for button to become enabled (and Turnstile token if present)
+        enable_deadline = time.time() + 20.0
+        while time.time() < enable_deadline:
+            try:
+                is_disabled = submit_btn.is_disabled()
+                cls = (submit_btn.get_attribute("class") or "").lower()
+                if not is_disabled and "disabled" not in cls:
+                    break
+            except Exception:
+                pass
+            time.sleep(1.0)
+
+        # Also wait briefly for Cloudflare Turnstile token if hidden input exists
+        ts_deadline = time.time() + 12.0
+        while time.time() < ts_deadline:
+            try:
+                ts_val = page.evaluate(
+                    '''() => { const el = document.querySelector("input[name='cf-turnstile-response']"); return el ? el.value : 'NO_WIDGET'; }'''
+                )
+                if ts_val == "NO_WIDGET" or (isinstance(ts_val, str) and len(ts_val) > 10):
+                    break
+            except Exception:
+                break
+            time.sleep(1.0)
+
+        if not submit_btn.is_disabled():
+            submit_btn.click()
+        else:
+            log(f"[{acc_key}] Login button still disabled before click; pressing Enter.", "WARN")
+            pass_input.press("Enter")
 
         deadline = time.time() + (FIRST_LOGIN_TIMEOUT_MS / 1000.0)
+        reclicked = False
         while time.time() < deadline:
             time.sleep(3)
-            if "/login" not in page.url and _is_logged_in(page):
+            if "/login" not in page.url and "sso.senkuro.org" not in page.url and _is_logged_in(page):
                 log(f"[{acc_key}] Login succeeded.")
                 return True
+            # If still on SSO after 20s and button is enabled, retry click once
+            if not reclicked and (deadline - time.time()) < (FIRST_LOGIN_TIMEOUT_MS / 1000.0 - 20):
+                reclicked = True
+                try:
+                    if submit_btn.is_visible(timeout=1000) and not submit_btn.is_disabled():
+                        submit_btn.click()
+                except Exception:
+                    pass
+
+        # Collect safe diagnostic info on timeout (never log credentials)
+        try:
+            diag = page.evaluate(
+                """() => {
+                    const btn = Array.from(document.querySelectorAll('button')).find(b => (b.innerText || '').includes('Войти'));
+                    const ts = document.querySelector("input[name='cf-turnstile-response']");
+                    const iframes = Array.from(document.querySelectorAll('iframe')).map(f => f.src || '').filter(Boolean);
+                    const errs = Array.from(document.querySelectorAll('[class*="error" i], [class*="alert" i], [class*="toast" i], [role="alert"]'))
+                        .map(e => (e.innerText || '').trim()).filter(Boolean).slice(0, 3);
+                    return {
+                        btn_disabled: btn ? btn.disabled : null,
+                        btn_class: btn ? btn.className : null,
+                        turnstile_len: ts ? (ts.value || '').length : -1,
+                        iframes: iframes.slice(0, 3),
+                        errors: errs,
+                    };
+                }"""
+            )
+            log(f"[{acc_key}] Login diag: {diag}", "ERROR")
+        except Exception:
+            pass
         log(f"[{acc_key}] Login timed out after 2 minutes (URL: {page.url})", "ERROR")
         return False
     except Exception as e:

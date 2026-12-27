@@ -41,13 +41,20 @@ def _is_active_window(now: datetime) -> bool:
     return ACTIVE_START_HOUR <= now.hour < ACTIVE_END_HOUR
 
 
+def _is_sunday_mode(state: dict, now: datetime) -> bool:
+    today_str = now.strftime("%Y-%m-%d")
+    if state.get("force_farm_date") == today_str:
+        return False
+    return now.weekday() == 6
+
+
 def _account_needs_work(acc_key: str, state: dict, now: datetime) -> bool:
     rec = state.get("accounts", {}).get(acc_key)
     if not rec:
         return True  # Never initialized yet
 
     today_str = now.strftime("%Y-%m-%d")
-    is_sunday = now.weekday() == 6
+    is_sunday = _is_sunday_mode(state, now)
 
     # Pending promo code?
     for item in state.get("promo_queue", []):
@@ -68,7 +75,7 @@ def _account_needs_work(acc_key: str, state: dict, now: datetime) -> bool:
             return True
         return False
 
-    # Mon-Sat card-drop farming checks
+    # Mon-Sat (or /testfarm) card-drop farming checks
     if rec.get("drops_date") != today_str:
         return True
     cooldown_ok = (time.time() - float(rec.get("last_drop_ts", 0))) >= DROP_COOLDOWN_SECONDS
@@ -203,7 +210,7 @@ def main():
                                 proxy_url=proxy_url,
                                 state=state,
                                 sessions=sessions,
-                                is_sunday=(now.weekday() == 6),
+                                is_sunday=_is_sunday_mode(state, now),
                             )
                             consecutive_site_errors = 0
                         except SenkuroSiteError as e:

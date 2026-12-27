@@ -1,7 +1,8 @@
 import time
+from datetime import datetime
 import requests
 
-from config import RANK_EMOJI, RANK_ORDER, TELEGRAM_BOT_KEY, TELEGRAM_USER_ID
+from config import KYIV_TZ, RANK_EMOJI, RANK_ORDER, TELEGRAM_BOT_KEY, TELEGRAM_USER_ID
 from crypto_db import log
 
 
@@ -31,6 +32,7 @@ def poll_commands(state: dict) -> list[str]:
     Polls Telegram updates from the owner only.
     - `/resume` clears outage pause.
     - `/status` sends a brief current status.
+    - `/testfarm` enables full card-drop farming for today only (overrides Sunday pause for testing).
     - Any plain text (without `/`) is queued as a Senkuro promo code.
     """
     if not TELEGRAM_BOT_KEY or not TELEGRAM_USER_ID:
@@ -71,6 +73,14 @@ def poll_commands(state: dict) -> list[str]:
                 accs = state.get("accounts", {})
                 status = "На паузе" if state.get("paused") else "Работает"
                 send_message(f"Статус Deep Grind: {status}\nАккаунтов в базе: {len(accs)}/8\nПромокодов в очереди: {len(state.get('promo_queue', []))}")
+            elif low == "/testfarm":
+                today_str = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
+                state["force_farm_date"] = today_str
+                send_message(
+                    f"Тестовый режим фарма включён на сегодня ({today_str}). "
+                    "Запускаю полный цикл (включая чтение глав и дропы карт). Завтра расписание вернётся в обычный режим."
+                )
+                events.append("testfarm")
             elif not text.startswith("/") and 3 <= len(text) <= 40 and " " not in text:
                 existing = {p["code"] for p in state.get("promo_queue", [])}
                 if text not in existing:
