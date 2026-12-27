@@ -695,6 +695,16 @@ def _check_title_valid(page: Page, slug: str, state: dict) -> bool:
             if slug not in state.setdefault("bad_titles", []):
                 state["bad_titles"].append(slug)
             return False
+        read_check = page.locator(
+            "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
+            "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
+            "button:has-text('Начать читать'), a:has-text('Начать читать'), "
+            "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
+        ).first
+        if not read_check.is_visible(timeout=2000):
+            if slug not in state.setdefault("bad_titles", []):
+                state["bad_titles"].append(slug)
+            return False
         return True
     except Exception:
         return False
@@ -874,16 +884,50 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
             "els => [...new Set(els.map(e => e.getAttribute('href')))]",
         )
         manga_slugs = [s for s in (_normalize_manga_slug(h) for h in raw_links) if s]
-        target_slug = _pick_available_bookmark(manga_slugs, rec)
-        if not target_slug or not _check_title_valid(page, target_slug, state):
-            return False
+        now_ts = time.time()
+        cooldowns = rec.setdefault("title_cooldowns", {})
+        for s in list(cooldowns.keys()):
+            if now_ts >= float(cooldowns[s]):
+                cooldowns.pop(s, None)
+        candidates = [s for s in reversed(manga_slugs) if s not in cooldowns and s not in state.get("bad_titles", [])]
+        if not candidates:
+            candidates = [s for s in reversed(manga_slugs) if s not in state.get("bad_titles", [])]
 
-        read_btn = page.locator(
-            "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
-            "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
-            "button:has-text('Начать читать'), a:has-text('Начать читать'), a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
-        ).first
-        if not read_btn.is_visible(timeout=4000):
+        target_slug = None
+        read_btn = None
+        for cand in candidates:
+            if not _check_title_valid(page, cand, state):
+                # Auto-remove DMCA/invalid title from bookmarks so it never clogs the list again
+                try:
+                    bm_btn = page.locator("button:has-text('Читаю')").first
+                    if bm_btn.is_visible(timeout=1200):
+                        bm_btn.click()
+                        _human_pause(0.5, 0.9)
+                        rm_opt = page.locator(
+                            "button:has-text('Удалить'), [role='menuitem']:has-text('Удалить'), "
+                            "li:has-text('Удалить'), div:text-is('Удалить из списка'), span:text-is('Удалить')"
+                        ).first
+                        if rm_opt.is_visible(timeout=1500):
+                            rm_opt.click()
+                            _human_pause(0.8, 1.2)
+                            log(f"[{acc_key}] Removed DMCA/invalid bookmark: {cand}")
+                except Exception:
+                    pass
+                continue
+            btn_loc = page.locator(
+                "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
+                "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
+                "button:has-text('Начать читать'), a:has-text('Начать читать'), "
+                "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
+            ).first
+            if btn_loc.is_visible(timeout=3000):
+                target_slug = cand
+                read_btn = btn_loc
+                break
+
+        if not target_slug or read_btn is None:
+            log(f"[{acc_key}] No readable bookmark found among {len(manga_slugs)} bookmarks.", "WARN")
+            trace_event(acc_key, "farm_drop", False, page.url, {"reason": "no_readable_bookmark", "slugs": manga_slugs[:8], "dom": _dom_snapshot(page)})
             return False
         read_btn.click()
         _human_pause(2.0, 3.2)
@@ -1190,24 +1234,33 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         target_url = f"{BASE_URL}/users/{slug}" if slug else URLS["home"]
         page.goto(target_url, wait_until="domcontentloaded", timeout=25_000)
         _human_pause(1.2, 2.0)
-        if not _open_profile_menu(page, acc_key):
-            log(f"[{acc_key}] Could not open profile menu for quests; skipping quests this pass.", "WARN")
-            return
-        page.locator("text=Задания").first.click()
-        _human_pause(1.5, 2.2)
+        direct_btn = page.locator("button:has-text('Открыть задания')").first
+        if direct_btn.is_visible(timeout=2000):
+            direct_btn.click()
+            _human_pause(1.5, 2.2)
+        else:
+            if not _open_profile_menu(page, acc_key):
+                log(f"[{acc_key}] Could not open profile menu for quests; skipping quests this pass.", "WARN")
+                return
+            page.locator(":text-is('Задания'), a:has-text('Задания'), button:has-text('Задания'), div:text-is('Задания')").first.click()
+            _human_pause(1.5, 2.2)
 
-        personal_tab = page.locator("button:has-text('Личные'), [role='tab']:has-text('Личные')").first
-        if personal_tab.is_visible(timeout=2000):
+        personal_tab = page.locator("button:has-text('Личные'), [role='tab']:has-text('Личные'), div:text-is('Личные')").first
+        if personal_tab.is_visible(timeout=2500):
             personal_tab.click()
             _human_pause(0.8, 1.4)
 
-        modal = page.locator("[role='dialog'], main").first
-        modal_text = modal.inner_text(timeout=3000)
-        # Scroll modal once to also capture Weekly/Monthly personal quests
+        modal_text = page.locator("body").inner_text(timeout=4000)
+        # Scroll any scrollable quest modal container to capture Weekly/Monthly quests too
         try:
-            modal.evaluate("el => el.scrollTop = el.scrollHeight")
-            _human_pause(0.5, 0.9)
-            modal_text += "\n" + modal.inner_text(timeout=2000)
+            page.evaluate(
+                """() => {
+                    const els = Array.from(document.querySelectorAll('div')).filter(d => d.scrollHeight > d.clientHeight + 40 && d.clientHeight > 200);
+                    for (const el of els.slice(-3)) { el.scrollTop = el.scrollHeight; }
+                }"""
+            )
+            _human_pause(0.6, 1.0)
+            modal_text += "\n" + page.locator("body").inner_text(timeout=3000)
         except Exception:
             pass
 
@@ -1466,27 +1519,44 @@ def run_account_cycle(
             save_sessions(sessions)
             return
 
-        _sync_profile_and_cards(page, acc, rec)
+        # Sync profile/cards once when needed (first run or >2h since last sync) — never spam every 30s
+        if not rec.get("user_id") or not rec.get("slug") or (time.time() - float(rec.get("last_sync_ts", 0))) >= 7200:
+            _sync_profile_and_cards(page, acc, rec)
+            rec["last_sync_ts"] = time.time()
+
         _activate_pending_promos(page, acc_key, state)
 
-        # Run Personal quests every day (including Sunday); bookmarks are populated on-demand in _farm_one_card_drop
+        did_work = False
+        # 1. On Mon-Sat (or /testfarm): READ CHAPTERS & COLLECT CARD DROP FIRST so 3h 02m cooldown starts immediately!
+        if not is_sunday:
+            cooldown_ok = (time.time() - float(rec.get("last_drop_ts", 0))) >= DROP_COOLDOWN_SECONDS
+            if cooldown_ok and rec["drops_today"] < rec["drops_target"]:
+                if _farm_one_card_drop(page, acc_key, rec, state):
+                    did_work = True
+                else:
+                    rec["next_retry_ts"] = time.time() + 600
+
+        # 2. Personal quests AFTER reading (every day including Sunday)
         if rec.get("quests_checked_date") != today_str or (
             float(rec.get("contest_retry_ts", 0)) > 0
             and time.time() >= float(rec.get("contest_retry_ts", 0))
         ):
             _process_personal_quests(page, acc_key, rec, state)
+            if rec.get("quests_checked_date") == today_str:
+                did_work = True
+            else:
+                rec["next_retry_ts"] = max(float(rec.get("next_retry_ts", 0)), time.time() + 600)
 
-        if is_sunday:
-            if rec.get("sunday_pack_date") != today_str:
-                _roll_hardcore_packs(page, acc_key, rec)
-            _run_forge_craft(page, acc_key, rec)
-        else:
-            cooldown_ok = (time.time() - float(rec.get("last_drop_ts", 0))) >= DROP_COOLDOWN_SECONDS
-            if cooldown_ok and rec["drops_today"] < rec["drops_target"]:
-                _farm_one_card_drop(page, acc_key, rec, state)
-            _run_forge_craft(page, acc_key, rec)
+        # 3. Sunday Hardcore packs + Daily Forge craft
+        if is_sunday and rec.get("sunday_pack_date") != today_str:
+            _roll_hardcore_packs(page, acc_key, rec)
+            did_work = True
+        _run_forge_craft(page, acc_key, rec)
 
-        _sync_profile_and_cards(page, acc, rec)
+        if did_work:
+            rec["next_retry_ts"] = 0.0
+            _sync_profile_and_cards(page, acc, rec)
+            rec["last_sync_ts"] = time.time()
 
         rec["last_active_ts"] = time.time()
         sessions[acc_key] = ctx.storage_state()

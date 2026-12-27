@@ -56,6 +56,9 @@ def _account_needs_work(acc_key: str, state: dict, now: datetime) -> bool:
     if not rec:
         return True
 
+    if time.time() < float(rec.get("next_retry_ts", 0)):
+        return False
+
     today_str = now.strftime("%Y-%m-%d")
     is_sunday = _is_sunday_mode(state, now)
 
