@@ -139,3 +139,10 @@ Please use the Async API instead.
 Please use the Async API instead.
 [2026-12-27 17:13:43] [ERROR] [acc_2] Login failed after native Chrome attempts. Diag: CAMOUFOX_EXC|It looks like you are using Playwright Sync API inside the asyncio loop.
 Please use the Async API instead.
+[2026-12-27 17:14:01] [ERROR] [acc_8] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+[2026-12-27 17:14:01] [WARN] [acc_8] Rotating to fresh Opera VPN IP for attempt 2/2...
+[2026-12-27 17:14:29] [ERROR] [acc_8] Camoufox login exception: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+[2026-12-27 17:14:29] [ERROR] [acc_8] Login failed after native Chrome attempts. Diag: CAMOUFOX_EXC|It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
