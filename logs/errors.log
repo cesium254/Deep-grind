@@ -114,3 +114,7 @@ Please use the Async API instead.
 Please use the Async API instead.
 [2026-12-27 17:09:55] [ERROR] [acc_2] Login failed after native Chrome attempts. Diag: CAMOUFOX_EXC|It looks like you are using Playwright Sync API inside the asyncio loop.
 Please use the Async API instead.
+[2026-12-27 17:10:42] [ERROR] [acc_6] Unexpected error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://senkuro.com/
+Call log:
+  - navigating to "https://senkuro.com/", waiting until "domcontentloaded"
+
