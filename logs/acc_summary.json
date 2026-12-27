@@ -1,18 +1,18 @@
 {
   "version": "2.5",
-  "updated_at": "2026-12-27 20:05:53",
+  "updated_at": "2026-12-27 20:07:20",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:51",
+          "ts": "2026-12-27 20:07:16",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -128,7 +128,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:47",
+          "ts": "2026-12-27 20:07:11",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -138,7 +138,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:36",
+          "ts": "2026-12-27 20:07:01",
           "ok": false,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -246,7 +246,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:36",
+        "ts": "2026-12-27 20:07:01",
         "step": "quests_done",
         "url": "https://senkuro.com/users/longer",
         "detail": {
@@ -356,7 +356,7 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -367,14 +367,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:51",
+          "ts": "2026-12-27 20:07:20",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -490,7 +490,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:47",
+          "ts": "2026-12-27 20:07:17",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -500,7 +500,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:36",
+          "ts": "2026-12-27 20:07:06",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -608,7 +608,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:36",
+        "ts": "2026-12-27 20:07:06",
         "step": "quests_done",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -718,7 +718,7 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -729,14 +729,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:50",
+          "ts": "2026-12-27 20:07:17",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -852,7 +852,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:45",
+          "ts": "2026-12-27 20:07:13",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -862,7 +862,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:34",
+          "ts": "2026-12-27 20:07:02",
           "ok": false,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -970,7 +970,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:34",
+        "ts": "2026-12-27 20:07:02",
         "step": "quests_done",
         "url": "https://senkuro.com/users/sadly",
         "detail": {
@@ -1080,7 +1080,7 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -1091,14 +1091,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:53",
+          "ts": "2026-12-27 20:07:18",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 113,
+            "coins": 136,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1214,7 +1214,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:49",
+          "ts": "2026-12-27 20:07:14",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -1224,7 +1224,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:37",
+          "ts": "2026-12-27 20:07:02",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1332,7 +1332,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:37",
+        "ts": "2026-12-27 20:07:02",
         "step": "quests_done",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1442,7 +1442,7 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 113,
+        "coins": 136,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -1453,14 +1453,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:50",
+          "ts": "2026-12-27 20:07:17",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1576,7 +1576,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:46",
+          "ts": "2026-12-27 20:07:13",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -1586,7 +1586,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:35",
+          "ts": "2026-12-27 20:07:02",
           "ok": false,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1694,7 +1694,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:35",
+        "ts": "2026-12-27 20:07:02",
         "step": "quests_done",
         "url": "https://senkuro.com/users/sunni",
         "detail": {
@@ -1804,7 +1804,7 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -1815,14 +1815,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:50",
+          "ts": "2026-12-27 20:07:15",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1938,7 +1938,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:46",
+          "ts": "2026-12-27 20:07:11",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -1948,7 +1948,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:35",
+          "ts": "2026-12-27 20:07:01",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2056,7 +2056,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:35",
+        "ts": "2026-12-27 20:07:01",
         "step": "quests_done",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -2166,7 +2166,7 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -2177,14 +2177,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:52",
+          "ts": "2026-12-27 20:07:19",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2300,7 +2300,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:47",
+          "ts": "2026-12-27 20:07:16",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -2310,7 +2310,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:36",
+          "ts": "2026-12-27 20:07:04",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2418,7 +2418,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:36",
+        "ts": "2026-12-27 20:07:04",
         "step": "quests_done",
         "url": "https://senkuro.com/users/macler",
         "detail": {
@@ -2528,7 +2528,7 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
@@ -2539,14 +2539,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:05:52",
+          "ts": "2026-12-27 20:07:20",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 103,
+            "coins": 126,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2662,7 +2662,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:05:47",
+          "ts": "2026-12-27 20:07:16",
           "ok": true,
           "url": "https://senkuro.com/manga/wu-lian-dian-feng",
           "detail": {
@@ -2672,7 +2672,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:05:37",
+          "ts": "2026-12-27 20:07:04",
           "ok": false,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2780,7 +2780,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-27 20:05:37",
+        "ts": "2026-12-27 20:07:04",
         "step": "quests_done",
         "url": "https://senkuro.com/users/natervibe",
         "detail": {
@@ -2890,7 +2890,7 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 103,
+        "coins": 126,
         "cards_total": 0,
         "drops_today": 0,
         "quests_checked_date": "",
