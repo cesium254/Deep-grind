@@ -163,6 +163,21 @@ def _is_logged_in(page: Page) -> bool:
 def _login_account(page: Page, acc: dict) -> bool:
     acc_key = acc["key"]
     log(f"[{acc_key}] Performing initial login (up to 2 min timeout)...")
+    auth_responses = []
+
+    def _on_auth_resp(resp):
+        try:
+            if resp.request.method == "POST" and ("senkuro" in resp.url or "sso" in resp.url):
+                body = ""
+                try:
+                    body = resp.text()[:250].replace("\n", " ")
+                except Exception:
+                    pass
+                auth_responses.append(f"{resp.status} {resp.url.split('?')[0]} -> {body}")
+        except Exception:
+            pass
+
+    page.on("response", _on_auth_resp)
     try:
         page.goto(URLS["home"], wait_until="domcontentloaded", timeout=FIRST_LOGIN_TIMEOUT_MS)
         _human_pause(1.8, 3.0)
@@ -252,16 +267,17 @@ def _login_account(page: Page, acc: dict) -> bool:
                     const iframes = Array.from(document.querySelectorAll('iframe')).map(f => f.src || '').filter(Boolean);
                     const errs = Array.from(document.querySelectorAll('[class*="error" i], [class*="alert" i], [class*="toast" i], [role="alert"]'))
                         .map(e => (e.innerText || '').trim()).filter(Boolean).slice(0, 3);
+                    const bodyText = (document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 280);
                     return {
                         btn_disabled: btn ? btn.disabled : null,
-                        btn_class: btn ? btn.className : null,
                         turnstile_len: ts ? (ts.value || '').length : -1,
                         iframes: iframes.slice(0, 3),
                         errors: errs,
+                        body: bodyText,
                     };
                 }"""
             )
-            log(f"[{acc_key}] Login diag: {diag}", "ERROR")
+            log(f"[{acc_key}] Login diag: {diag} | POSTs: {auth_responses[-3:]}", "ERROR")
         except Exception:
             pass
         log(f"[{acc_key}] Login timed out after 2 minutes (URL: {page.url})", "ERROR")
@@ -269,6 +285,11 @@ def _login_account(page: Page, acc: dict) -> bool:
     except Exception as e:
         log(f"[{acc_key}] Login error: {e}", "ERROR")
         return False
+    finally:
+        try:
+            page.remove_listener("response", _on_auth_resp)
+        except Exception:
+            pass
 
 
 def _open_profile_menu(page: Page) -> bool:

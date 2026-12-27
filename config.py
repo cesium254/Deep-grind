@@ -1,7 +1,7 @@
 import os
 from zoneinfo import ZoneInfo
 
-BOT_VERSION = "1.3"
+BOT_VERSION = "1.4"
 KYIV_TZ = ZoneInfo("Europe/Kyiv")
 
 BASE_URL = "https://senkuro.com"
@@ -55,7 +55,7 @@ RANK_ORDER = ["R", "S", "A", "B", "C", "D", "F"]
 RANK_EMOJI = {
     "R": "💎 R",
     "S": "🟥 S",
-    "A": "🟨 A",
+    "A": "🟧 A",
     "B": "🟪 B",
     "C": "🟦 C",
     "D": "🟩 D",
