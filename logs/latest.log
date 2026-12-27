@@ -1508,3 +1508,43 @@ Call log:
 [2026-12-27 20:12:17] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:12:18] [INFO] [acc_2] (sadly) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:12:19] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:24] [WARN] [acc_5] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:24] [WARN] [acc_4] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:24] [WARN] [acc_7] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:25] [WARN] [acc_6] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:25] [WARN] [acc_1] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:26] [WARN] [acc_3] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:26] [WARN] [acc_2] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:26] [WARN] [acc_8] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:12:38] [INFO] [acc_4] (longer) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:39] [INFO] [acc_5] (sunni) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:40] [INFO] [acc_7] (macler) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:40] [INFO] [acc_6] (forge99) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:41] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:41] [INFO] [acc_2] (sadly) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:41] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:12:41] [INFO] [acc_1] (veter) Lv.0 | Coins: 136 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
