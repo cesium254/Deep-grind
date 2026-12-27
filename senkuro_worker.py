@@ -164,10 +164,11 @@ def _login_account(page: Page, acc: dict) -> bool:
     acc_key = acc["key"]
     log(f"[{acc_key}] Performing initial login (up to 2 min timeout)...")
     auth_responses = []
+    console_errs = []
 
     def _on_auth_resp(resp):
         try:
-            if resp.request.method == "POST" and ("senkuro" in resp.url or "sso" in resp.url):
+            if resp.request.method == "POST" and ("senkuro" in resp.url or "sso" in resp.url or "turnstile" in resp.url):
                 body = ""
                 try:
                     body = resp.text()[:250].replace("\n", " ")
@@ -177,7 +178,12 @@ def _login_account(page: Page, acc: dict) -> bool:
         except Exception:
             pass
 
+    def _on_console(msg):
+        if msg.type in ("error", "warning"):
+            console_errs.append(f"[{msg.type}] {msg.text[:140]}")
+
     page.on("response", _on_auth_resp)
+    page.on("console", _on_console)
     try:
         page.goto(URLS["home"], wait_until="domcontentloaded", timeout=FIRST_LOGIN_TIMEOUT_MS)
         _human_pause(1.8, 3.0)
@@ -277,7 +283,7 @@ def _login_account(page: Page, acc: dict) -> bool:
                     };
                 }"""
             )
-            log(f"[{acc_key}] Login diag: {diag} | POSTs: {auth_responses[-3:]}", "ERROR")
+            log(f"[{acc_key}] Login diag: {diag} | POSTs: {auth_responses[-4:]} | Console: {console_errs[-3:]}", "ERROR")
         except Exception:
             pass
         log(f"[{acc_key}] Login timed out after 2 minutes (URL: {page.url})", "ERROR")
@@ -288,6 +294,7 @@ def _login_account(page: Page, acc: dict) -> bool:
     finally:
         try:
             page.remove_listener("response", _on_auth_resp)
+            page.remove_listener("console", _on_console)
         except Exception:
             pass
 

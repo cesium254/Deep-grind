@@ -164,14 +164,17 @@ def main():
 
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(
-                headless=True,
-                args=[
-                    "--disable-blink-features=AutomationControlled",
-                    "--no-sandbox",
-                    "--disable-dev-shm-usage",
-                ],
-            )
+            launch_args = [
+                "--disable-blink-features=AutomationControlled",
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+            ]
+            try:
+                browser = p.chromium.launch(headless=False, channel="chrome", args=launch_args)
+                log("Launched real headed Google Chrome via Xvfb.")
+            except Exception as e:
+                log(f"System Chrome unavailable ({e}), falling back to headed Chromium.", "WARN")
+                browser = p.chromium.launch(headless=False, args=launch_args)
             try:
                 while (time.time() - start_ts) < MAX_SESSION_SECONDS:
                     poll_commands(state)
