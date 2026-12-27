@@ -1450,3 +1450,52 @@ Call log:
 [2026-12-27 20:10:01] [INFO] [acc_6] (forge99) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:10:02] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-27 20:10:03] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:36] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-27 20:10:55] [INFO] [acc_4] (longer) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:56] [INFO] [acc_6] (forge99) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:56] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:57] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:57] [INFO] [acc_5] (sunni) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:57] [INFO] [acc_2] (sadly) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:57] [INFO] [acc_1] (veter) Lv.0 | Coins: 136 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:10:58] [INFO] [acc_7] (macler) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:02] [WARN] [acc_4] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:04] [WARN] [acc_6] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:05] [WARN] [acc_3] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:05] [WARN] [acc_2] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:05] [WARN] [acc_8] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:05] [WARN] [acc_5] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:06] [WARN] [acc_1] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:06] [WARN] [acc_7] Quests processing warning: Locator.inner_text: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[role='dialog'], main").first
+
+[2026-12-27 20:11:16] [INFO] [acc_4] (longer) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:19] [INFO] [acc_6] (forge99) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:19] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:19] [INFO] [acc_3] (vortex) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:20] [INFO] [acc_1] (veter) Lv.0 | Coins: 136 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:20] [INFO] [acc_2] (sadly) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:20] [INFO] [acc_5] (sunni) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-27 20:11:21] [INFO] [acc_7] (macler) Lv.0 | Coins: 126 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
