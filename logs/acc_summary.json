@@ -1,11 +1,11 @@
 {
   "version": "2.5",
-  "updated_at": "2026-12-27 20:11:21",
+  "updated_at": "2026-12-27 20:12:19",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:16",
+          "ts": "2026-12-27 20:12:16",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -367,7 +367,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:19",
+          "ts": "2026-12-27 20:12:17",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -729,7 +729,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:20",
+          "ts": "2026-12-27 20:12:18",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -1091,7 +1091,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:20",
+          "ts": "2026-12-27 20:12:17",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1453,7 +1453,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:20",
+          "ts": "2026-12-27 20:12:15",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1815,7 +1815,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:19",
+          "ts": "2026-12-27 20:12:16",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2177,7 +2177,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:21",
+          "ts": "2026-12-27 20:12:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2539,7 +2539,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:11:19",
+          "ts": "2026-12-27 20:12:19",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
