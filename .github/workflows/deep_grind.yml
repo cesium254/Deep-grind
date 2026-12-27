@@ -32,7 +32,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
-              --data-urlencode "text=🔄 Получена новая версия Deep Grind v2.1 (Camoufox) — устанавливаю окружение (2-3 мин)..." >/dev/null || true
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v2.5 — устанавливаю окружение (2-3 мин)..." >/dev/null || true
           fi
 
       - name: Checkout main
@@ -95,7 +95,7 @@ jobs:
             git push -u origin db
           fi
 
-      - name: Run Deep Grind v2.1
+      - name: Run Deep Grind v2.5
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}

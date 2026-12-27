@@ -513,39 +513,59 @@ def _is_logged_in(page: Page) -> bool:
 def _open_profile_menu(page: Page, acc_key: str) -> bool:
     """
     Opens the top-right user profile dropdown (.nav-avatar) so 'Задания' / 'Активировать промокод' are visible.
-    Never clicks Уведомление / Сообщения / Закладки.
+    Waits for Nuxt hydration, clears any overlay with Escape, and clicks .nav-avatar once (no double-toggle).
     """
-    if page.locator("text=Задания").first.is_visible(timeout=600):
+    quest_loc = page.locator(":text-is('Задания'), a:has-text('Задания'), button:has-text('Задания'), div:text-is('Задания')").first
+    if quest_loc.is_visible(timeout=600):
         return True
 
-    # 1. Exact verified live class from Senkuro header DOM: .nav-avatar
+    try:
+        page.wait_for_load_state("networkidle", timeout=5000)
+    except Exception:
+        pass
+    try:
+        page.keyboard.press("Escape")
+        time.sleep(0.3)
+    except Exception:
+        pass
+
     avatar_selectors = [
         "header .nav-avatar",
         ".nav-avatar",
         "header [class*='nav-avatar' i]",
-        "[data-testid='user-menu']",
     ]
-    for sel in avatar_selectors:
-        try:
-            el = page.locator(sel).first
-            if el.is_visible(timeout=1500):
-                el.click()
-                _human_pause(0.9, 1.5)
-                if page.locator("text=Задания").first.is_visible(timeout=2500):
-                    return True
-                # Some builds require real mouse click at the center of .nav-avatar
-                box = el.bounding_box()
-                if box and box["width"] > 0:
-                    page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
-                    _human_pause(0.9, 1.5)
-                    if page.locator("text=Задания").first.is_visible(timeout=2500):
+    for attempt in range(2):
+        for sel in avatar_selectors:
+            try:
+                el = page.locator(sel).first
+                if el.is_visible(timeout=2000):
+                    if attempt == 0:
+                        el.click(force=True)
+                    else:
+                        box = el.bounding_box()
+                        if box and box["width"] > 0:
+                            page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+                    _human_pause(1.0, 1.6)
+                    if quest_loc.is_visible(timeout=2500):
                         return True
-                # Stop immediately after clicking .nav-avatar so we capture its exact dropdown DOM
-                break
-        except Exception:
-            continue
+                    break
+            except Exception:
+                continue
+        if attempt == 0:
+            # Wait a moment for late Nuxt hydration and try once more
+            time.sleep(1.5)
 
-    trace_event(acc_key, "open_profile_menu", False, page.url, _dom_snapshot(page))
+    snap = _dom_snapshot(page)
+    try:
+        snap["popovers"] = page.evaluate(
+            """() => Array.from(document.querySelectorAll('[role="menu"], [class*="popover" i], [class*="dropdown" i], [class*="menu" i], [class*="modal" i]'))
+                .filter(el => { const r = el.getBoundingClientRect(); return r.width > 40 && r.height > 40; })
+                .map(el => (el.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 180))
+                .filter(Boolean).slice(0, 6)"""
+        )
+    except Exception:
+        pass
+    trace_event(acc_key, "open_profile_menu", False, page.url, snap)
     return False
 
 
@@ -767,7 +787,8 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
                 _human_pause(0.7, 1.3)
                 opt = page.locator(
                     "button:has-text('Читаю'), [role='menuitem']:has-text('Читаю'), "
-                    "[role='option']:has-text('Читаю'), li:has-text('Читаю'), text=Читаю"
+                    "[role='option']:has-text('Читаю'), li:has-text('Читаю'), "
+                    "div:text-is('Читаю'), span:text-is('Читаю')"
                 ).first
                 if opt.is_visible(timeout=2200):
                     opt.click()
@@ -780,8 +801,11 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
                     consecutive_misses += 1
                     if consecutive_misses == 1:
                         trace_event(acc_key, "bookmarks_opt_miss", False, page.url, _dom_snapshot(page))
-            except Exception:
+            except Exception as bm_err:
                 consecutive_misses += 1
+                if consecutive_misses == 1:
+                    log(f"[{acc_key}] Bookmark click error on {t_slug}: {bm_err}", "WARN")
+                    trace_event(acc_key, "bookmarks_exc", False, page.url, {"slug": t_slug, "error": str(bm_err)[:300], "dom": _dom_snapshot(page)})
                 continue
         trace_event(acc_key, "bookmarks", added >= min_count or added > 0, page.url, {"count": added, "slugs": sorted(existing_slugs)[:10]})
     except Exception as e:
@@ -809,7 +833,7 @@ def _try_collect_card_drop(page: Page, acc_key: str) -> bool:
                 el.click()
                 time.sleep(0.75)
                 for _ in range(5):
-                    cont = page.locator(".modal-drop__info, [class*='modal-drop__info'], text=Нажми, чтобы продолжить").first
+                    cont = page.locator(".modal-drop__info, [class*='modal-drop__info'], :text('Нажми, чтобы продолжить')").first
                     if cont.is_visible(timeout=600):
                         cont.click()
                         _human_pause(0.6, 1.1)
@@ -937,7 +961,7 @@ def _do_quest_subscribe_team(page: Page, acc_key: str):
         if unsub_menu.is_visible(timeout=3000):
             unsub_menu.click()
             _human_pause(0.8, 1.5)
-            unsub_confirm = page.locator("button:has-text('Отписаться'), text=Отписаться").first
+            unsub_confirm = page.locator("button:has-text('Отписаться'), :text-is('Отписаться')").first
             if unsub_confirm.is_visible(timeout=2000):
                 unsub_confirm.click()
                 _human_pause(0.8, 1.2)
@@ -1162,7 +1186,9 @@ def _run_forge_split_once(page: Page, acc_key: str, rec: dict):
 
 def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
     try:
-        page.goto(URLS["home"], wait_until="domcontentloaded", timeout=25_000)
+        slug = rec.get("slug")
+        target_url = f"{BASE_URL}/users/{slug}" if slug else URLS["home"]
+        page.goto(target_url, wait_until="domcontentloaded", timeout=25_000)
         _human_pause(1.2, 2.0)
         if not _open_profile_menu(page, acc_key):
             log(f"[{acc_key}] Could not open profile menu for quests; skipping quests this pass.", "WARN")
