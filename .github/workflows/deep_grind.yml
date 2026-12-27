@@ -32,7 +32,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
-              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.6 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.7 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
           fi
 
       - name: Checkout main
@@ -73,13 +73,13 @@ jobs:
             git init
             git checkout --orphan db
             git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-            echo '{"version":"1.6","paused":false}' > state.json
+            echo '{"version":"1.7","paused":false}' > state.json
             git add state.json
             git commit -m "db: initialize state branch"
             git push -u origin db
           fi
 
-      - name: Run Deep Grind v1.6
+      - name: Run Deep Grind v1.7
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
@@ -87,8 +87,8 @@ jobs:
           STATE_DIR: state_db
           EVENT_NAME: ${{ github.event_name }}
         run: |
-          (which xvfb-run >/dev/null 2>&1 && which xdotool >/dev/null 2>&1) || (sudo apt-get update && sudo apt-get install -y xvfb xdotool)
-          xvfb-run -a --server-args="-screen 0 1366x820x24" python3 main.py
+          (which xvfb-run >/dev/null 2>&1 && which xdotool >/dev/null 2>&1 && which openbox >/dev/null 2>&1) || (sudo apt-get update && sudo apt-get install -y xvfb xdotool openbox)
+          xvfb-run -a --server-args="-screen 0 1280x900x24" bash -c "(openbox >/dev/null 2>&1 &) ; sleep 1 && python3 main.py"
 
       - name: Final DB & Logs Flush
         if: always()

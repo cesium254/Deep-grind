@@ -16,12 +16,17 @@ class OperaProxyPool:
         self.used_ips: set[str] = set()
         self.binary = shutil.which("opera-proxy") or "./opera-proxy"
 
-    def ensure_proxy(self, acc_key: str, slot_index: int) -> str | None:
+    def rotate_proxy(self, acc_key: str, slot_index: int, prefer_countries: list[str] | None = None) -> str | None:
+        self._stop_one(acc_key)
+        self.proxies.pop(acc_key, None)
+        return self.ensure_proxy(acc_key, slot_index, prefer_countries=prefer_countries)
+
+    def ensure_proxy(self, acc_key: str, slot_index: int, prefer_countries: list[str] | None = None) -> str | None:
         if acc_key in self.proxies:
             return self.proxies[acc_key]["url"]
 
         port = self.base_port + slot_index
-        countries = ["EU", "AM", "EU", "AS"]
+        countries = prefer_countries or ["AM", "EU", "AS", "EU"]
 
         for attempt in range(4):
             country = countries[attempt % len(countries)]

@@ -109,7 +109,7 @@ def _run_xdotool(args_list: list[str]) -> None:
         pass
 
 
-def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict]]:
+def login_via_native_chrome(acc: dict, proxy_url: str | None, bypass_cf: bool = False) -> tuple[str | None, list[dict]]:
     """
     Battle-tested native Google Chrome login (ported from working check_senkuro.py v43.0):
     Launches /usr/bin/google-chrome-stable WITHOUT Playwright attached (so Cloudflare Turnstile
@@ -334,7 +334,8 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
         "--window-size=1280,900",
     ]
     if proxy_url:
-        args.extend([f"--proxy-server={proxy_url}", "--proxy-bypass-list=<-loopback>"])
+        bypass = "<-loopback>;challenges.cloudflare.com" if bypass_cf else "<-loopback>"
+        args.extend([f"--proxy-server={proxy_url}", f"--proxy-bypass-list={bypass}"])
     args.append("https://senkuro.com/")
 
     log(f"[{acc_key}] Starting native Chrome login (CDP=:{cdp_port}, proxy={proxy_url})...")
@@ -383,9 +384,11 @@ def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | Non
                 continue
 
             stage = st.get("stage", "")
-            if stage != last_stage:
-                last_stage = stage
-                log(f"[{acc_key}] Native login stage: {stage} (tsLen={st.get('tsLen', '-')})")
+            cur_txt = str(st.get("txt") or "")
+            sig = f"{stage}|ts={st.get('tsLen', '-')}|u={st.get('uOk', '-')}|p={st.get('pOk', '-')}|{cur_txt[:100]}"
+            if sig != last_stage:
+                last_stage = sig
+                log(f"[{acc_key}] Native login: {sig}")
 
             if stage == "TOKEN_OK" and st.get("token"):
                 access_token_found = str(st["token"]).strip()

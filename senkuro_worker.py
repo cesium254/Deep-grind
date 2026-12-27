@@ -1038,7 +1038,7 @@ def run_account_cycle(
         if not _is_logged_in(page):
             token_val, native_cookies = None, []
             for attempt in range(1, 3):
-                token_val, native_cookies = login_via_native_chrome(acc, proxy_url)
+                token_val, native_cookies = login_via_native_chrome(acc, proxy_url, bypass_cf=(attempt > 1))
                 if token_val or any(c.get("name") == "access_token" and c.get("value") for c in (native_cookies or [])):
                     break
                 if attempt == 1:
