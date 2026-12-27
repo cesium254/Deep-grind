@@ -103,3 +103,4 @@
 [2026-12-27 16:08:45] [INFO] [acc_6] Starting native Chrome login (CDP=:26416, proxy=http://127.0.0.1:18087)...
 [2026-12-27 16:08:46] [INFO] [acc_6] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
 [2026-12-27 16:08:47] [INFO] [acc_6] Native login stage: SSO_FORM (tsLen=0)
+[2026-12-27 16:11:10] [INFO] === Deep Grind v1.7 started (event=push) | Accounts: 8 | Paused: False ===
