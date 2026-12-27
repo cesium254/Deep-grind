@@ -1,21 +1,25 @@
+import base64
+import json
+import os
+import subprocess
+import sys
 import time
 from crypto_db import log
 
 
-def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
+def _camoufox_worker_main(acc: dict, proxy_url: str | None) -> dict:
     """
-    v2.0 Anti-detect Firefox login via Camoufox (ZERO Chrome CDP / ZERO Runtime.evaluate):
-    - Matches timezone, locale, geolocation, and WebRTC to the Opera VPN exit IP (geoip=True).
-    - Opens senkuro.com -> clicks 'Войти' -> fills email/password naturally -> clicks 'Войти' ONCE.
-    - Waits patiently for Cloudflare Turnstile invisible check to finish and redirect back with access_token.
-    Returns: (access_token, cookies_list, err_png_bytes, diag_str)
+    Runs inside an isolated subprocess (clean thread, zero conflict with main.py's sync_playwright loop).
+    Returns dict: {"token": str|None, "cookies": list, "err_png_b64": str, "diag": str}
     """
     acc_key = acc["key"]
+    result = {"token": None, "cookies": [], "err_png_b64": "", "diag": "INIT"}
+
     try:
         from camoufox.sync_api import Camoufox
     except Exception as e:
-        log(f"[{acc_key}] Camoufox import failed: {e}", "ERROR")
-        return None, [], None, f"Camoufox import failed: {e}"
+        result["diag"] = f"CAMOUFOX_IMPORT_ERR|{e}"
+        return result
 
     kwargs: dict = {
         "headless": False,
@@ -26,12 +30,6 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
         kwargs["proxy"] = {"server": proxy_url}
         kwargs["geoip"] = True
 
-    log(f"[{acc_key}] Starting Camoufox anti-detect Firefox login v2.0 (proxy={proxy_url})...")
-    access_token: str | None = None
-    all_cookies: list[dict] = []
-    err_png: bytes | None = None
-    diag_str = "INIT"
-
     try:
         with Camoufox(**kwargs) as browser:
             page = browser.new_page()
@@ -40,14 +38,12 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
             page.goto("https://senkuro.com/", wait_until="domcontentloaded", timeout=45_000)
             time.sleep(2.5)
 
-            # Click "Войти" button on senkuro.com
             login_btn = page.locator("a:has-text('Войти'), button:has-text('Войти')").first
             if login_btn.is_visible(timeout=8000):
                 login_btn.click()
             else:
                 page.goto("https://sso.senkuro.org/auth/login", wait_until="domcontentloaded", timeout=40_000)
 
-            # Wait for SSO login form
             pass_input = page.locator("input[type='password']").first
             pass_input.wait_for(state="visible", timeout=25_000)
             time.sleep(1.5)
@@ -67,22 +63,20 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
 
             submit_btn = page.locator("button:has-text('Войти'), button[type='submit']").first
             submit_btn.click()
-            log(f"[{acc_key}] Camoufox submitted SSO form, waiting for Turnstile & redirect...")
 
             start_t = time.time()
             retried_after_err = False
             while time.time() - start_t < 75.0:
                 time.sleep(2.0)
 
-                # Check cookies on senkuro.com
                 try:
                     cur_cookies = page.context.cookies()
                     for c in cur_cookies:
                         if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
-                            access_token = str(c["value"])
-                            all_cookies = cur_cookies
-                            log(f"[{acc_key}] Camoufox login SUCCEEDED! (token len={len(access_token)})")
-                            return access_token, all_cookies, None, "TOKEN_OK"
+                            result["token"] = str(c["value"])
+                            result["cookies"] = cur_cookies
+                            result["diag"] = "TOKEN_OK"
+                            return result
                 except Exception:
                     pass
 
@@ -100,7 +94,6 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
                         pass
                     continue
 
-                # Check page status text
                 try:
                     body_txt = (page.inner_text("body") or "").replace("\n", " ")
                     body_clean = " ".join(body_txt.split())
@@ -108,10 +101,9 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
                     body_clean = ""
 
                 if "Ошибка при прохождении капчи" in body_clean:
-                    diag_str = f"CAMOUFOX_CAPTCHA_ERR|{cur_url}|{body_clean[:220]}"
+                    result["diag"] = f"CAMOUFOX_CAPTCHA_ERR|{cur_url}|{body_clean[:220]}"
                     if not retried_after_err and (time.time() - start_t) > 12.0:
                         retried_after_err = True
-                        log(f"[{acc_key}] Camoufox saw captcha error, waiting 4s and clicking Войти once more...", "WARN")
                         time.sleep(4.0)
                         try:
                             if submit_btn.is_visible(timeout=2000) and not submit_btn.is_disabled():
@@ -119,34 +111,81 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
                         except Exception:
                             pass
                 elif "Неверн" in body_clean or "не найден" in body_clean.lower():
-                    diag_str = f"CAMOUFOX_BAD_CREDS|{cur_url}|{body_clean[:220]}"
-                    log(f"[{acc_key}] Camoufox credentials error: {body_clean[:180]}", "ERROR")
+                    result["diag"] = f"CAMOUFOX_BAD_CREDS|{cur_url}|{body_clean[:220]}"
                     break
                 else:
-                    diag_str = f"CAMOUFOX_WAIT|{cur_url}|{body_clean[:220]}"
+                    result["diag"] = f"CAMOUFOX_WAIT|{cur_url}|{body_clean[:220]}"
 
-            # Timed out or failed — collect cookies & diagnostic screenshot
             try:
-                all_cookies = page.context.cookies()
-                for c in all_cookies:
+                cur_cookies = page.context.cookies()
+                for c in cur_cookies:
                     if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
-                        access_token = str(c["value"])
-                        return access_token, all_cookies, None, "TOKEN_OK"
+                        result["token"] = str(c["value"])
+                        result["cookies"] = cur_cookies
+                        result["diag"] = "TOKEN_OK"
+                        return result
+                result["cookies"] = cur_cookies
             except Exception:
                 pass
             try:
-                err_png = page.screenshot(type="png")
+                png = page.screenshot(type="png")
+                result["err_png_b64"] = base64.b64encode(png).decode("ascii")
             except Exception:
                 pass
     except Exception as e:
-        diag_str = f"CAMOUFOX_EXC|{e}"
-        log(f"[{acc_key}] Camoufox login exception: {e}", "ERROR")
+        result["diag"] = f"CAMOUFOX_EXC|{e}"
 
-    return access_token, all_cookies, err_png, diag_str
+    return result
+
+
+def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
+    """
+    Launches Camoufox login in an isolated subprocess so it NEVER conflicts with
+    main.py's active Playwright sync_api event loop.
+    Credentials are passed via stdin JSON (never in CLI arguments).
+    """
+    acc_key = acc["key"]
+    log(f"[{acc_key}] Starting Camoufox anti-detect Firefox login v2.1 (proxy={proxy_url})...")
+    payload = json.dumps({"acc": acc, "proxy_url": proxy_url}, ensure_ascii=False)
+    try:
+        proc = subprocess.run(
+            [sys.executable, os.path.abspath(__file__), "--camoufox-worker"],
+            input=payload,
+            capture_output=True,
+            text=True,
+            timeout=130,
+        )
+        stdout = (proc.stdout or "").strip()
+        marker = "CAMOUFOX_RESULT_JSON:"
+        data = None
+        for line in reversed(stdout.splitlines()):
+            if line.startswith(marker):
+                data = json.loads(line[len(marker):])
+                break
+        if not data:
+            stderr_tail = (proc.stderr or "").strip().replace("\n", " ")[:240]
+            log(f"[{acc_key}] Camoufox worker returned no result (rc={proc.returncode}): {stderr_tail}", "ERROR")
+            return None, [], None, f"CAMOUFOX_NO_RESULT|rc={proc.returncode}|{stderr_tail}"
+
+        tok = data.get("token")
+        cookies = data.get("cookies") or []
+        diag = str(data.get("diag") or "")
+        err_png = base64.b64decode(data["err_png_b64"]) if data.get("err_png_b64") else None
+        if tok:
+            log(f"[{acc_key}] Camoufox login SUCCEEDED! (token len={len(tok)})")
+        else:
+            log(f"[{acc_key}] Camoufox login did not succeed: {diag}", "WARN")
+        return tok, cookies, err_png, diag
+    except subprocess.TimeoutExpired:
+        log(f"[{acc_key}] Camoufox worker timed out after 130s.", "ERROR")
+        return None, [], None, "CAMOUFOX_TIMEOUT"
+    except Exception as e:
+        log(f"[{acc_key}] Camoufox launcher error: {e}", "ERROR")
+        return None, [], None, f"CAMOUFOX_LAUNCHER_ERR|{e}"
 
 
 def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
-    """Alias that routes directly to Camoufox v2.0 anti-detect Firefox login."""
+    """Alias that routes directly to subprocess-isolated Camoufox v2.1 login."""
     return login_via_camoufox(acc, proxy_url)
 
 
@@ -188,3 +227,10 @@ def convert_cdp_cookies_to_playwright(token_val: str | None, raw_cookies: list[d
             item["expires"] = float(exp)
         pw_cookies.append(item)
     return pw_cookies
+
+
+if __name__ == "__main__" and "--camoufox-worker" in sys.argv:
+    raw = sys.stdin.read()
+    req = json.loads(raw)
+    res = _camoufox_worker_main(req["acc"], req.get("proxy_url"))
+    print("CAMOUFOX_RESULT_JSON:" + json.dumps(res, ensure_ascii=False), flush=True)
