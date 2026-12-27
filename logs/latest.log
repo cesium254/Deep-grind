@@ -51,3 +51,6 @@
 [2026-12-27 15:46:45] [INFO] [acc_3] Opera VPN ready (AM) on :18084 -> IP 77.111.246.126
 [2026-12-27 15:46:48] [INFO] [acc_3] Performing initial login (up to 2 min timeout)...
 [2026-12-27 15:49:05] [INFO] === Deep Grind v1.5 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 15:49:14] [INFO] Launched real headed Google Chrome via Xvfb.
+[2026-12-27 15:49:27] [INFO] [acc_3] Opera VPN ready (EU) on :18084 -> IP 77.111.244.37
+[2026-12-27 15:49:35] [INFO] [acc_3] Performing initial login (up to 2 min timeout)...
