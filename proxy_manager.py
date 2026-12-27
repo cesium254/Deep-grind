@@ -3,12 +3,13 @@ import shutil
 import socket
 import subprocess
 import tempfile
+import threading
 import time
 import requests
 
 from crypto_db import log
 
-# Verified Netherlands 77.111.244.* Opera VPN gateways from working old_check_senkuro.py
+# Verified Netherlands 77.111.244.* Opera VPN gateways
 OPERA_244_CANDIDATE_POOL = [
     "77.111.244.37",
     "77.111.244.209",
@@ -44,18 +45,23 @@ def _is_ipv4(ip_str: str) -> bool:
 
 class OperaProxyPool:
     """
-    Starts isolated opera-proxy instances with unique IPs per account.
-    Prioritizes Netherlands 77.111.244.* gateways and strictly blacklists 77.111.247.* (eu2),
-    matching the verified strategy from old_check_senkuro.py.
+    Thread-safe manager for isolated opera-proxy instances with GUARANTEED unique,
+    non-overlapping exit IPs across all active accounts running in parallel.
+    Prioritizes Netherlands 77.111.244.* gateways and strictly blacklists 77.111.247.* (eu2).
     """
 
     def __init__(self, base_port: int = 18081):
         self.base_port = base_port
+        self._lock = threading.RLock()
         self.procs: dict[str, subprocess.Popen] = {}
         self.proxies: dict[str, dict] = {}
         self.used_ips: set[str] = set()
         self.binary = "./opera-proxy" if os.path.exists("./opera-proxy") else (shutil.which("opera-proxy") or "./opera-proxy")
         self._supports_alexey_flags: bool | None = None
+
+    def get_ip(self, acc_key: str) -> str:
+        with self._lock:
+            return str((self.proxies.get(acc_key) or {}).get("ip") or "")
 
     def _check_alexey_flags(self) -> bool:
         if self._supports_alexey_flags is not None:
@@ -76,12 +82,12 @@ class OperaProxyPool:
         except Exception:
             return False
 
-    def _write_blacklist(self, acc_key: str, used_ips: set[str]) -> str:
+    def _write_blacklist(self, acc_key: str, excluded_ips: set[str]) -> str:
         b_path = os.path.join(tempfile.gettempdir(), f"dg_bl_{acc_key}.txt")
         lines = ["eu2.sec-tunnel.com:443", "eu2.sec-tunnel.com"]
         for octet in range(256):
             lines.append(f"77.111.247.{octet}:443")
-        for ip in sorted(used_ips):
+        for ip in sorted(excluded_ips):
             if _is_ipv4(ip):
                 lines.append(f"{ip}:443")
                 lines.append(ip)
@@ -100,87 +106,96 @@ class OperaProxyPool:
         return csv_path
 
     def rotate_proxy(self, acc_key: str, slot_index: int) -> str | None:
-        old = self.proxies.pop(acc_key, None)
-        if old and old.get("ip"):
-            self.used_ips.add(old["ip"])  # Prevent reusing the just-failed IP
-        self._stop_one(acc_key)
+        with self._lock:
+            old = self.proxies.pop(acc_key, None)
+            if old and old.get("ip"):
+                self.used_ips.add(old["ip"])  # Never reuse a failed IP in this session
+            self._stop_one(acc_key)
         return self.ensure_proxy(acc_key, slot_index)
 
     def ensure_proxy(self, acc_key: str, slot_index: int) -> str | None:
-        if acc_key in self.proxies:
-            return self.proxies[acc_key]["url"]
+        with self._lock:
+            existing = self.proxies.get(acc_key)
+            if existing:
+                proc = self.procs.get(acc_key)
+                if proc and proc.poll() is None:
+                    return existing["url"]
+                # Process died; re-acquire
+                self.proxies.pop(acc_key, None)
+                self._stop_one(acc_key)
 
-        port = self.base_port + slot_index
-        proxy_url = f"http://127.0.0.1:{port}"
-        has_alexey = self._check_alexey_flags()
-        local_excluded = set(self.used_ips)
+            port = self.base_port + slot_index
+            proxy_url = f"http://127.0.0.1:{port}"
+            has_alexey = self._check_alexey_flags()
+            active_other_ips = {
+                info["ip"] for k, info in self.proxies.items() if k != acc_key and info.get("ip")
+            }
+            local_excluded = set(self.used_ips) | active_other_ips
 
-        # Phase 1: Netherlands 77.111.244.* via Alexey71 -discover-csv (most reliable for Senkuro)
-        if has_alexey:
-            free_244 = [ip for ip in OPERA_244_CANDIDATE_POOL if ip not in local_excluded]
-            if free_244:
-                # Try pinned slice first, then remaining 244 pool
-                pinned_idx = (slot_index - 1) % len(free_244)
-                ordered = free_244[pinned_idx:] + free_244[:pinned_idx]
-                for cand_batch in ([ordered[0]], ordered[:6]):
+            # Phase 1: Netherlands 77.111.244.* via Alexey71 -discover-csv
+            if has_alexey:
+                free_244 = [ip for ip in OPERA_244_CANDIDATE_POOL if ip not in local_excluded]
+                if free_244:
+                    pinned_idx = (slot_index - 1) % len(free_244)
+                    ordered = free_244[pinned_idx:] + free_244[:pinned_idx]
+                    for cand_batch in ([ordered[0]], ordered[:6]):
+                        self._stop_one(acc_key)
+                        b_path = self._write_blacklist(acc_key, local_excluded)
+                        csv_path = self._write_discover_csv(acc_key, cand_batch)
+                        cmd = [
+                            self.binary,
+                            "-bind-address", f"127.0.0.1:{port}",
+                            "-country", "EU",
+                            "-discover-csv", csv_path,
+                            "-proxy-blacklist", b_path,
+                            "-server-selection", "first",
+                            "-bootstrap-dns", "https://1.1.1.1/dns-query,https://8.8.8.8/dns-query",
+                        ]
+                        if self._launch_and_wait(acc_key, cmd, port):
+                            ip = self._verify_ip(proxy_url)
+                            if ip and ip not in local_excluded and not ip.startswith("77.111.247."):
+                                self.used_ips.add(ip)
+                                self.proxies[acc_key] = {"url": proxy_url, "ip": ip, "country": "NL-244"}
+                                log(f"[{acc_key}] Opera VPN ready (NL-244) on :{port} -> IP {ip}")
+                                return proxy_url
+                            elif ip:
+                                local_excluded.add(ip)
+
+            # Phase 2: Dynamic EU -> AM -> AS with 77.111.247.* and all active IPs strictly excluded
+            for region in ("EU", "AM", "AS"):
+                for sub_try, sel_mode in enumerate(("first", "random", "random"), start=1):
                     self._stop_one(acc_key)
-                    b_path = self._write_blacklist(acc_key, local_excluded)
-                    csv_path = self._write_discover_csv(acc_key, cand_batch)
-                    cmd = [
-                        self.binary,
-                        "-bind-address", f"127.0.0.1:{port}",
-                        "-country", "EU",
-                        "-discover-csv", csv_path,
-                        "-proxy-blacklist", b_path,
-                        "-server-selection", "first",
-                        "-bootstrap-dns", "https://1.1.1.1/dns-query,https://8.8.8.8/dns-query",
-                    ]
+                    if has_alexey:
+                        b_path = self._write_blacklist(acc_key, local_excluded)
+                        cmd = [
+                            self.binary,
+                            "-bind-address", f"127.0.0.1:{port}",
+                            "-country", region,
+                            "-discover-repeat", "8",
+                            "-proxy-blacklist", b_path,
+                            "-server-selection", sel_mode,
+                            "-bootstrap-dns", "https://1.1.1.1/dns-query,https://8.8.8.8/dns-query",
+                        ]
+                    else:
+                        cmd = [
+                            self.binary,
+                            "-country", region,
+                            "-bind-address", f"127.0.0.1:{port}",
+                        ]
                     if self._launch_and_wait(acc_key, cmd, port):
                         ip = self._verify_ip(proxy_url)
                         if ip and ip not in local_excluded and not ip.startswith("77.111.247."):
                             self.used_ips.add(ip)
-                            self.proxies[acc_key] = {"url": proxy_url, "ip": ip, "country": "NL-244"}
-                            log(f"[{acc_key}] Opera VPN ready (NL-244) on :{port} -> IP {ip}")
+                            self.proxies[acc_key] = {"url": proxy_url, "ip": ip, "country": region}
+                            log(f"[{acc_key}] Opera VPN ready ({region} #{sub_try}) on :{port} -> IP {ip}")
                             return proxy_url
                         elif ip:
+                            log(f"[{acc_key}] Rejected IP {ip} ({region} #{sub_try}, blacklisted or duplicate), rotating...", "WARN")
                             local_excluded.add(ip)
 
-        # Phase 2: Dynamic EU -> AM -> AS with 77.111.247.* strictly rejected
-        regions = ["EU", "AM", "AS"]
-        for region in regions:
-            for sub_try, sel_mode in enumerate(("first", "random", "random"), start=1):
-                self._stop_one(acc_key)
-                if has_alexey:
-                    b_path = self._write_blacklist(acc_key, local_excluded)
-                    cmd = [
-                        self.binary,
-                        "-bind-address", f"127.0.0.1:{port}",
-                        "-country", region,
-                        "-discover-repeat", "8",
-                        "-proxy-blacklist", b_path,
-                        "-server-selection", sel_mode,
-                        "-bootstrap-dns", "https://1.1.1.1/dns-query,https://8.8.8.8/dns-query",
-                    ]
-                else:
-                    cmd = [
-                        self.binary,
-                        "-country", region,
-                        "-bind-address", f"127.0.0.1:{port}",
-                    ]
-                if self._launch_and_wait(acc_key, cmd, port):
-                    ip = self._verify_ip(proxy_url)
-                    if ip and ip not in local_excluded and not ip.startswith("77.111.247."):
-                        self.used_ips.add(ip)
-                        self.proxies[acc_key] = {"url": proxy_url, "ip": ip, "country": region}
-                        log(f"[{acc_key}] Opera VPN ready ({region} #{sub_try}) on :{port} -> IP {ip}")
-                        return proxy_url
-                    elif ip:
-                        log(f"[{acc_key}] Rejected IP {ip} ({region} #{sub_try}, blacklisted or duplicate), rotating...", "WARN")
-                        local_excluded.add(ip)
-
-        log(f"[{acc_key}] Failed to acquire clean non-247 Opera VPN IP.", "ERROR")
-        self._stop_one(acc_key)
-        return None
+            log(f"[{acc_key}] Failed to acquire clean non-247 unique Opera VPN IP.", "ERROR")
+            self._stop_one(acc_key)
+            return None
 
     def _launch_and_wait(self, acc_key: str, cmd: list[str], port: int) -> bool:
         try:
@@ -218,7 +233,8 @@ class OperaProxyPool:
                 proc.kill()
 
     def stop_all(self):
-        for key in list(self.procs.keys()):
-            self._stop_one(key)
-        self.proxies.clear()
-        self.used_ips.clear()
+        with self._lock:
+            for key in list(self.procs.keys()):
+                self._stop_one(key)
+            self.proxies.clear()
+            self.used_ips.clear()

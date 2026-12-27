@@ -9,10 +9,10 @@ from crypto_db import log
 
 def _camoufox_worker_main(acc: dict, proxy_url: str | None) -> dict:
     """
-    Runs inside an isolated subprocess (clean thread, zero conflict with main.py's sync_playwright loop).
+    Runs inside an isolated subprocess (clean thread, zero conflict with Playwright sync_api).
+    Waits for enabled 'Войти' button before clicking, retries clicks on CAMOUFOX_WAIT or captcha error.
     Returns dict: {"token": str|None, "cookies": list, "err_png_b64": str, "diag": str}
     """
-    acc_key = acc["key"]
     result = {"token": None, "cookies": [], "err_png_b64": "", "diag": "INIT"}
 
     try:
@@ -59,14 +59,27 @@ def _camoufox_worker_main(acc: dict, proxy_url: str | None) -> dict:
             pass_input.click()
             pass_input.fill("")
             pass_input.type(acc["password"], delay=45)
-            time.sleep(0.8)
+            time.sleep(1.0)
 
             submit_btn = page.locator("button:has-text('Войти'), button[type='submit']").first
+            submit_btn.wait_for(state="visible", timeout=15_000)
+
+            # Wait up to 20s for submit button to become enabled (Turnstile/Vue readiness)
+            enable_deadline = time.time() + 20.0
+            while time.time() < enable_deadline:
+                try:
+                    if not submit_btn.is_disabled():
+                        break
+                except Exception:
+                    pass
+                time.sleep(0.8)
+
             submit_btn.click()
 
             start_t = time.time()
-            retried_after_err = False
-            while time.time() - start_t < 75.0:
+            clicks_made = 1
+            last_click_t = start_t
+            while time.time() - start_t < 80.0:
                 time.sleep(2.0)
 
                 try:
@@ -100,21 +113,37 @@ def _camoufox_worker_main(acc: dict, proxy_url: str | None) -> dict:
                 except Exception:
                     body_clean = ""
 
+                if "Неверн" in body_clean or "не найден" in body_clean.lower():
+                    result["diag"] = f"CAMOUFOX_BAD_CREDS|{cur_url}|{body_clean[:220]}"
+                    break
+
                 if "Ошибка при прохождении капчи" in body_clean:
                     result["diag"] = f"CAMOUFOX_CAPTCHA_ERR|{cur_url}|{body_clean[:220]}"
-                    if not retried_after_err and (time.time() - start_t) > 12.0:
-                        retried_after_err = True
-                        time.sleep(4.0)
+                    if clicks_made < 3 and (time.time() - last_click_t) >= 12.0:
+                        time.sleep(3.0)
                         try:
                             if submit_btn.is_visible(timeout=2000) and not submit_btn.is_disabled():
                                 submit_btn.click()
+                                clicks_made += 1
+                                last_click_t = time.time()
                         except Exception:
                             pass
-                elif "Неверн" in body_clean or "не найден" in body_clean.lower():
-                    result["diag"] = f"CAMOUFOX_BAD_CREDS|{cur_url}|{body_clean[:220]}"
-                    break
                 else:
                     result["diag"] = f"CAMOUFOX_WAIT|{cur_url}|{body_clean[:220]}"
+                    # Fix for acc_6/acc_2: if still on /auth/login with enabled button and no spinner, click again!
+                    if (
+                        "sso.senkuro." in cur_url
+                        and "/auth/login" in cur_url
+                        and clicks_made < 3
+                        and (time.time() - last_click_t) >= 18.0
+                    ):
+                        try:
+                            if submit_btn.is_visible(timeout=1500) and not submit_btn.is_disabled():
+                                submit_btn.click()
+                                clicks_made += 1
+                                last_click_t = time.time()
+                        except Exception:
+                            pass
 
             try:
                 cur_cookies = page.context.cookies()
@@ -141,11 +170,10 @@ def _camoufox_worker_main(acc: dict, proxy_url: str | None) -> dict:
 def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
     """
     Launches Camoufox login in an isolated subprocess so it NEVER conflicts with
-    main.py's active Playwright sync_api event loop.
-    Credentials are passed via stdin JSON (never in CLI arguments).
+    Playwright sync_api event loops. Credentials passed via stdin JSON only.
     """
     acc_key = acc["key"]
-    log(f"[{acc_key}] Starting Camoufox anti-detect Firefox login v2.1 (proxy={proxy_url})...")
+    log(f"[{acc_key}] Starting Camoufox anti-detect Firefox login v2.3 (proxy={proxy_url})...")
     payload = json.dumps({"acc": acc, "proxy_url": proxy_url}, ensure_ascii=False)
     try:
         proc = subprocess.run(
@@ -153,7 +181,7 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
             input=payload,
             capture_output=True,
             text=True,
-            timeout=130,
+            timeout=145,
         )
         stdout = (proc.stdout or "").strip()
         marker = "CAMOUFOX_RESULT_JSON:"
@@ -177,7 +205,7 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
             log(f"[{acc_key}] Camoufox login did not succeed: {diag}", "WARN")
         return tok, cookies, err_png, diag
     except subprocess.TimeoutExpired:
-        log(f"[{acc_key}] Camoufox worker timed out after 130s.", "ERROR")
+        log(f"[{acc_key}] Camoufox worker timed out after 145s.", "ERROR")
         return None, [], None, "CAMOUFOX_TIMEOUT"
     except Exception as e:
         log(f"[{acc_key}] Camoufox launcher error: {e}", "ERROR")
@@ -185,7 +213,7 @@ def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, li
 
 
 def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
-    """Alias that routes directly to subprocess-isolated Camoufox v2.1 login."""
+    """Alias that routes directly to subprocess-isolated Camoufox v2.3 login."""
     return login_via_camoufox(acc, proxy_url)
 
 

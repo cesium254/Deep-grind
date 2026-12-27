@@ -1,7 +1,7 @@
 import os
 import shutil
-import random
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from playwright.sync_api import sync_playwright
 
@@ -16,6 +16,7 @@ from config import (
     EVENT_NAME,
     KYIV_TZ,
     MAX_SESSION_SECONDS,
+    PARALLEL_WORKERS,
     TRADE_MIN_LEVEL,
     parse_accounts,
 )
@@ -29,7 +30,7 @@ from crypto_db import (
 )
 from outage_monitor import check_senkuro_outage
 from proxy_manager import OperaProxyPool
-from senkuro_worker import SenkuroSiteError, run_account_cycle
+from senkuro_worker import SenkuroSiteError, ensure_account_session, run_account_cycle
 from tg_bot import (
     aggregate_cards,
     poll_commands,
@@ -53,37 +54,71 @@ def _is_sunday_mode(state: dict, now: datetime) -> bool:
 def _account_needs_work(acc_key: str, state: dict, now: datetime) -> bool:
     rec = state.get("accounts", {}).get(acc_key)
     if not rec:
-        return True  # Never initialized yet
+        return True
 
     today_str = now.strftime("%Y-%m-%d")
     is_sunday = _is_sunday_mode(state, now)
 
-    # Pending promo code?
     for item in state.get("promo_queue", []):
         if acc_key not in item.get("activated_by", []):
             return True
 
-    # Personal quests run every day (including Sunday)
     if rec.get("quests_checked_date") != today_str:
         return True
     if float(rec.get("contest_retry_ts", 0)) > 0 and time.time() >= float(rec.get("contest_retry_ts", 0)):
         return True
 
     if is_sunday:
-        # Sunday: no card-drop reading farm; Hardcore packs + Forge + Quests
         if rec.get("sunday_pack_date") != today_str:
             return True
         if time.time() >= float(rec.get("forge_reset_ts", 0)) and int(rec.get("forge_used_today", 0)) < 5:
             return True
         return False
 
-    # Mon-Sat (or /testfarm) card-drop farming checks
     if rec.get("drops_date") != today_str:
         return True
     cooldown_ok = (time.time() - float(rec.get("last_drop_ts", 0))) >= DROP_COOLDOWN_SECONDS
     if cooldown_ok and int(rec.get("drops_today", 0)) < int(rec.get("drops_target", 4)):
         return True
     return False
+
+
+def _launch_browser(p):
+    has_display = bool(os.environ.get("DISPLAY"))
+    launch_args = [
+        "--no-sandbox",
+        "--disable-setuid-sandbox",
+        "--test-type",
+        "--disable-dev-shm-usage",
+        "--disable-blink-features=AutomationControlled",
+        "--password-store=basic",
+        "--disable-save-password-bubble",
+        "--no-first-run",
+        "--no-default-browser-check",
+        "--disable-background-timer-throttling",
+        "--disable-backgrounding-occluded-windows",
+        "--disable-renderer-backgrounding",
+        "--window-size=1280,900",
+    ]
+    chrome_bin = next(
+        (c for c in ("/usr/bin/google-chrome-stable", "/usr/bin/google-chrome", shutil.which("google-chrome-stable"), shutil.which("google-chrome")) if c and os.path.exists(c)),
+        None,
+    )
+    if chrome_bin:
+        try:
+            return p.chromium.launch(
+                executable_path=chrome_bin,
+                headless=not has_display,
+                ignore_default_args=["--enable-automation"],
+                args=launch_args,
+            )
+        except Exception as e:
+            log(f"System Chrome unavailable ({e}), falling back to Chromium.", "WARN")
+    return p.chromium.launch(
+        headless=not has_display,
+        ignore_default_args=["--enable-automation"],
+        args=launch_args,
+    )
 
 
 def _handle_reports_and_milestones(state: dict, now: datetime):
@@ -139,6 +174,62 @@ def _handle_site_error(state: dict, err_text: str):
         log("No outage announcement on t.me/senkuro after 30 min; resuming normal checks.")
 
 
+def _run_parallel_worker(acc: dict, proxy_pool: OperaProxyPool, state: dict, sessions: dict, is_sunday: bool, diag_tracker: dict):
+    """Runs a single account cycle in its own Playwright browser thread with its dedicated unique Opera VPN IP."""
+    proxy_url = proxy_pool.ensure_proxy(acc["key"], acc["index"])
+    with sync_playwright() as p:
+        browser = _launch_browser(p)
+        try:
+            run_account_cycle(
+                browser=browser,
+                acc=acc,
+                proxy_url=proxy_url,
+                state=state,
+                sessions=sessions,
+                is_sunday=is_sunday,
+                proxy_pool=proxy_pool,
+                diag_tracker=diag_tracker,
+            )
+        finally:
+            try:
+                browser.close()
+            except Exception:
+                pass
+
+
+def _bootstrap_missing_sessions(accounts: list[dict], proxy_pool: OperaProxyPool, sessions: dict, diag_tracker: dict, start_ts: float):
+    """
+    Phase 1: Strictly sequential acc_1 -> acc_8 login bootstrap for any account missing a session in sessions.enc.
+    Automatically retries with fresh unique Opera VPN IPs until all 8 accounts are logged in.
+    """
+    missing = [a for a in accounts if not sessions.get(a["key"])]
+    if not missing:
+        return
+
+    log(f"Phase 1 (Bootstrap login): {len(missing)} account(s) need login in order 1->8: {[a['key'] for a in missing]}")
+    with sync_playwright() as p:
+        browser = _launch_browser(p)
+        try:
+            for acc in missing:
+                if (time.time() - start_ts) >= MAX_SESSION_SECONDS:
+                    break
+                ok = ensure_account_session(
+                    browser=browser,
+                    acc=acc,
+                    proxy_pool=proxy_pool,
+                    sessions=sessions,
+                    diag_tracker=diag_tracker,
+                    max_attempts=4,
+                )
+                git_sync_db(f"login-{acc['key']}-{'ok' if ok else 'retry'}")
+                time.sleep(3.0)
+        finally:
+            try:
+                browser.close()
+            except Exception:
+                pass
+
+
 def main():
     start_ts = time.time()
     accounts = parse_accounts()
@@ -156,121 +247,77 @@ def main():
     consecutive_site_errors = 0
     diag_tracker = {"sent_login_png": False}
 
-    log(f"=== Deep Grind v{BOT_VERSION} started (event={EVENT_NAME}) | Accounts: {len(accounts)} | Paused: {state.get('paused')} ===")
+    log(f"=== Deep Grind v{BOT_VERSION} started (event={EVENT_NAME}) | Accounts: {len(accounts)} | Saved sessions: {len(sessions)} | Parallel workers: {PARALLEL_WORKERS} ===")
 
-    # Notify Telegram on new version push or version change
     if EVENT_NAME == "push" or state.get("version") != BOT_VERSION:
         state["version"] = BOT_VERSION
         save_state(state)
         git_sync_db(f"start-v{BOT_VERSION}")
-        send_message(f"✅ Deep Grind v{BOT_VERSION} запущен и работает! Аккаунтов: {len(accounts)}.")
+        send_message(f"✅ Deep Grind v{BOT_VERSION} запущен и работает! Аккаунтов: {len(accounts)} (сохранённых сессий: {len(sessions)}).")
 
     try:
-        with sync_playwright() as p:
-            has_display = bool(os.environ.get("DISPLAY"))
-            launch_args = [
-                "--no-sandbox",
-                "--disable-setuid-sandbox",
-                "--test-type",
-                "--disable-dev-shm-usage",
-                "--disable-blink-features=AutomationControlled",
-                "--password-store=basic",
-                "--disable-save-password-bubble",
-                "--no-first-run",
-                "--no-default-browser-check",
-                "--disable-background-timer-throttling",
-                "--disable-backgrounding-occluded-windows",
-                "--disable-renderer-backgrounding",
-                "--window-size=1280,900",
+        while (time.time() - start_ts) < MAX_SESSION_SECONDS:
+            poll_commands(state, sessions)
+            save_state(state)
+
+            if state.get("paused"):
+                time.sleep(60)
+                continue
+
+            now = datetime.now(KYIV_TZ)
+            _handle_reports_and_milestones(state, now)
+
+            if not _is_active_window(now):
+                time.sleep(60)
+                continue
+
+            # Phase 1: Ensure all missing accounts log in sequentially (acc_1 -> acc_8) first
+            _bootstrap_missing_sessions(accounts, proxy_pool, sessions, diag_tracker, start_ts)
+
+            # Phase 2: Run all due logged-in accounts in PARALLEL (strict 1->8 order, unique IP per account)
+            due_accounts = [
+                a for a in accounts
+                if sessions.get(a["key"]) and _account_needs_work(a["key"], state, now)
             ]
-            chrome_bin = next(
-                (c for c in ("/usr/bin/google-chrome-stable", "/usr/bin/google-chrome", shutil.which("google-chrome-stable"), shutil.which("google-chrome")) if c and os.path.exists(c)),
-                None,
-            )
-            try:
-                if chrome_bin:
-                    browser = p.chromium.launch(
-                        executable_path=chrome_bin,
-                        headless=not has_display,
-                        ignore_default_args=["--enable-automation"],
-                        args=launch_args,
-                    )
-                    log(f"Launched real Google Chrome ({chrome_bin}, headless={not has_display}).")
-                else:
-                    raise RuntimeError("google-chrome binary not found")
-            except Exception as e:
-                log(f"System Chrome unavailable ({e}), falling back to Chromium.", "WARN")
-                browser = p.chromium.launch(
-                    headless=not has_display,
-                    ignore_default_args=["--enable-automation"],
-                    args=launch_args,
-                )
-            try:
-                while (time.time() - start_ts) < MAX_SESSION_SECONDS:
-                    poll_commands(state, sessions)
-                    save_state(state)
+            if not due_accounts:
+                time.sleep(60)
+                continue
 
-                    if state.get("paused"):
-                        time.sleep(60)
-                        continue
+            is_sunday = _is_sunday_mode(state, now)
+            log(f"Phase 2 (Parallel work, workers={PARALLEL_WORKERS}, sunday={is_sunday}): {[a['key'] for a in due_accounts]}")
 
-                    now = datetime.now(KYIV_TZ)
-                    _handle_reports_and_milestones(state, now)
+            # Pre-allocate guaranteed unique Opera VPN IPs in deterministic order 1->8 before launching threads
+            for acc in due_accounts:
+                proxy_pool.ensure_proxy(acc["key"], acc["index"])
 
-                    if not _is_active_window(now):
-                        time.sleep(60)
-                        continue
+            with ThreadPoolExecutor(max_workers=min(PARALLEL_WORKERS, len(due_accounts))) as executor:
+                future_map = {
+                    executor.submit(_run_parallel_worker, acc, proxy_pool, state, sessions, is_sunday, diag_tracker): acc
+                    for acc in due_accounts
+                }
+                for fut in as_completed(future_map):
+                    acc = future_map[fut]
+                    try:
+                        fut.result()
+                        consecutive_site_errors = 0
+                    except SenkuroSiteError as e:
+                        consecutive_site_errors += 1
+                        log(f"[{acc['key']}] Site error #{consecutive_site_errors}: {e}", "ERROR")
+                    except Exception as e:
+                        log(f"[{acc['key']}] Parallel worker error: {e}", "ERROR")
 
-                    due_accounts = [a for a in accounts if _account_needs_work(a["key"], state, now)]
-                    random.shuffle(due_accounts)
+            if consecutive_site_errors >= 3:
+                _handle_site_error(state, "Multiple parallel SenkuroSiteError failures")
+                consecutive_site_errors = 0
 
-                    if not due_accounts:
-                        time.sleep(60)
-                        continue
-
-                    for acc in due_accounts:
-                        if (time.time() - start_ts) >= MAX_SESSION_SECONDS:
-                            break
-                        poll_commands(state, sessions)
-                        if state.get("paused"):
-                            break
-
-                        proxy_url = proxy_pool.ensure_proxy(acc["key"], acc["index"])
-                        try:
-                            run_account_cycle(
-                                browser=browser,
-                                acc=acc,
-                                proxy_url=proxy_url,
-                                state=state,
-                                sessions=sessions,
-                                is_sunday=_is_sunday_mode(state, now),
-                                proxy_pool=proxy_pool,
-                                diag_tracker=diag_tracker,
-                            )
-                            consecutive_site_errors = 0
-                        except SenkuroSiteError as e:
-                            consecutive_site_errors += 1
-                            log(f"[{acc['key']}] Site error #{consecutive_site_errors}: {e}", "ERROR")
-                            if consecutive_site_errors >= 3:
-                                _handle_site_error(state, str(e))
-                                consecutive_site_errors = 0
-                                break
-                        except Exception as e:
-                            log(f"[{acc['key']}] Unexpected error: {e}", "ERROR")
-
-                        # Immediate checkpoint after each account in case runner is interrupted
-                        git_sync_db(f"after-{acc['key']}")
-                        time.sleep(random.uniform(8, 18))
-
-                    cutoff = time.time() - 7 * 86400
-                    state["promo_queue"] = [
-                        item for item in state.get("promo_queue", [])
-                        if item.get("added_ts", 0) > cutoff and len(item.get("activated_by", [])) < len(accounts)
-                    ]
-                    save_state(state)
-                    time.sleep(30)
-            finally:
-                browser.close()
+            cutoff = time.time() - 7 * 86400
+            state["promo_queue"] = [
+                item for item in state.get("promo_queue", [])
+                if item.get("added_ts", 0) > cutoff and len(item.get("activated_by", [])) < len(accounts)
+            ]
+            save_state(state)
+            git_sync_db("after-parallel-wave")
+            time.sleep(30)
     finally:
         proxy_pool.stop_all()
         sync_thread.stop()

@@ -11,7 +11,7 @@ from pathlib import Path
 
 from cryptography.fernet import Fernet, InvalidToken
 
-from config import KYIV_TZ, PASS_FOR_ACC, STATE_DIR, TELEGRAM_BOT_KEY
+from config import BOT_VERSION, KYIV_TZ, PASS_FOR_ACC, STATE_DIR, TELEGRAM_BOT_KEY
 
 STATE_PATH = Path(STATE_DIR)
 STATE_FILE = STATE_PATH / "state.json"
@@ -19,6 +19,8 @@ SESSIONS_FILE = STATE_PATH / "sessions.enc"
 LOGS_DIR = STATE_PATH / "logs"
 LATEST_LOG = LOGS_DIR / "latest.log"
 ERROR_LOG = LOGS_DIR / "errors.log"
+DEBUG_TRACE_LOG = LOGS_DIR / "debug_trace.jsonl"
+ACC_SUMMARY_FILE = LOGS_DIR / "acc_summary.json"
 
 _db_lock = threading.RLock()
 _secrets_to_redact: list[str] = []
@@ -48,10 +50,19 @@ def sanitize_text(text: str) -> str:
     for secret in _secrets_to_redact:
         if len(secret) >= 4:
             out = out.replace(secret, "[REDACTED]")
-    # Redact JWT-like tokens and email addresses
     out = re.sub(r"eyJ[A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+", "[JWT_REDACTED]", out)
     out = re.sub(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", "[EMAIL_REDACTED]", out)
     return out
+
+
+def _sanitize_obj(obj):
+    if isinstance(obj, str):
+        return sanitize_text(obj)
+    if isinstance(obj, dict):
+        return {str(k): _sanitize_obj(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_sanitize_obj(v) for v in obj]
+    return obj
 
 
 def log(msg: str, level: str = "INFO"):
@@ -66,13 +77,84 @@ def log(msg: str, level: str = "INFO"):
         if level in ("ERROR", "WARN", "CRITICAL"):
             with open(ERROR_LOG, "a", encoding="utf-8") as f:
                 f.write(line + "\n")
-        _trim_log(LATEST_LOG, max_lines=1500)
-        _trim_log(ERROR_LOG, max_lines=500)
+        _trim_log(LATEST_LOG, max_lines=3000, max_bytes=500_000)
+        _trim_log(ERROR_LOG, max_lines=1000, max_bytes=250_000)
 
 
-def _trim_log(path: Path, max_lines: int):
+def trace_event(acc_key: str, step: str, ok: bool, url: str = "", detail: dict | str | None = None):
+    """
+    Writes a sanitized structured JSONL diagnostic record to logs/debug_trace.jsonl
+    and updates per-account step status in logs/acc_summary.json on the `db` branch.
+    """
+    ts = datetime.now(KYIV_TZ).strftime("%Y-%m-%d %H:%M:%S")
+    entry = {
+        "ts": ts,
+        "v": BOT_VERSION,
+        "acc": acc_key,
+        "step": step,
+        "ok": bool(ok),
+        "url": sanitize_text(url)[:220],
+        "detail": _sanitize_obj(detail) if detail is not None else {},
+    }
+    with _db_lock:
+        LOGS_DIR.mkdir(parents=True, exist_ok=True)
+        with open(DEBUG_TRACE_LOG, "a", encoding="utf-8") as f:
+            f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+        _trim_log(DEBUG_TRACE_LOG, max_lines=1200, max_bytes=600_000)
+
+        # Update compact per-account summary for instant inspection
+        summary = {}
+        if ACC_SUMMARY_FILE.exists():
+            try:
+                summary = json.loads(ACC_SUMMARY_FILE.read_text(encoding="utf-8"))
+            except Exception:
+                summary = {}
+        summary["version"] = BOT_VERSION
+        summary["updated_at"] = ts
+        accs = summary.setdefault("accounts", {})
+        rec = accs.setdefault(acc_key, {"steps": {}, "last_error": None})
+        rec.setdefault("steps", {})[step] = {
+            "ts": ts,
+            "ok": bool(ok),
+            "url": entry["url"],
+            "detail": entry["detail"],
+        }
+        if not ok:
+            rec["last_error"] = {
+                "ts": ts,
+                "step": step,
+                "url": entry["url"],
+                "detail": entry["detail"],
+            }
+        tmp = ACC_SUMMARY_FILE.with_suffix(".tmp")
+        tmp.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(ACC_SUMMARY_FILE)
+
+
+def update_acc_summary_meta(acc_key: str, meta: dict):
+    """Stores live account metrics (slug, level, coins, ip, session_ok) in logs/acc_summary.json."""
+    ts = datetime.now(KYIV_TZ).strftime("%Y-%m-%d %H:%M:%S")
+    with _db_lock:
+        LOGS_DIR.mkdir(parents=True, exist_ok=True)
+        summary = {}
+        if ACC_SUMMARY_FILE.exists():
+            try:
+                summary = json.loads(ACC_SUMMARY_FILE.read_text(encoding="utf-8"))
+            except Exception:
+                summary = {}
+        summary["version"] = BOT_VERSION
+        summary["updated_at"] = ts
+        accs = summary.setdefault("accounts", {})
+        rec = accs.setdefault(acc_key, {"steps": {}, "last_error": None})
+        rec["meta"] = _sanitize_obj(meta)
+        tmp = ACC_SUMMARY_FILE.with_suffix(".tmp")
+        tmp.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(ACC_SUMMARY_FILE)
+
+
+def _trim_log(path: Path, max_lines: int, max_bytes: int = 350_000):
     try:
-        if path.exists() and path.stat().st_size > 250_000:
+        if path.exists() and path.stat().st_size > max_bytes:
             lines = path.read_text(encoding="utf-8", errors="ignore").splitlines()
             path.write_text("\n".join(lines[-max_lines:]) + "\n", encoding="utf-8")
     except Exception:
@@ -88,7 +170,7 @@ def _get_fernet() -> Fernet:
 
 def default_state() -> dict:
     return {
-        "version": "1.0",
+        "version": BOT_VERSION,
         "paused": False,
         "pause_reason": "",
         "tg_last_update_id": 0,
@@ -97,9 +179,9 @@ def default_state() -> dict:
         "level5_notified": False,
         "trade_last_sunday": "",
         "bad_titles": [],
-        "promo_queue": [],  # [{"code": str, "added_ts": float, "activated_by": [acc_key]}]
+        "promo_queue": [],
         "accounts": {},
-        "daily_baseline": {},  # {"date": "YYYY-MM-DD", "totals": {"S": 0, ...}}
+        "daily_baseline": {},
     }
 
 
@@ -158,7 +240,7 @@ def git_sync_db(reason: str = "auto-sync") -> bool:
             subprocess.run(["git", "add", "-A"], cwd=STATE_PATH, check=False, capture_output=True)
             diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=STATE_PATH)
             if diff.returncode == 0:
-                return True  # Nothing to commit
+                return True
             ts = datetime.now(KYIV_TZ).strftime("%Y-%m-%d %H:%M:%S")
             subprocess.run(
                 ["git", "commit", "-m", f"db: {reason} ({ts})"],
