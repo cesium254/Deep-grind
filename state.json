@@ -63,7 +63,7 @@
     "acc_4": {
       "slug": "",
       "level": 0,
-      "coins": 0,
+      "coins": 53,
       "cards": {
         "R": 0,
         "S": 0,
@@ -83,7 +83,7 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 0.0
+      "last_active_ts": 1798385173.3437803
     },
     "acc_7": {
       "slug": "",
