@@ -1,1 +1,14 @@
-{"version":"1.2","paused":false}
+{
+  "version": "1.2",
+  "paused": false,
+  "pause_reason": "",
+  "tg_last_update_id": 0,
+  "last_daily_report_date": "",
+  "last_weekly_report_week": "",
+  "level5_notified": false,
+  "trade_last_sunday": "",
+  "bad_titles": [],
+  "promo_queue": [],
+  "accounts": {},
+  "daily_baseline": {}
+}
