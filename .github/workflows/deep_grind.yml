@@ -32,7 +32,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
-              --data-urlencode "text=🔄 Получена новая версия Deep Grind v1.9 — устанавливаю окружение (1-2 мин)..." >/dev/null || true
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v2.0 (Camoufox) — устанавливаю окружение (2-3 мин)..." >/dev/null || true
           fi
 
       - name: Checkout main
@@ -43,11 +43,25 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install Python dependencies & Chromium
+      - name: Cache Camoufox browser binary
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/camoufox
+            ~/.cache/camoucore
+          key: camoufox-bin-v2-${{ runner.os }}
+          restore-keys: |
+            camoufox-bin-v2-
+
+      - name: Install Python dependencies, Chromium & Camoufox
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           pip install -r requirements.txt
           playwright install chromium
           playwright install-deps chromium
+          playwright install-deps firefox
+          python3 -m camoufox fetch
 
       - name: Install Opera Proxy (Alexey71 fork with NL 244 pool & 247 blacklist support)
         run: |
@@ -62,7 +76,6 @@ jobs:
             fi
           fi
           file ./opera-proxy || true
-          ./opera-proxy -h 2>&1 | head -n 5 || true
 
       - name: Checkout or initialize db branch
         run: |
@@ -76,13 +89,13 @@ jobs:
             git init
             git checkout --orphan db
             git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-            echo '{"version":"1.9","paused":false}' > state.json
+            echo '{"version":"2.0","paused":false}' > state.json
             git add state.json
             git commit -m "db: initialize state branch"
             git push -u origin db
           fi
 
-      - name: Run Deep Grind v1.9
+      - name: Run Deep Grind v2.0
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}

@@ -1,463 +1,156 @@
-import base64
-import json
-import os
-import shutil
-import socket
-import struct
-import subprocess
-import tempfile
 import time
-import urllib.request
-from pathlib import Path
-from urllib.parse import urlparse
-
 from crypto_db import log
 
 
-def _cdp_ws_call_sync(ws_url: str, method: str, params: dict | None = None, timeout_sec: float = 4.0) -> dict:
-    """Single-shot CDP WebSocket call without attaching Playwright or Runtime.enable."""
-    u = urlparse(ws_url)
-    host = u.hostname or "127.0.0.1"
-    port = u.port or 80
-    path = u.path
+def login_via_camoufox(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
+    """
+    v2.0 Anti-detect Firefox login via Camoufox (ZERO Chrome CDP / ZERO Runtime.evaluate):
+    - Matches timezone, locale, geolocation, and WebRTC to the Opera VPN exit IP (geoip=True).
+    - Opens senkuro.com -> clicks 'Войти' -> fills email/password naturally -> clicks 'Войти' ONCE.
+    - Waits patiently for Cloudflare Turnstile invisible check to finish and redirect back with access_token.
+    Returns: (access_token, cookies_list, err_png_bytes, diag_str)
+    """
+    acc_key = acc["key"]
     try:
-        with socket.create_connection((host, port), timeout=timeout_sec) as s:
-            s.settimeout(timeout_sec)
-            key = base64.b64encode(os.urandom(16)).decode("ascii")
-            req = (
-                f"GET {path} HTTP/1.1\r\n"
-                f"Host: {host}:{port}\r\n"
-                f"Upgrade: websocket\r\n"
-                f"Connection: Upgrade\r\n"
-                f"Sec-WebSocket-Key: {key}\r\n"
-                f"Sec-WebSocket-Version: 13\r\n\r\n"
-            )
-            s.sendall(req.encode("ascii"))
-            resp = b""
-            while b"\r\n\r\n" not in resp:
-                chunk = s.recv(4096)
-                if not chunk:
-                    break
-                resp += chunk
-            if b"101" not in resp.split(b"\r\n", 1)[0]:
-                return {}
+        from camoufox.sync_api import Camoufox
+    except Exception as e:
+        log(f"[{acc_key}] Camoufox import failed: {e}", "ERROR")
+        return None, [], None, f"Camoufox import failed: {e}"
 
-            cmd_id = 777
-            payload = json.dumps({"id": cmd_id, "method": method, "params": params or {}}, ensure_ascii=False).encode("utf-8")
-            length = len(payload)
-            mask_key = os.urandom(4)
-            header = bytearray([0x81])
-            if length < 126:
-                header.append(0x80 | length)
-            elif length < 65536:
-                header.append(0x80 | 126)
-                header.extend(struct.pack("!H", length))
+    kwargs: dict = {
+        "headless": False,
+        "humanize": True,
+        "window": (1280, 900),
+    }
+    if proxy_url:
+        kwargs["proxy"] = {"server": proxy_url}
+        kwargs["geoip"] = True
+
+    log(f"[{acc_key}] Starting Camoufox anti-detect Firefox login v2.0 (proxy={proxy_url})...")
+    access_token: str | None = None
+    all_cookies: list[dict] = []
+    err_png: bytes | None = None
+    diag_str = "INIT"
+
+    try:
+        with Camoufox(**kwargs) as browser:
+            page = browser.new_page()
+            page.set_default_timeout(30_000)
+
+            page.goto("https://senkuro.com/", wait_until="domcontentloaded", timeout=45_000)
+            time.sleep(2.5)
+
+            # Click "Войти" button on senkuro.com
+            login_btn = page.locator("a:has-text('Войти'), button:has-text('Войти')").first
+            if login_btn.is_visible(timeout=8000):
+                login_btn.click()
             else:
-                header.append(0x80 | 127)
-                header.extend(struct.pack("!Q", length))
-            header.extend(mask_key)
-            masked = bytearray(payload[i] ^ mask_key[i % 4] for i in range(length))
-            s.sendall(header + masked)
+                page.goto("https://sso.senkuro.org/auth/login", wait_until="domcontentloaded", timeout=40_000)
 
-            buf = bytearray(resp.split(b"\r\n\r\n", 1)[1])
-            deadline = time.time() + timeout_sec
-            while time.time() < deadline:
-                while len(buf) < 2:
-                    chunk = s.recv(65536)
-                    if not chunk:
-                        return {}
-                    buf.extend(chunk)
-                b1 = buf[1]
-                plen = b1 & 0x7F
-                hlen = 2
-                if plen == 126:
-                    hlen = 4
-                    while len(buf) < hlen:
-                        buf.extend(s.recv(65536))
-                    plen = struct.unpack("!H", buf[2:4])[0]
-                elif plen == 127:
-                    hlen = 10
-                    while len(buf) < hlen:
-                        buf.extend(s.recv(65536))
-                    plen = struct.unpack("!Q", buf[2:10])[0]
-                if b1 & 0x80:
-                    hlen += 4
-                while len(buf) < hlen + plen:
-                    chunk = s.recv(65536)
-                    if not chunk:
-                        break
-                    buf.extend(chunk)
-                frame_data = bytes(buf[hlen : hlen + plen])
-                del buf[: hlen + plen]
+            # Wait for SSO login form
+            pass_input = page.locator("input[type='password']").first
+            pass_input.wait_for(state="visible", timeout=25_000)
+            time.sleep(1.5)
+
+            user_input = page.locator(
+                "input:not([type='hidden']):not([type='password']):not([type='checkbox'])"
+            ).first
+            user_input.click()
+            user_input.fill("")
+            user_input.type(acc["email"], delay=45)
+            time.sleep(0.5)
+
+            pass_input.click()
+            pass_input.fill("")
+            pass_input.type(acc["password"], delay=45)
+            time.sleep(0.8)
+
+            submit_btn = page.locator("button:has-text('Войти'), button[type='submit']").first
+            submit_btn.click()
+            log(f"[{acc_key}] Camoufox submitted SSO form, waiting for Turnstile & redirect...")
+
+            start_t = time.time()
+            retried_after_err = False
+            while time.time() - start_t < 75.0:
+                time.sleep(2.0)
+
+                # Check cookies on senkuro.com
                 try:
-                    msg_obj = json.loads(frame_data.decode("utf-8", errors="ignore"))
-                    if msg_obj.get("id") == cmd_id:
-                        return msg_obj.get("result") or {}
+                    cur_cookies = page.context.cookies()
+                    for c in cur_cookies:
+                        if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
+                            access_token = str(c["value"])
+                            all_cookies = cur_cookies
+                            log(f"[{acc_key}] Camoufox login SUCCEEDED! (token len={len(access_token)})")
+                            return access_token, all_cookies, None, "TOKEN_OK"
                 except Exception:
                     pass
+
+                cur_url = page.url or ""
+                if "sso.senkuro." in cur_url and "/account" in cur_url:
+                    page.goto("https://senkuro.com/", wait_until="domcontentloaded", timeout=30_000)
+                    continue
+
+                if "sso.senkuro." in cur_url and "/oauth/" in cur_url:
+                    try:
+                        allow = page.locator("button:has-text('Разрешить'), button:has-text('Продолжить'), button:has-text('Allow')").first
+                        if allow.is_visible(timeout=1500):
+                            allow.click()
+                    except Exception:
+                        pass
+                    continue
+
+                # Check page status text
+                try:
+                    body_txt = (page.inner_text("body") or "").replace("\n", " ")
+                    body_clean = " ".join(body_txt.split())
+                except Exception:
+                    body_clean = ""
+
+                if "Ошибка при прохождении капчи" in body_clean:
+                    diag_str = f"CAMOUFOX_CAPTCHA_ERR|{cur_url}|{body_clean[:220]}"
+                    if not retried_after_err and (time.time() - start_t) > 12.0:
+                        retried_after_err = True
+                        log(f"[{acc_key}] Camoufox saw captcha error, waiting 4s and clicking Войти once more...", "WARN")
+                        time.sleep(4.0)
+                        try:
+                            if submit_btn.is_visible(timeout=2000) and not submit_btn.is_disabled():
+                                submit_btn.click()
+                        except Exception:
+                            pass
+                elif "Неверн" in body_clean or "не найден" in body_clean.lower():
+                    diag_str = f"CAMOUFOX_BAD_CREDS|{cur_url}|{body_clean[:220]}"
+                    log(f"[{acc_key}] Camoufox credentials error: {body_clean[:180]}", "ERROR")
+                    break
+                else:
+                    diag_str = f"CAMOUFOX_WAIT|{cur_url}|{body_clean[:220]}"
+
+            # Timed out or failed — collect cookies & diagnostic screenshot
+            try:
+                all_cookies = page.context.cookies()
+                for c in all_cookies:
+                    if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
+                        access_token = str(c["value"])
+                        return access_token, all_cookies, None, "TOKEN_OK"
+            except Exception:
+                pass
+            try:
+                err_png = page.screenshot(type="png")
+            except Exception:
+                pass
     except Exception as e:
-        log(f"[CDP WS WARN] {method}: {e}", "WARN")
-    return {}
+        diag_str = f"CAMOUFOX_EXC|{e}"
+        log(f"[{acc_key}] Camoufox login exception: {e}", "ERROR")
 
-
-def _run_xdotool(args_list: list[str]) -> None:
-    if not shutil.which("xdotool"):
-        return
-    try:
-        subprocess.run(["xdotool"] + args_list, timeout=3.5, check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    except Exception:
-        pass
+    return access_token, all_cookies, err_png, diag_str
 
 
 def login_via_native_chrome(acc: dict, proxy_url: str | None) -> tuple[str | None, list[dict], bytes | None, str]:
-    """
-    Native Google Chrome login (v1.9):
-    - Uses SwiftShader WebGL (no --disable-gpu) so Cloudflare Turnstile client checks don't fail with 300010.
-    - Clicks 'Войти' ONCE and waits patiently while 'Загружаем капчу...' completes without interrupting it.
-    - Retries only if 'Ошибка при прохождении капчи' explicitly appears.
-    """
-    chrome_bin = next(
-        (
-            c
-            for c in (
-                "/usr/bin/google-chrome-stable",
-                "/usr/bin/google-chrome",
-                shutil.which("google-chrome-stable"),
-                shutil.which("google-chrome"),
-                "/usr/bin/chromium",
-                "/usr/bin/chromium-browser",
-                shutil.which("chromium"),
-            )
-            if c and os.path.exists(c)
-        ),
-        None,
-    )
-    if not chrome_bin:
-        log(f"[{acc['key']}] Native Chrome binary not found.", "ERROR")
-        return None, [], None, "Chrome binary not found"
-
-    acc_key = acc["key"]
-    cdp_port = 26410 + int(acc.get("index", 1))
-    prof_dir = Path(tempfile.gettempdir()) / "DeepGrindProfiles" / acc_key
-    cache_dir = Path(tempfile.gettempdir()) / "DeepGrindCache" / acc_key
-    prof_dir.mkdir(parents=True, exist_ok=True)
-    cache_dir.mkdir(parents=True, exist_ok=True)
-
-    for lock_name in ("SingletonLock", "SingletonCookie", "SingletonSocket", "lockfile"):
-        lp = prof_dir / lock_name
-        if lp.exists() or lp.is_symlink():
-            try:
-                lp.unlink()
-            except Exception:
-                pass
-
-    sso_eval_js = f"""
-    (function() {{
-        const LOGIN_STR = {json.dumps(acc["email"])};
-        const PASS_STR = {json.dumps(acc["password"])};
-
-        function getCookie(name) {{
-            const m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
-            return m ? decodeURIComponent(m[1]) : '';
-        }}
-
-        function setNativeVal(el, val) {{
-            if (!el) return;
-            el.focus();
-            const proto = el.tagName === 'TEXTAREA' ? window.HTMLTextAreaElement.prototype : window.HTMLInputElement.prototype;
-            const desc = Object.getOwnPropertyDescriptor(proto, 'value');
-            if (desc && desc.set) desc.set.call(el, val);
-            else el.value = val;
-            el.dispatchEvent(new InputEvent('input', {{ bubbles: true, inputType: 'insertText', data: val }}));
-            el.dispatchEvent(new Event('change', {{ bubbles: true }}));
-        }}
-
-        function toX11(r, ox, oy) {{
-            const cTop = Math.max(0, (window.outerHeight || 900) - (window.innerHeight || 810));
-            const cLeft = Math.max(0, Math.round(((window.outerWidth || 1280) - (window.innerWidth || 1280)) / 2));
-            return {{
-                x: Math.round((window.screenX || 0) + cLeft + r.left + ox),
-                y: Math.round((window.screenY || 0) + cTop + r.top + oy),
-                w: Math.round(r.width),
-                h: Math.round(r.height)
-            }};
-        }}
-
-        const host = window.location.hostname;
-        const path = window.location.pathname;
-        const bodyTxt = document.body ? (document.body.innerText || '') : '';
-
-        if (!document.body || bodyTxt.includes('Приготовьтесь к приключениям')) {{
-            return JSON.stringify({{ stage: 'SPLASH_LOADING', url: location.href }});
-        }}
-
-        if (host.includes('senkuro.com')) {{
-            if (path.includes('/auth/')) {{
-                let authEnterTs = parseInt(sessionStorage.getItem('senkuro_auth_enter_ts') || '0', 10);
-                if (!authEnterTs) {{
-                    authEnterTs = Date.now();
-                    sessionStorage.setItem('senkuro_auth_enter_ts', String(authEnterTs));
-                }}
-                if (bodyTxt.includes('Отсутствуют важные данные') || (Date.now() - authEnterTs > 15000)) {{
-                    sessionStorage.removeItem('senkuro_auth_enter_ts');
-                    sessionStorage.removeItem('senkuro_login_click_ts');
-                    window.location.href = 'https://senkuro.com/';
-                }}
-                return JSON.stringify({{ stage: 'OAUTH_CALLBACK', url: location.href }});
-            }}
-            sessionStorage.removeItem('senkuro_auth_enter_ts');
-
-            const tok = getCookie('access_token');
-            const loginBtn = Array.from(document.querySelectorAll('a, button')).find(el => {{
-                const t = (el.innerText || el.textContent || '').trim();
-                return t === 'Войти' || t === 'Вход';
-            }});
-
-            if (!loginBtn && tok && tok.length > 15) {{
-                return JSON.stringify({{ stage: 'TOKEN_OK', token: tok, url: location.href }});
-            }}
-
-            if (loginBtn) {{
-                const r = loginBtn.getBoundingClientRect();
-                const bBox = toX11(r, r.width / 2, r.height / 2);
-                const lastClickTs = parseInt(sessionStorage.getItem('senkuro_login_click_ts') || '0', 10);
-                if (Date.now() - lastClickTs > 12000) {{
-                    sessionStorage.setItem('senkuro_login_click_ts', String(Date.now()));
-                    loginBtn.click();
-                }}
-                return JSON.stringify({{ stage: 'CLICK_LOGIN_BTN', url: location.href, btnBox: bBox }});
-            }}
-
-            if (tok && tok.length > 15) {{
-                return JSON.stringify({{ stage: 'TOKEN_OK', token: tok, url: location.href }});
-            }}
-            return JSON.stringify({{ stage: 'SENKURO_WAIT', url: location.href }});
-        }}
-
-        if (host.includes('sso.senkuro.')) {{
-            if (path.includes('/account') || bodyTxt.includes('Популярные действия') || bodyTxt.includes('Выйти')) {{
-                window.location.href = 'https://senkuro.com/';
-                return JSON.stringify({{ stage: 'SSO_ACCOUNT_REDIRECT', url: location.href }});
-            }}
-
-            if (path.includes('/oauth/')) {{
-                const allowBtn = Array.from(document.querySelectorAll('button, a')).find(el => {{
-                    const t = (el.innerText || '').trim().toLowerCase();
-                    return t.includes('разрешить') || t.includes('продолжить') || t.includes('авториз') || t.includes('allow');
-                }});
-                if (allowBtn) allowBtn.click();
-                return JSON.stringify({{ stage: 'SSO_OAUTH_ALLOW', url: location.href }});
-            }}
-
-            const passInput = document.querySelector('input[type="password"]');
-            if (passInput && passInput.offsetParent !== null) {{
-                const allInputs = Array.from(document.querySelectorAll('input:not([type="hidden"]):not([type="password"]):not([type="checkbox"])')).filter(i => i.offsetParent !== null);
-                const userInput = allInputs[0];
-
-                const isCaptchaLoading = bodyTxt.includes('Загружаем капчу');
-                const hasCaptchaErr = bodyTxt.includes('Ошибка при прохождении капчи');
-
-                // Only fill inputs when not currently loading captcha
-                if (!isCaptchaLoading) {{
-                    if (userInput && userInput.value !== LOGIN_STR) setNativeVal(userInput, LOGIN_STR);
-                    if (passInput.value !== PASS_STR) setNativeVal(passInput, PASS_STR);
-                }}
-
-                const submitBtn = Array.from(document.querySelectorAll('button')).find(b => {{
-                    const t = (b.innerText || b.textContent || '').trim().toLowerCase();
-                    return t === 'войти' || t === 'продолжить' || t === 'вход' || t === 'login' || t.includes('войти');
-                }}) || document.querySelector('button[type="submit"]') || document.querySelector('form button');
-
-                let tsToken = '';
-                try {{
-                    if (window.turnstile && typeof window.turnstile.getResponse === 'function') {{
-                        tsToken = window.turnstile.getResponse() || '';
-                    }}
-                }} catch (e) {{}}
-                const tsInput = document.querySelector("input[name='cf-turnstile-response']");
-                if (!tsToken && tsInput && tsInput.value) tsToken = tsInput.value;
-
-                const pr = passInput.getBoundingClientRect();
-                const br = submitBtn ? submitBtn.getBoundingClientRect() : null;
-                const btnDisabled = submitBtn ? (submitBtn.disabled || submitBtn.className.includes('disabled')) : null;
-
-                // Click submit ONCE and wait up to 35s while invisible captcha runs; never spam-click during loading
-                const lastSub = parseInt(sessionStorage.getItem('senkuro_sso_submit_ts') || '0', 10);
-                const elapsedSub = Date.now() - lastSub;
-                const shouldSubmit = !isCaptchaLoading && !btnDisabled && (
-                    lastSub === 0 || (hasCaptchaErr && elapsedSub > 12000) || elapsedSub > 35000
-                );
-                if (shouldSubmit && submitBtn) {{
-                    sessionStorage.setItem('senkuro_sso_submit_ts', String(Date.now()));
-                    setTimeout(() => {{
-                        if (submitBtn && !submitBtn.disabled) submitBtn.click();
-                    }}, 800);
-                }}
-
-                const errs = Array.from(document.querySelectorAll('[class*="error" i], [class*="alert" i], [class*="toast" i], [role="alert"], [class*="notification" i]'))
-                    .map(e => (e.innerText || '').replace(/\\s+/g, ' ').trim())
-                    .filter(Boolean)
-                    .slice(0, 3);
-                const iframes = Array.from(document.querySelectorAll('iframe')).map(f => (f.src || '').slice(0, 60)).filter(Boolean).slice(0, 3);
-                const cleanTxt = bodyTxt.replace(/\\s+/g, ' ').trim();
-
-                return JSON.stringify({{
-                    stage: 'SSO_FORM',
-                    uOk: !!(userInput && userInput.value === LOGIN_STR),
-                    pOk: !!(passInput && passInput.value === PASS_STR),
-                    uBox: userInput ? toX11(userInput.getBoundingClientRect(), 60, 18) : null,
-                    pBox: toX11(pr, 60, 18),
-                    btnDisabled: btnDisabled,
-                    btnBox: br ? toX11(br, br.width / 2, br.height / 2) : null,
-                    captchaLoading: isCaptchaLoading,
-                    captchaErr: hasCaptchaErr,
-                    tsLen: (tsToken || '').length,
-                    errs: errs,
-                    ifr: iframes,
-                    txt: cleanTxt.slice(0, 320)
-                }});
-            }}
-            return JSON.stringify({{ stage: 'SSO_WAIT_INPUTS', url: location.href, txt: bodyTxt.replace(/\\s+/g, ' ').trim().slice(0, 200) }});
-        }}
-
-        return JSON.stringify({{ stage: 'OTHER', url: location.href }});
-    }})();
-    """
-
-    # Enable SwiftShader WebGL instead of --disable-gpu so Cloudflare Turnstile invisible check can execute WebGL
-    args = [
-        chrome_bin,
-        "--no-sandbox",
-        "--disable-setuid-sandbox",
-        "--disable-dev-shm-usage",
-        "--use-gl=angle",
-        "--use-angle=swiftshader",
-        "--enable-webgl",
-        "--ignore-gpu-blocklist",
-        "--password-store=basic",
-        "--disable-save-password-bubble",
-        "--disable-features=PasswordManagerOnboarding,PasswordImport",
-        f"--user-data-dir={prof_dir}",
-        f"--disk-cache-dir={cache_dir}",
-        "--disk-cache-size=67108864",
-        f"--remote-debugging-port={cdp_port}",
-        "--remote-allow-origins=*",
-        "--no-first-run",
-        "--no-default-browser-check",
-        "--disable-background-timer-throttling",
-        "--disable-backgrounding-occluded-windows",
-        "--disable-renderer-backgrounding",
-        "--window-position=0,0",
-        "--window-size=1280,900",
-    ]
-    if proxy_url:
-        args.extend([f"--proxy-server={proxy_url}", "--proxy-bypass-list=<-loopback>"])
-    args.append("https://senkuro.com/")
-
-    log(f"[{acc_key}] Starting native Chrome login v1.9 (CDP=:{cdp_port}, proxy={proxy_url})...")
-    proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-
-    access_token_found: str | None = None
-    cdp_cookies: list[dict] = []
-    err_png: bytes | None = None
-    last_stage = ""
-    last_ws_url = ""
-    clicked_btn_time = 0.0
-    typed_fallback_done = False
-
-    try:
-        start_t = time.time()
-        while time.time() - start_t < 90.0:
-            if proc.poll() is not None:
-                log(f"[{acc_key}] Native Chrome exited early (code={proc.poll()})", "WARN")
-                break
-            # Poll calmly (2.5s) so we don't spam CDP during Turnstile's invisible check
-            time.sleep(2.5)
-
-            try:
-                with urllib.request.urlopen(f"http://127.0.0.1:{cdp_port}/json/list", timeout=1.5) as r:
-                    tabs = json.loads(r.read().decode("utf-8", errors="ignore"))
-            except Exception:
-                continue
-
-            page_tabs = [t for t in tabs if t.get("type") == "page" and "senkuro" in str(t.get("url", ""))]
-            if not page_tabs:
-                page_tabs = [t for t in tabs if t.get("type") == "page"]
-            if not page_tabs:
-                continue
-
-            ws_u = str(page_tabs[0].get("webSocketDebuggerUrl") or "")
-            if not ws_u:
-                continue
-            last_ws_url = ws_u
-
-            eval_res = _cdp_ws_call_sync(ws_u, "Runtime.evaluate", {"expression": sso_eval_js, "returnByValue": True}, timeout_sec=3.0)
-            val_str = str(((eval_res.get("result") or {}).get("value")) or "")
-            if not val_str:
-                continue
-
-            try:
-                st = json.loads(val_str)
-            except Exception:
-                continue
-
-            stage = st.get("stage", "")
-            cur_txt = str(st.get("txt") or "")
-            errs = st.get("errs") or []
-            ifr = st.get("ifr") or []
-            sig = (
-                f"{stage}|ts={st.get('tsLen', '-')}|u={st.get('uOk', '-')}|p={st.get('pOk', '-')}"
-                f"|btnDis={st.get('btnDisabled', '-')}|load={st.get('captchaLoading', '-')}"
-                f"|errs={errs}|ifr={len(ifr)}|{cur_txt[:180]}"
-            )
-            if sig != last_stage:
-                last_stage = sig
-                log(f"[{acc_key}] Native login: {sig}")
-
-            if stage == "TOKEN_OK" and st.get("token"):
-                access_token_found = str(st["token"]).strip()
-                log(f"[{acc_key}] Native Chrome login SUCCEEDED! (token len={len(access_token_found)})")
-                break
-
-            if stage == "CLICK_LOGIN_BTN" and st.get("btnBox") and (time.time() - clicked_btn_time > 6.0):
-                clicked_btn_time = time.time()
-                lb = st["btnBox"]
-                _run_xdotool(["mousemove", "--sync", str(lb["x"]), str(lb["y"]), "sleep", "0.12", "click", "1"])
-
-            if stage == "SSO_FORM":
-                # Only use xdotool typing if button is disabled AND captcha is NOT loading
-                if st.get("btnDisabled") and not st.get("captchaLoading") and not typed_fallback_done and st.get("uBox") and st.get("pBox"):
-                    typed_fallback_done = True
-                    ub, pb = st["uBox"], st["pBox"]
-                    _run_xdotool(["mousemove", "--sync", str(ub["x"]), str(ub["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
-                    _run_xdotool(["type", "--delay", "25", acc["email"]])
-                    _run_xdotool(["mousemove", "--sync", str(pb["x"]), str(pb["y"]), "click", "1", "key", "ctrl+a", "key", "BackSpace"])
-                    _run_xdotool(["type", "--delay", "25", acc["password"]])
-
-        if last_ws_url:
-            ck_res = _cdp_ws_call_sync(last_ws_url, "Network.getAllCookies", {}, timeout_sec=3.5)
-            cdp_cookies = ck_res.get("cookies") or []
-            for c in cdp_cookies:
-                if c.get("name") == "access_token" and c.get("value") and len(str(c["value"])) > 15:
-                    access_token_found = str(c["value"])
-            if not access_token_found:
-                sc_res = _cdp_ws_call_sync(last_ws_url, "Page.captureScreenshot", {"format": "png"}, timeout_sec=4.0)
-                if sc_res.get("data"):
-                    err_png = base64.b64decode(sc_res["data"])
-    finally:
-        try:
-            proc.terminate()
-            proc.wait(timeout=2.0)
-        except Exception:
-            try:
-                proc.kill()
-            except Exception:
-                pass
-
-    return access_token_found, cdp_cookies, err_png, last_stage
+    """Alias that routes directly to Camoufox v2.0 anti-detect Firefox login."""
+    return login_via_camoufox(acc, proxy_url)
 
 
-def convert_cdp_cookies_to_playwright(token_val: str | None, cdp_cookies: list[dict]) -> list[dict]:
+def convert_cdp_cookies_to_playwright(token_val: str | None, raw_cookies: list[dict]) -> list[dict]:
     pw_cookies = []
     if token_val:
         for dom in ("senkuro.com", ".senkuro.com"):
@@ -470,7 +163,7 @@ def convert_cdp_cookies_to_playwright(token_val: str | None, cdp_cookies: list[d
                 "secure": True,
                 "sameSite": "Lax",
             })
-    for c in cdp_cookies or []:
+    for c in raw_cookies or []:
         dom = str(c.get("domain") or "")
         if "senkuro" not in dom:
             continue
