@@ -104,3 +104,13 @@
 [2026-12-27 16:08:46] [INFO] [acc_6] Native login stage: CLICK_LOGIN_BTN (tsLen=-)
 [2026-12-27 16:08:47] [INFO] [acc_6] Native login stage: SSO_FORM (tsLen=0)
 [2026-12-27 16:11:10] [INFO] === Deep Grind v1.7 started (event=push) | Accounts: 8 | Paused: False ===
+[2026-12-27 16:11:20] [INFO] Launched real Google Chrome (/usr/bin/google-chrome-stable, headless=False).
+[2026-12-27 16:11:24] [INFO] [acc_8] Opera VPN ready (AM) on :18089 -> IP 77.111.246.126
+[2026-12-27 16:11:28] [INFO] [acc_8] Starting native Chrome login (CDP=:26418, proxy=http://127.0.0.1:18089)...
+[2026-12-27 16:11:29] [INFO] [acc_8] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
+[2026-12-27 16:11:31] [INFO] [acc_8] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
+[2026-12-27 16:12:44] [WARN] [acc_8] Retrying native Chrome login (attempt 2/2)...
+[2026-12-27 16:12:44] [INFO] [acc_8] Starting native Chrome login (CDP=:26418, proxy=http://127.0.0.1:18089)...
+[2026-12-27 16:12:45] [INFO] [acc_8] Native login: SENKURO_WAIT|ts=-|u=-|p=-|
+[2026-12-27 16:12:46] [INFO] [acc_8] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|
+[2026-12-27 16:12:48] [INFO] [acc_8] Native login: SSO_FORM|ts=0|u=True|p=True|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди 
