@@ -277,3 +277,11 @@
 [2026-12-27 16:36:31] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=True|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
 [2026-12-27 16:36:34] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
 [2026-12-27 16:37:22] [WARN] [acc_6] Rotating to fresh Opera VPN IP for attempt 2/2...
+[2026-12-27 16:37:49] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.24
+[2026-12-27 16:37:49] [INFO] [acc_6] Starting native Chrome login (CDP=:26416, proxy=http://127.0.0.1:18087)...
+[2026-12-27 16:37:50] [INFO] [acc_6] Native login: SENKURO_WAIT|ts=-|u=-|p=-|btnDis=-|errs=[]|ifr=0|
+[2026-12-27 16:37:51] [INFO] [acc_6] Native login: CLICK_LOGIN_BTN|ts=-|u=-|p=-|btnDis=-|errs=[]|ifr=0|
+[2026-12-27 16:37:53] [INFO] [acc_6] Native login: SSO_WAIT_INPUTS|ts=-|u=-|p=-|btnDis=-|errs=[]|ifr=0|
+[2026-12-27 16:37:54] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=True|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
+[2026-12-27 16:37:56] [INFO] [acc_6] Native login: SSO_FORM|ts=0|u=True|p=True|btnDis=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
+[2026-12-27 16:39:03] [ERROR] [acc_6] Login failed after native Chrome attempts. Diag: SSO_FORM|ts=0|u=True|p=True|btnDis=False|errs=[]|ifr=0|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
