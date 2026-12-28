@@ -2499,3 +2499,5 @@ Call log:
 [2026-12-28 18:13:25] [INFO] [acc_1] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=2, drop_clicked=True, drops_today=3/5).
 [2026-12-28 18:13:29] [WARN] [acc_1] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-28 18:13:32] [INFO] [acc_1] (veter) Lv.0 | Coins: 1577 | Cards: 3 (S:0 A:0 B:0 C:0 D:0 F:3)
+[2026-12-28 18:24:45] [INFO] [acc_8] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=2/4).
+[2026-12-28 18:24:47] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).

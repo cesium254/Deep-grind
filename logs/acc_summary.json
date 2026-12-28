@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-28 18:13:32",
+  "updated_at": "2026-12-28 18:24:48",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1689,7 +1689,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 17:46:02",
+          "ts": "2026-12-28 18:24:48",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1710,12 +1710,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 17:46:00",
+          "ts": "2026-12-28 18:24:45",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807020437917/pages/3",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 3,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
             "drop_clicked": false,
             "drops_today": 2
           }
@@ -1747,12 +1747,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 17:46:00",
+        "ts": "2026-12-28 18:24:45",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807020437917/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 3,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
           "drops_today": 2
         }
