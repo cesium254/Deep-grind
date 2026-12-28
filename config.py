@@ -1,7 +1,7 @@
 import os
 from zoneinfo import ZoneInfo
 
-BOT_VERSION = "3.2"
+BOT_VERSION = "3.3"
 KYIV_TZ = ZoneInfo("Europe/Kyiv")
 
 BASE_URL = "https://senkuro.com"

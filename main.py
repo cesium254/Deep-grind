@@ -266,6 +266,8 @@ def main():
     if EVENT_NAME == "push" or state.get("version") != BOT_VERSION:
         prev_ver = state.get("version", "")
         if prev_ver != BOT_VERSION:
+            if "spare-me-great-lord" in state.get("bad_titles", []):
+                state["bad_titles"] = [s for s in state["bad_titles"] if s != "spare-me-great-lord"]
             reconciled = 0
             today_str = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
             baseline_total = sum(int(v) for v in (state.get("daily_baseline", {}).get("counts") or {}).values()) if state.get("daily_baseline", {}).get("date") == today_str else 0

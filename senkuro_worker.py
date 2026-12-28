@@ -411,13 +411,22 @@ _QUEST_IGNORE_KEYWORDS = (
 )
 
 _QUEST_DAILY_MAX = {
-    "share_titles": 5,
-    "rate_titles": 5,
-    "like_comments": 15,
-    "contest_votes": 15,
+    "share_titles": 10,
+    "rate_titles": 10,
+    "like_comments": 20,
+    "contest_votes": 50,
     "subscribe_team": 1,
     "forge_split": 1,
-    "add_bookmark": 2,
+    "add_bookmark": 3,
+}
+_QUEST_MONTHLY_FEASIBLE_PER_DAY = {
+    "share_titles": 15,
+    "rate_titles": 15,
+    "like_comments": 25,
+    "contest_votes": 25,
+    "subscribe_team": 1,
+    "forge_split": 5,
+    "add_bookmark": 3,
 }
 
 
@@ -534,6 +543,11 @@ def compute_daily_quest_plan(parsed: dict, now: datetime | None = None) -> dict[
             rem = max(0, int(q.get("target", 1)) - int(q.get("done", 0)))
             if rem <= 0:
                 continue
+            if sec_name == "monthly":
+                # Skip monthly quests that are mathematically infeasible in the remaining days of the month
+                max_feasible = days_left_month * _QUEST_MONTHLY_FEASIBLE_PER_DAY.get(action, 10)
+                if rem > max_feasible:
+                    continue
             need = rem if divisor == 1 else max(1, math.ceil(rem / divisor))
             cap = _QUEST_DAILY_MAX[action]
             plan[action] = max(plan[action], min(need, cap))
@@ -813,7 +827,7 @@ def _check_title_valid(page: Page, slug: str, state: dict) -> bool:
         return False
 
 
-def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, min_count: int = 5):
+def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, min_count: int = 5, add_new_count: int = 0):
     slug = rec.get("slug")
     if not slug:
         return
@@ -825,20 +839,21 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
             "els => [...new Set(els.map(e => e.getAttribute('href')))]",
         )
         existing_slugs = {s for s in (_normalize_manga_slug(h) for h in raw_links) if s}
-        if len(existing_slugs) >= min_count:
+        target_total = max(min_count, len(existing_slugs) + add_new_count)
+        if len(existing_slugs) >= target_total:
             return
 
-        log(f"[{acc_key}] Populating MANHUA bookmarks ({len(existing_slugs)}/{min_count})...")
+        log(f"[{acc_key}] Growing MANHUA bookmarks ({len(existing_slugs)} -> {target_total})...")
         page.goto(URLS["manhua_chapters"], wait_until="domcontentloaded", timeout=25_000)
         _human_pause(1.5, 2.5)
         catalog_links = page.eval_on_selector_all(
             "a[href*='/manga/']",
-            "els => [...new Set(els.map(e => e.getAttribute('href')))].slice(0, 25)",
+            "els => [...new Set(els.map(e => e.getAttribute('href')))].slice(0, 40)",
         )
         added = len(existing_slugs)
         consecutive_misses = 0
         for href in catalog_links:
-            if added >= min_count or consecutive_misses >= 3:
+            if added >= target_total or consecutive_misses >= 3:
                 break
             t_slug = _normalize_manga_slug(href)
             if not t_slug or t_slug in existing_slugs:
@@ -1064,26 +1079,48 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
             _dismiss_age_gate(page)
 
             # STRICT RULE: Official Senkuro native autoscroll button ONLY (zero mouse.wheel!)
+            # Wait up to 8s for reader page & right-hand toolbar to fully mount so slow loads never false-blacklist
             native_autoscroll = False
-            try:
-                native_autoscroll = bool(
-                    page.evaluate(
+            toolbar_mounted = False
+            for _wait in range(8):
+                try:
+                    res_as = page.evaluate(
                         """() => {
                             const p = document.querySelector('svg path[d^="M380-337"]');
-                            const btn = p ? (p.closest('button') || p.parentElement) : null;
-                            if (!btn) return false;
-                            if (!btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
-                                btn.click();
+                            let btn = p ? (p.closest('button') || p.parentElement) : null;
+                            const rightBtns = [...document.querySelectorAll('button')].filter(b => {
+                                const r = b.getBoundingClientRect();
+                                return r.width >= 24 && r.width <= 64 && r.height >= 24 && r.height <= 64
+                                    && r.right >= window.innerWidth - 110 && r.top > 150 && b.querySelector('svg');
+                            });
+                            const mounted = rightBtns.length >= 3 || document.querySelectorAll('img').length >= 2;
+                            if (!btn && rightBtns.length >= 4) {
+                                rightBtns.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+                                btn = rightBtns[rightBtns.length - 1];
                             }
-                            return true;
+                            if (btn) {
+                                if (!btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
+                                    btn.click();
+                                }
+                                return { found: true, mounted: true };
+                            }
+                            return { found: false, mounted: mounted && rightBtns.length >= 3 };
                         }"""
                     )
-                )
-            except Exception:
-                native_autoscroll = False
+                    if res_as and res_as.get("found"):
+                        native_autoscroll = True
+                        break
+                    if res_as and res_as.get("mounted"):
+                        toolbar_mounted = True
+                except Exception:
+                    pass
+                time.sleep(1.0)
 
             if not native_autoscroll:
-                _blacklist_and_remove(cand, "no_native_autoscroll")
+                if toolbar_mounted and "/chapters/" in page.url:
+                    _blacklist_and_remove(cand, "no_native_autoscroll")
+                else:
+                    log(f"[{acc_key}] Reader toolbar did not finish loading on {cand}; skipping without blacklisting.", "WARN")
                 continue
 
             target_slug = cand
@@ -1494,7 +1531,7 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         if plan["forge_split"] > 0:
             _run_forge_split_once(page, acc_key, rec)
         if plan["add_bookmark"] > 0:
-            _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=6 + max(0, plan["add_bookmark"] - 1))
+            _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=5, add_new_count=plan["add_bookmark"])
 
         rec["quests_checked_date"] = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
         trace_event(acc_key, "quests_done", True, page.url, {"active_executed": active_list})
