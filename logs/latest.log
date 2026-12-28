@@ -2473,3 +2473,4 @@ Call log:
 [2026-12-28 16:29:56] [INFO] [acc_4] Growing MANHUA bookmarks (7 -> 8)...
 [2026-12-28 16:30:03] [INFO] [acc_4] Added MANHUA bookmark: martial-god-asura
 [2026-12-28 16:30:08] [INFO] [acc_4] (longer) Lv.0 | Coins: 1577 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 17:26:58] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_8']
