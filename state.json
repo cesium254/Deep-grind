@@ -34,16 +34,21 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-28",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798462863.3495455,
+      "last_active_ts": 1798467072.2213135,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.28",
-      "last_sync_ts": 1798462863.3495445,
+      "last_ip": "77.111.246.27",
+      "last_sync_ts": 1798467072.2213123,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false,
+      "quest_actions_today": {
+        "date": "2026-12-28",
+        "share_titles": 10,
+        "add_bookmark": 1
+      }
     },
     "acc_5": {
       "slug": "sunni",
@@ -58,7 +63,7 @@
         "D": 1,
         "F": 1
       },
-      "last_drop_ts": 1798461012.1956897,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
@@ -70,10 +75,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798462860.5785966,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-      "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798462860.5785952,
+      "last_ip": "77.111.246.14",
+      "last_sync_ts": 1798466969.8002272,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false
     },
     "acc_4": {
       "slug": "longer",
@@ -88,7 +93,7 @@
         "D": 0,
         "F": 1
       },
-      "last_drop_ts": 1798461010.9872694,
+      "last_drop_ts": 0.0,
       "drops_today": 1,
       "drops_target": 5,
       "drops_date": "2026-12-28",
@@ -100,10 +105,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798462859.8296556,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-      "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798462859.829654,
+      "last_ip": "77.111.244.209",
+      "last_sync_ts": 1798466982.2175252,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false
     },
     "acc_7": {
       "slug": "macler",
@@ -124,16 +129,21 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-28",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798462857.6908534,
+      "last_active_ts": 1798467066.3356369,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-      "last_ip": "77.111.246.25",
-      "last_sync_ts": 1798462857.6908512,
+      "last_ip": "77.111.246.21",
+      "last_sync_ts": 1798467066.335635,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false,
+      "quest_actions_today": {
+        "date": "2026-12-28",
+        "share_titles": 10,
+        "add_bookmark": 1
+      }
     },
     "acc_3": {
       "slug": "vortex",
@@ -154,16 +164,21 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-28",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798462851.2670515,
+      "last_active_ts": 1798467065.137227,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-      "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798462851.2670493,
+      "last_ip": "77.111.246.126",
+      "last_sync_ts": 1798467065.1372223,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false,
+      "quest_actions_today": {
+        "date": "2026-12-28",
+        "share_titles": 10,
+        "add_bookmark": 1
+      }
     },
     "acc_1": {
       "slug": "veter",
@@ -184,16 +199,21 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-28",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798462863.5433466,
+      "last_active_ts": 1798467087.3446214,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798462863.543345,
+      "last_sync_ts": 1798467087.344619,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false,
+      "quest_actions_today": {
+        "date": "2026-12-28",
+        "share_titles": 10,
+        "add_bookmark": 1
+      }
     },
     "acc_2": {
       "slug": "sadly",
@@ -214,16 +234,21 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-28",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798462861.5469627,
+      "last_active_ts": 1798467088.1936219,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798462861.546961,
+      "last_sync_ts": 1798467088.1936204,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false,
+      "quest_actions_today": {
+        "date": "2026-12-28",
+        "share_titles": 10,
+        "add_bookmark": 1
+      }
     },
     "acc_6": {
       "slug": "forge99",
@@ -238,7 +263,7 @@
         "D": 2,
         "F": 0
       },
-      "last_drop_ts": 1798461015.2747428,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
@@ -250,10 +275,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798462856.7500148,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.246.27",
-      "last_sync_ts": 1798462856.7500134,
+      "last_ip": "77.111.246.24",
+      "last_sync_ts": 1798466968.6675754,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true
+      "needs_live_reconcile": false
     }
   },
   "daily_baseline": {
