@@ -2241,3 +2241,37 @@ Call log:
 [2026-12-28 14:00:59] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.14
 [2026-12-28 14:01:25] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.26
 [2026-12-28 14:01:51] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.24
+[2026-12-28 14:02:17] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.21
+[2026-12-28 14:02:44] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.22
+[2026-12-28 14:02:57] [INFO] [acc_7] (macler) Lv.1 | Coins: 2434 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 14:02:57] [INFO] [acc_7] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:02:58] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2434 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0)
+[2026-12-28 14:02:58] [INFO] [acc_3] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:02:58] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2361 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 14:02:58] [INFO] [acc_6] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:02] [INFO] [acc_4] (longer) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 14:03:02] [INFO] [acc_4] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:02] [INFO] [acc_5] (sunni) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 14:03:02] [INFO] [acc_2] (sadly) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 14:03:02] [INFO] [acc_2] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:02] [INFO] [acc_5] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:02] [INFO] [acc_1] (veter) Lv.0 | Coins: 1567 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 14:03:03] [INFO] [acc_1] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:05] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 14:03:05] [INFO] [acc_8] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 14:03:10] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:11] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:11] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:12] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:13] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:13] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:14] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:15] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5, 'contest_votes': 15, 'add_bookmark': 1}
+[2026-12-28 14:03:45] [INFO] [acc_3] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:47] [INFO] [acc_6] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:48] [INFO] [acc_7] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:49] [INFO] [acc_4] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:50] [INFO] [acc_1] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:50] [INFO] [acc_5] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:51] [INFO] [acc_2] Quest done: rate=False, share=True on 5 titles.
+[2026-12-28 14:03:52] [INFO] [acc_8] Quest done: rate=False, share=True on 5 titles.
