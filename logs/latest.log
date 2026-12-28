@@ -2479,3 +2479,4 @@ Call log:
 [2026-12-28 17:46:01] [INFO] [acc_1] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=2/5).
 [2026-12-28 17:46:01] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-28 17:46:03] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-28 17:46:37] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3', 'acc_7']
