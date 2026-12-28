@@ -2460,3 +2460,16 @@ Call log:
 [2026-12-28 16:28:40] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
 [2026-12-28 16:28:48] [INFO] [acc_4] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=16, drop_clicked=False, drops_today=1/5).
 [2026-12-28 16:28:50] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:28:58] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 16:29:33] [INFO] [acc_6] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 16:29:35] [INFO] [acc_6] Growing MANHUA bookmarks (7 -> 8)...
+[2026-12-28 16:29:35] [INFO] [acc_5] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 16:29:37] [INFO] [acc_5] Growing MANHUA bookmarks (7 -> 8)...
+[2026-12-28 16:29:41] [INFO] [acc_6] Added MANHUA bookmark: martial-god-asura
+[2026-12-28 16:29:43] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2444 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
+[2026-12-28 16:29:44] [INFO] [acc_5] Added MANHUA bookmark: martial-god-asura
+[2026-12-28 16:29:46] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2444 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 16:29:54] [INFO] [acc_4] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 16:29:56] [INFO] [acc_4] Growing MANHUA bookmarks (7 -> 8)...
+[2026-12-28 16:30:03] [INFO] [acc_4] Added MANHUA bookmark: martial-god-asura
+[2026-12-28 16:30:08] [INFO] [acc_4] (longer) Lv.0 | Coins: 1577 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)

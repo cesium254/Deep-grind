@@ -1,18 +1,18 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-28 16:28:48",
+  "updated_at": "2026-12-28 16:30:08",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 16:09:42",
+          "ts": "2026-12-28 16:30:08",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 1567,
+            "coins": 1577,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -27,13 +27,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 15:00:56",
+          "ts": "2026-12-28 16:30:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -130,9 +131,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 15:00:56",
+          "ts": "2026-12-28 16:30:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -140,9 +141,9 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 15:00:56",
+          "ts": "2026-12-28 16:30:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "active_executed": [
               "share_titles",
@@ -162,7 +163,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:59:33",
+          "ts": "2026-12-28 16:28:58",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -202,11 +203,11 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 0,
-        "coins": 1567,
+        "coins": 1577,
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.244.209",
         "session_ok": true
       }
     },
@@ -839,14 +840,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 16:09:29",
+          "ts": "2026-12-28 16:29:46",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2434,
+            "coins": 2444,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -861,13 +862,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 15:00:58",
+          "ts": "2026-12-28 16:29:44",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -964,9 +966,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 15:00:59",
+          "ts": "2026-12-28 16:29:45",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -974,9 +976,9 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 15:00:58",
+          "ts": "2026-12-28 16:29:44",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "active_executed": [
               "share_titles",
@@ -1036,25 +1038,25 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2434,
+        "coins": 2444,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.244.209",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 16:09:28",
+          "ts": "2026-12-28 16:29:43",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2434,
+            "coins": 2444,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1069,13 +1071,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 15:00:55",
+          "ts": "2026-12-28 16:29:41",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1172,9 +1175,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 15:00:56",
+          "ts": "2026-12-28 16:29:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1182,9 +1185,9 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 15:00:55",
+          "ts": "2026-12-28 16:29:41",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "active_executed": [
               "share_titles",
@@ -1244,11 +1247,11 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 2434,
+        "coins": 2444,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.27",
+        "last_ip": "77.111.246.24",
         "session_ok": true
       }
     },
