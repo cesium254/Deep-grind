@@ -1887,3 +1887,28 @@ Call log:
 [2026-12-28 11:02:07] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-28 11:02:08] [INFO] [acc_7] (macler) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-28 11:02:41] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-28 11:10:52] [INFO] [acc_8] Collected card drop (2-stage verified)!
+[2026-12-28 11:10:52] [INFO] [acc_8] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=7, drop_clicked=True, drops_today=2/4).
+[2026-12-28 11:10:54] [INFO] [acc_6] Collected card drop (2-stage verified)!
+[2026-12-28 11:10:54] [INFO] [acc_6] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=7, drop_clicked=True, drops_today=2/5).
+[2026-12-28 11:10:55] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2026-12-28 11:10:55] [INFO] [acc_5] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=7, drop_clicked=True, drops_today=2/5).
+[2026-12-28 11:10:55] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-28 11:10:55] [INFO] [acc_7] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=7, drop_clicked=True, drops_today=2/4).
+[2026-12-28 11:10:58] [INFO] [acc_8] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:10:58] [WARN] [acc_8] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:11:01] [INFO] [acc_6] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:11:01] [WARN] [acc_6] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:11:02] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 245 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 11:11:02] [INFO] [acc_4] Collected card drop (2-stage verified)!
+[2026-12-28 11:11:02] [INFO] [acc_4] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=7, drop_clicked=True, drops_today=2/5).
+[2026-12-28 11:11:03] [INFO] [acc_5] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:11:03] [WARN] [acc_5] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:11:03] [INFO] [acc_7] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:11:03] [WARN] [acc_7] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:11:05] [INFO] [acc_6] (forge99) Lv.0 | Coins: 245 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 11:11:06] [INFO] [acc_7] (macler) Lv.0 | Coins: 245 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 11:11:06] [INFO] [acc_5] (sunni) Lv.0 | Coins: 245 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 11:11:09] [INFO] [acc_4] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:11:09] [WARN] [acc_4] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:11:12] [INFO] [acc_4] (longer) Lv.0 | Coins: 245 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)

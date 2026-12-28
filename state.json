@@ -18,7 +18,7 @@
     "acc_8": {
       "slug": "natervibe",
       "level": 0,
-      "coins": 235,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
@@ -26,10 +26,10 @@
         "B": 0,
         "C": 0,
         "D": 0,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798434217.1327884,
-      "drops_today": 1,
+      "last_drop_ts": 1798449052.3218107,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -38,16 +38,16 @@
       "contest_retry_ts": 1798441497.7495599,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448527.41464,
+      "last_active_ts": 1798449062.211834,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798448527.4146388,
+      "last_sync_ts": 1798449062.2118323,
       "next_retry_ts": 0.0
     },
     "acc_5": {
       "slug": "sunni",
       "level": 0,
-      "coins": 235,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
@@ -55,10 +55,10 @@
         "B": 0,
         "C": 0,
         "D": 0,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798434228.1669555,
-      "drops_today": 1,
+      "last_drop_ts": 1798449055.766164,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -67,16 +67,16 @@
       "contest_retry_ts": 1798441577.8639252,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448526.2622643,
+      "last_active_ts": 1798449066.7906475,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798448526.2622619,
+      "last_sync_ts": 1798449066.7906458,
       "next_retry_ts": 0.0
     },
     "acc_4": {
       "slug": "longer",
       "level": 0,
-      "coins": 235,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
@@ -84,10 +84,10 @@
         "B": 0,
         "C": 0,
         "D": 0,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798434226.563121,
-      "drops_today": 1,
+      "last_drop_ts": 1798449062.3538702,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -96,27 +96,27 @@
       "contest_retry_ts": 1798441576.514285,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448525.614435,
+      "last_active_ts": 1798449072.0266802,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798448525.6144326,
+      "last_sync_ts": 1798449072.0266793,
       "next_retry_ts": 0.0
     },
     "acc_7": {
       "slug": "macler",
       "level": 0,
-      "coins": 235,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
+        "D": 1,
         "F": 0
       },
-      "last_drop_ts": 1798434228.156862,
-      "drops_today": 1,
+      "last_drop_ts": 1798449055.982772,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -125,10 +125,10 @@
       "contest_retry_ts": 1798441577.0624368,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448528.8262303,
+      "last_active_ts": 1798449066.685572,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798448528.8262296,
+      "last_sync_ts": 1798449066.6855693,
       "next_retry_ts": 0.0
     },
     "acc_3": {
@@ -221,18 +221,18 @@
     "acc_6": {
       "slug": "forge99",
       "level": 0,
-      "coins": 235,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
+        "D": 1,
         "F": 0
       },
-      "last_drop_ts": 1798434233.876928,
-      "drops_today": 1,
+      "last_drop_ts": 1798449054.1950169,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -241,10 +241,10 @@
       "contest_retry_ts": 1798441584.6382682,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448526.6298695,
+      "last_active_ts": 1798449065.282812,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.34",
-      "last_sync_ts": 1798448526.6298673,
+      "last_sync_ts": 1798449065.28281,
       "next_retry_ts": 0.0
     }
   },
