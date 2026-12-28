@@ -123,7 +123,7 @@
     "acc_7": {
       "slug": "macler",
       "level": 1,
-      "coins": 2434,
+      "coins": 2444,
       "cards": {
         "R": 0,
         "S": 0,
@@ -131,10 +131,10 @@
         "B": 0,
         "C": 0,
         "D": 1,
-        "F": 1
+        "F": 2
       },
-      "last_drop_ts": 1798461012.4376972,
-      "drops_today": 2,
+      "last_drop_ts": 1798473890.0278852,
+      "drops_today": 3,
       "drops_target": 4,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -143,10 +143,10 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798467066.3356369,
+      "last_active_ts": 1798473891.636921,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.21",
-      "last_sync_ts": 1798467066.335635,
+      "last_sync_ts": 1798473891.6369174,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -158,7 +158,7 @@
     "acc_3": {
       "slug": "vortex",
       "level": 1,
-      "coins": 2434,
+      "coins": 2444,
       "cards": {
         "R": 0,
         "S": 0,
@@ -166,10 +166,10 @@
         "B": 0,
         "C": 1,
         "D": 0,
-        "F": 1
+        "F": 2
       },
-      "last_drop_ts": 1798461010.4007525,
-      "drops_today": 2,
+      "last_drop_ts": 1798473888.7154145,
+      "drops_today": 3,
       "drops_target": 4,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -178,10 +178,10 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798467065.137227,
+      "last_active_ts": 1798473890.3518517,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798467065.1372223,
+      "last_sync_ts": 1798473890.3518505,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -228,18 +228,18 @@
     "acc_2": {
       "slug": "sadly",
       "level": 0,
-      "coins": 1557,
+      "coins": 1567,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
+        "D": 1,
         "F": 2
       },
-      "last_drop_ts": 1798461012.418301,
-      "drops_today": 2,
+      "last_drop_ts": 1798473892.844864,
+      "drops_today": 3,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -248,10 +248,10 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798467088.1936219,
+      "last_active_ts": 1798473898.0656865,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798467088.1936204,
+      "last_sync_ts": 1798473898.0656855,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
