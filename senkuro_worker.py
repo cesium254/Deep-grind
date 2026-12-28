@@ -953,90 +953,149 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         _human_pause(2.0, 3.2)
         _dismiss_age_gate(page)
 
+        def _chapter_key(url: str) -> str:
+            # Strip /pages/N so page turns inside the same chapter do not double-count
+            return re.sub(r"/pages/\d+.*$", "", url.split("?")[0]).rstrip("/")
+
         chapters_read = 0
         card_dropped = False
+        max_chapters = max(CHAPTERS_PER_DROP, 25)  # Hard cap in REAL chapters; cooldown starts ONLY on actual drop
+        next_btn = page.locator("a:has-text('Следующая глава'), button:has-text('Следующая глава'), a[aria-label*='Next' i]").first
+        end_btn = page.locator("a:has-text('Перейти к тайтлу'), button:has-text('Перейти к тайтлу')").first
 
-        max_chapters = max(CHAPTERS_PER_DROP, 25)  # Safety cap (cards drop ~ch.16-17); cooldown starts ONLY on actual drop
-        while chapters_read < max_chapters and not card_dropped:
-            chapter_url_before = page.url
-            # Try native Senkuro autoscroll button if present (gracefully skip if title lacks it)
-            try:
+        # Check if Senkuro native autoscroll button exists on this title (click ONCE, never mix with mouse.wheel!)
+        native_autoscroll = False
+        try:
+            native_autoscroll = bool(
                 page.evaluate(
                     """() => {
                         const p = document.querySelector('svg path[d^="M380-337"]');
                         const btn = p ? (p.closest('button') || p.parentElement) : null;
-                        if (btn && !btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
+                        if (!btn) return false;
+                        if (!btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
                             btn.click();
                         }
+                        return true;
                     }"""
                 )
-            except Exception:
-                pass
+            )
+        except Exception:
+            native_autoscroll = False
 
-            next_btn = page.locator("a:has-text('Следующая глава'), button:has-text('Следующая глава'), a[aria-label*='Next' i]").first
-            end_btn = page.locator("a:has-text('Перейти к тайтлу'), button:has-text('Перейти к тайтлу')").first
-
-            # Scroll all the way to the bottom of the chapter (up to 90 steps, stopping as soon as drop/next/end appears)
+        current_chap = _chapter_key(page.url)
+        if native_autoscroll:
+            # Pure native autoscroll mode: monitor real chapter transitions & card drops without fighting mouse.wheel
             stagnant_ticks = 0
             last_y = -1
-            for _ in range(90):
-                page.mouse.wheel(0, random.randint(900, 1350))
-                time.sleep(random.uniform(0.55, 0.95))
+            deadline = time.time() + max_chapters * 45
+            while chapters_read < max_chapters and not card_dropped and time.time() < deadline:
+                time.sleep(1.0)
                 if _try_collect_card_drop(page, acc_key):
                     card_dropped = True
                     break
+                new_chap = _chapter_key(page.url)
+                if new_chap != current_chap:
+                    current_chap = new_chap
+                    chapters_read += 1
+                    stagnant_ticks = 0
+                    last_y = -1
+                    if chapters_read % 8 == 0:
+                        log(f"[{acc_key}] Autoscroll {target_slug}: {chapters_read}/{max_chapters} chapters...")
+                    continue
                 try:
-                    if next_btn.is_visible(timeout=150) or end_btn.is_visible(timeout=150):
+                    if end_btn.is_visible(timeout=120) and not next_btn.is_visible(timeout=120):
+                        rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
+                        log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
+                        chapters_read += 1
                         break
                     pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
-                    if pos["y"] + pos["vh"] >= pos["h"] - 180:
-                        break
                     if pos["y"] == last_y:
                         stagnant_ticks += 1
-                        if stagnant_ticks >= 5:
-                            break
+                        if stagnant_ticks >= 6:
+                            if next_btn.is_visible(timeout=300):
+                                next_btn.click()
+                                _human_pause(1.5, 2.2)
+                                stagnant_ticks = 0
+                            elif stagnant_ticks >= 14:
+                                # Autoscroll paused/stalled; nudge once
+                                page.mouse.wheel(0, 700)
+                                stagnant_ticks = 0
                     else:
                         stagnant_ticks = 0
                         last_y = pos["y"]
                 except Exception:
                     pass
+        else:
+            # Fallback mode for titles without native autoscroll button (e.g. yeolhyeol-gangho)
+            while chapters_read < max_chapters and not card_dropped:
+                chapter_before = _chapter_key(page.url)
+                stagnant_ticks = 0
+                last_y = -1
+                for _ in range(90):
+                    page.mouse.wheel(0, random.randint(850, 1250))
+                    time.sleep(random.uniform(0.55, 0.90))
+                    if _try_collect_card_drop(page, acc_key):
+                        card_dropped = True
+                        break
+                    if _chapter_key(page.url) != chapter_before:
+                        break
+                    try:
+                        if next_btn.is_visible(timeout=150) or end_btn.is_visible(timeout=150):
+                            break
+                        pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
+                        if pos["y"] + pos["vh"] >= pos["h"] - 180:
+                            break
+                        if pos["y"] == last_y:
+                            stagnant_ticks += 1
+                            if stagnant_ticks >= 5:
+                                break
+                        else:
+                            stagnant_ticks = 0
+                            last_y = pos["y"]
+                    except Exception:
+                        pass
 
-            if card_dropped:
-                chapters_read += 1
-                break
-
-            try:
-                if end_btn.is_visible(timeout=600) and not next_btn.is_visible(timeout=400):
-                    rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
-                    log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
+                if card_dropped:
                     chapters_read += 1
                     break
-            except Exception:
-                pass
 
-            advanced = False
-            try:
-                if next_btn.is_visible(timeout=2000):
-                    next_btn.click()
-                    _human_pause(1.8, 2.8)
-                    advanced = True
-                else:
-                    # Fallback: ArrowRight advances chapter/page in Senkuro reader
-                    page.keyboard.press("ArrowRight")
-                    _human_pause(1.5, 2.2)
-                    if page.url != chapter_url_before:
+                if _chapter_key(page.url) != chapter_before:
+                    chapters_read += 1
+                    if chapters_read % 8 == 0:
+                        log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
+                    continue
+
+                try:
+                    if end_btn.is_visible(timeout=600) and not next_btn.is_visible(timeout=400):
+                        rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
+                        log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
+                        chapters_read += 1
+                        break
+                except Exception:
+                    pass
+
+                advanced = False
+                try:
+                    if next_btn.is_visible(timeout=2000):
+                        next_btn.click()
+                        _human_pause(1.8, 2.8)
                         advanced = True
-            except Exception:
-                pass
+                    else:
+                        page.keyboard.press("ArrowRight")
+                        _human_pause(1.5, 2.2)
+                        if _chapter_key(page.url) != chapter_before:
+                            advanced = True
+                except Exception:
+                    pass
 
-            if not advanced:
-                break
-            chapters_read += 1
-            if chapters_read % 8 == 0:
-                log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
-            if _try_collect_card_drop(page, acc_key):
-                card_dropped = True
-                break
+                if not advanced:
+                    break
+                chapters_read += 1
+                if chapters_read % 8 == 0:
+                    log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
+                if _try_collect_card_drop(page, acc_key):
+                    card_dropped = True
+                    break
 
         if card_dropped:
             rec["last_drop_ts"] = time.time()

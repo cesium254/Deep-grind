@@ -283,8 +283,9 @@ def main():
                     if float(rec.get("last_drop_ts", 0)) <= 0:
                         rec["last_drop_ts"] = time.time() - 35 * 60
                     reconciled += 1
-                rec["quests_checked_date"] = ""
-                rec["contest_retry_ts"] = 0.0
+                if rec.get("quests_checked_date") != today_str:
+                    rec["quests_checked_date"] = ""
+                    rec["contest_retry_ts"] = 0.0
             log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: reconciled drops on {reconciled} accounts and queued fresh quest verification.")
         state["version"] = BOT_VERSION
         save_state(state)
