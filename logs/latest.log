@@ -2395,3 +2395,34 @@ Call log:
 [2026-12-28 16:07:31] [INFO] [acc_4] Opera VPN ready (EU #1) on :18085 -> IP 77.111.244.209
 [2026-12-28 16:07:57] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.14
 [2026-12-28 16:08:23] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.24
+[2026-12-28 16:08:49] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.21
+[2026-12-28 16:09:15] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.27
+[2026-12-28 16:09:28] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
+[2026-12-28 16:09:29] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1)
+[2026-12-28 16:09:29] [INFO] [acc_7] (macler) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 16:09:29] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 16:09:31] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-28 16:09:31] [INFO] [acc_6] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:32] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:09:32] [INFO] [acc_3] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:32] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:09:32] [INFO] [acc_7] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:32] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-28 16:09:32] [INFO] [acc_5] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:35] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 16:09:38] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:09:38] [INFO] [acc_8] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:42] [INFO] [acc_4] (longer) Lv.0 | Coins: 1567 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 16:09:42] [INFO] [acc_2] (sadly) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 16:09:43] [INFO] [acc_1] (veter) Lv.0 | Coins: 1567 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 16:09:43] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 16:09:44] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 16:09:45] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-28 16:09:45] [INFO] [acc_4] Live reconcile complete: live_cards=1, drops_today=1.
+[2026-12-28 16:09:45] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:09:45] [INFO] [acc_2] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:46] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-28 16:09:46] [INFO] [acc_1] Live reconcile complete: live_cards=2, drops_today=2.
+[2026-12-28 16:09:49] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 16:09:55] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 16:09:58] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
