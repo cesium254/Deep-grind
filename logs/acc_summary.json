@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-28 18:35:11",
+  "updated_at": "2026-12-28 18:44:00",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1563,7 +1563,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 18:35:11",
+          "ts": "2026-12-28 18:44:00",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1571,7 +1571,7 @@
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
             "coins": 1567,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1579,7 +1579,7 @@
               "B": 0,
               "C": 0,
               "D": 0,
-              "F": 2
+              "F": 3
             },
             "viewer_errs": []
           }
@@ -1689,13 +1689,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:24:48",
+          "ts": "2026-12-28 18:43:58",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180104610898354/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
-            "available": 5
+            "available": 0
           }
         },
         "quests_done": {
@@ -1710,14 +1710,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:24:45",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+          "ts": "2026-12-28 18:43:54",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180104074027442/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 5,
-            "drop_clicked": false,
-            "drops_today": 2
+            "title": "quanzhi-fashi",
+            "chapters": 7,
+            "drop_clicked": true,
+            "drops_today": 3
           }
         },
         "quests_modal": {
@@ -1761,9 +1761,9 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1557,
-        "cards_total": 2,
-        "drops_today": 2,
+        "coins": 1567,
+        "cards_total": 3,
+        "drops_today": 3,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.27",
         "session_ok": true
