@@ -38,10 +38,10 @@
       "contest_retry_ts": 1798441497.7495599,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798437904.1482437,
+      "last_active_ts": 1798448527.41464,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798437904.1482427,
+      "last_ip": "77.111.246.24",
+      "last_sync_ts": 1798448527.4146388,
       "next_retry_ts": 0.0
     },
     "acc_5": {
@@ -67,10 +67,10 @@
       "contest_retry_ts": 1798441577.8639252,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798437984.3008544,
+      "last_active_ts": 1798448526.2622643,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-      "last_ip": "77.111.246.21",
-      "last_sync_ts": 1798437984.3008525,
+      "last_ip": "77.111.246.14",
+      "last_sync_ts": 1798448526.2622619,
       "next_retry_ts": 0.0
     },
     "acc_4": {
@@ -96,10 +96,10 @@
       "contest_retry_ts": 1798441576.514285,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798437983.9913685,
+      "last_active_ts": 1798448525.614435,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-      "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798437983.9913676,
+      "last_ip": "77.111.244.209",
+      "last_sync_ts": 1798448525.6144326,
       "next_retry_ts": 0.0
     },
     "acc_7": {
@@ -125,16 +125,16 @@
       "contest_retry_ts": 1798441577.0624368,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798437983.1121728,
+      "last_active_ts": 1798448528.8262303,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-      "last_ip": "77.111.246.17",
-      "last_sync_ts": 1798437983.1121705,
+      "last_ip": "77.111.246.10",
+      "last_sync_ts": 1798448528.8262296,
       "next_retry_ts": 0.0
     },
     "acc_3": {
       "slug": "vortex",
       "level": 0,
-      "coins": 221,
+      "coins": 235,
       "cards": {
         "R": 0,
         "S": 0,
@@ -154,16 +154,16 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798434302.5252628,
+      "last_active_ts": 1798448516.635472,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-      "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798434302.525262,
-      "next_retry_ts": 0.0
+      "last_ip": "77.111.246.126",
+      "last_sync_ts": 1798448497.7345939,
+      "next_retry_ts": 1798449115.9871788
     },
     "acc_1": {
       "slug": "veter",
       "level": 0,
-      "coins": 214,
+      "coins": 245,
       "cards": {
         "R": 0,
         "S": 0,
@@ -183,16 +183,16 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798434304.2243671,
+      "last_active_ts": 1798448514.2331727,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798434304.2243662,
-      "next_retry_ts": 0.0
+      "last_sync_ts": 1798448498.1993165,
+      "next_retry_ts": 1798449113.6034062
     },
     "acc_2": {
       "slug": "sadly",
       "level": 0,
-      "coins": 204,
+      "coins": 235,
       "cards": {
         "R": 0,
         "S": 0,
@@ -212,11 +212,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798434304.7934391,
+      "last_active_ts": 1798448517.14623,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798434304.7934382,
-      "next_retry_ts": 0.0
+      "last_sync_ts": 1798448497.2857354,
+      "next_retry_ts": 1798449116.482438
     },
     "acc_6": {
       "slug": "forge99",
@@ -241,10 +241,10 @@
       "contest_retry_ts": 1798441584.6382682,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798437990.9009206,
+      "last_active_ts": 1798448526.6298695,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.246.40",
-      "last_sync_ts": 1798437990.900919,
+      "last_ip": "77.111.246.34",
+      "last_sync_ts": 1798448526.6298673,
       "next_retry_ts": 0.0
     }
   },
