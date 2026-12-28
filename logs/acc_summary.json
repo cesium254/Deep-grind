@@ -1,11 +1,11 @@
 {
   "version": "3.2",
-  "updated_at": "2026-12-28 14:24:59",
+  "updated_at": "2026-12-28 14:30:16",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:24",
+          "ts": "2026-12-28 14:30:14",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -129,9 +129,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:22",
+          "ts": "2026-12-28 14:30:11",
           "ok": true,
-          "url": "https://senkuro.com/users/longer/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -151,12 +151,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:11:02",
+          "ts": "2026-12-28 14:30:10",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -301,7 +301,7 @@
         "level": 0,
         "coins": 1557,
         "cards_total": 1,
-        "drops_today": 1,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.14",
         "session_ok": true
@@ -310,15 +310,15 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:18",
+          "ts": "2026-12-28 14:30:12",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 2434,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -326,7 +326,7 @@
               "B": 0,
               "C": 1,
               "D": 0,
-              "F": 0
+              "F": 1
             },
             "viewer_errs": []
           }
@@ -434,9 +434,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:17",
+          "ts": "2026-12-28 14:30:11",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -456,12 +456,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:21:00",
+          "ts": "2026-12-28 14:30:10",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -509,8 +509,8 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 2434,
-        "cards_total": 1,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.126",
         "session_ok": true
@@ -519,7 +519,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:27",
+          "ts": "2026-12-28 14:30:16",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -527,7 +527,7 @@
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
             "coins": 1557,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -535,7 +535,7 @@
               "B": 0,
               "C": 0,
               "D": 0,
-              "F": 1
+              "F": 2
             },
             "viewer_errs": []
           }
@@ -643,9 +643,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:24",
+          "ts": "2026-12-28 14:30:13",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -665,12 +665,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:21:02",
+          "ts": "2026-12-28 14:30:12",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -718,8 +718,8 @@
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 0,
         "coins": 1557,
-        "cards_total": 1,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.244.210",
         "session_ok": true
@@ -937,7 +937,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:24",
+          "ts": "2026-12-28 14:30:16",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -945,14 +945,14 @@
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
             "coins": 1557,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 1,
               "F": 1
             },
             "viewer_errs": []
@@ -1061,9 +1061,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:22",
+          "ts": "2026-12-28 14:30:13",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1083,12 +1083,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:10:55",
+          "ts": "2026-12-28 14:30:12",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -1232,8 +1232,8 @@
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 0,
         "coins": 1557,
-        "cards_total": 1,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.26",
         "session_ok": true
@@ -1242,22 +1242,22 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:20",
+          "ts": "2026-12-28 14:30:16",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 2361,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 2,
               "F": 0
             },
             "viewer_errs": []
@@ -1366,9 +1366,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:19",
+          "ts": "2026-12-28 14:30:16",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1388,12 +1388,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:10:54",
+          "ts": "2026-12-28 14:30:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -1537,8 +1537,8 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 2361,
-        "cards_total": 1,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.24",
         "session_ok": true
@@ -1547,15 +1547,15 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:04:21",
+          "ts": "2026-12-28 14:30:13",
           "ok": true,
-          "url": "https://senkuro.com/users/macler/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 2434,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1563,7 +1563,7 @@
               "B": 0,
               "C": 0,
               "D": 1,
-              "F": 0
+              "F": 1
             },
             "viewer_errs": []
           }
@@ -1671,9 +1671,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 14:04:21",
+          "ts": "2026-12-28 14:30:13",
           "ok": true,
-          "url": "https://senkuro.com/users/macler/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1693,12 +1693,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 11:10:55",
+          "ts": "2026-12-28 14:30:12",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995426595228/pages/4",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 7,
+            "title": "spare-me-great-lord",
+            "chapters": 0,
             "drop_clicked": true,
             "drops_today": 2
           }
@@ -1842,8 +1842,8 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 2434,
-        "cards_total": 1,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.21",
         "session_ok": true
