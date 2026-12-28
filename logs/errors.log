@@ -586,3 +586,4 @@ Call log:
 Call log:
   - waiting for locator("[role='dialog'], main").first
 
+[2026-12-28 03:13:28] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
