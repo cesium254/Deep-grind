@@ -2,7 +2,7 @@
   "version": "2.8",
   "paused": false,
   "pause_reason": "",
-  "tg_last_update_id": 846946799,
+  "tg_last_update_id": 846946800,
   "last_daily_report_date": "",
   "last_weekly_report_week": "2026-W51",
   "level5_notified": false,
@@ -13,12 +13,24 @@
     "the-devil-butler",
     "wu-lian-dian-feng"
   ],
-  "promo_queue": [],
+  "promo_queue": [
+    {
+      "code": "HAPPYNEWSWEETIE",
+      "added_ts": 1798449104.1093273,
+      "activated_by": [
+        "acc_5",
+        "acc_6",
+        "acc_4",
+        "acc_8",
+        "acc_7"
+      ]
+    }
+  ],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
       "level": 0,
-      "coins": 245,
+      "coins": 1474,
       "cards": {
         "R": 0,
         "S": 0,
@@ -38,16 +50,16 @@
       "contest_retry_ts": 1798441497.7495599,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449062.211834,
+      "last_active_ts": 1798449126.420158,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798449062.2118323,
+      "last_sync_ts": 1798449126.4201572,
       "next_retry_ts": 0.0
     },
     "acc_5": {
       "slug": "sunni",
       "level": 0,
-      "coins": 245,
+      "coins": 1474,
       "cards": {
         "R": 0,
         "S": 0,
@@ -67,16 +79,16 @@
       "contest_retry_ts": 1798441577.8639252,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449066.7906475,
+      "last_active_ts": 1798449125.1571486,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798449066.7906458,
+      "last_sync_ts": 1798449125.1571462,
       "next_retry_ts": 0.0
     },
     "acc_4": {
       "slug": "longer",
       "level": 0,
-      "coins": 245,
+      "coins": 1474,
       "cards": {
         "R": 0,
         "S": 0,
@@ -96,16 +108,16 @@
       "contest_retry_ts": 1798441576.514285,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449072.0266802,
+      "last_active_ts": 1798449126.8846111,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798449072.0266793,
+      "last_sync_ts": 1798449126.88461,
       "next_retry_ts": 0.0
     },
     "acc_7": {
       "slug": "macler",
-      "level": 0,
-      "coins": 245,
+      "level": 1,
+      "coins": 2251,
       "cards": {
         "R": 0,
         "S": 0,
@@ -125,10 +137,10 @@
       "contest_retry_ts": 1798441577.0624368,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449066.685572,
+      "last_active_ts": 1798449124.1086745,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798449066.6855693,
+      "last_sync_ts": 1798449124.108673,
       "next_retry_ts": 0.0
     },
     "acc_3": {
@@ -220,8 +232,8 @@
     },
     "acc_6": {
       "slug": "forge99",
-      "level": 0,
-      "coins": 245,
+      "level": 1,
+      "coins": 2251,
       "cards": {
         "R": 0,
         "S": 0,
@@ -241,10 +253,10 @@
       "contest_retry_ts": 1798441584.6382682,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449065.282812,
+      "last_active_ts": 1798449123.368178,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.34",
-      "last_sync_ts": 1798449065.28281,
+      "last_sync_ts": 1798449123.3681767,
       "next_retry_ts": 0.0
     }
   },
