@@ -2515,3 +2515,5 @@ Call log:
 [2026-12-28 18:33:24] [INFO] [acc_4] Farming cycle done (title=ni-tian-xie-shen, chapters=0, drop_clicked=True, drops_today=2/5).
 [2026-12-28 18:33:29] [INFO] [acc_4] (longer) Lv.0 | Coins: 1577 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
 [2026-12-28 18:35:03] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_8']
+[2026-12-28 18:35:11] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1567 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 18:35:29] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
