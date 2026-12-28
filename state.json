@@ -13,22 +13,7 @@
     "the-devil-butler",
     "wu-lian-dian-feng"
   ],
-  "promo_queue": [
-    {
-      "code": "HAPPYNEWSWEETIE",
-      "added_ts": 1798449104.1093273,
-      "activated_by": [
-        "acc_5",
-        "acc_6",
-        "acc_4",
-        "acc_8",
-        "acc_7",
-        "acc_1",
-        "acc_2",
-        "acc_3"
-      ]
-    }
-  ],
+  "promo_queue": [],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
@@ -149,18 +134,18 @@
     "acc_3": {
       "slug": "vortex",
       "level": 0,
-      "coins": 235,
+      "coins": 1445,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
-        "C": 0,
+        "C": 1,
         "D": 0,
         "F": 0
       },
-      "last_drop_ts": 1798434228.030818,
-      "drops_today": 1,
+      "last_drop_ts": 1798449660.9423542,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -169,16 +154,16 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448516.635472,
+      "last_active_ts": 1798449664.6525085,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798448497.7345939,
-      "next_retry_ts": 1798449115.9871788
+      "last_sync_ts": 1798449664.6525066,
+      "next_retry_ts": 0.0
     },
     "acc_1": {
       "slug": "veter",
       "level": 0,
-      "coins": 245,
+      "coins": 1455,
       "cards": {
         "R": 0,
         "S": 0,
@@ -186,10 +171,10 @@
         "B": 0,
         "C": 0,
         "D": 0,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798434229.96324,
-      "drops_today": 1,
+      "last_drop_ts": 1798449659.986009,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -198,16 +183,16 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448514.2331727,
+      "last_active_ts": 1798449663.8181684,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798448498.1993165,
-      "next_retry_ts": 1798449113.6034062
+      "last_sync_ts": 1798449663.8181667,
+      "next_retry_ts": 0.0
     },
     "acc_2": {
       "slug": "sadly",
       "level": 0,
-      "coins": 235,
+      "coins": 1445,
       "cards": {
         "R": 0,
         "S": 0,
@@ -215,10 +200,10 @@
         "B": 0,
         "C": 0,
         "D": 0,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798434231.983181,
-      "drops_today": 1,
+      "last_drop_ts": 1798449662.4964695,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
@@ -227,11 +212,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798448517.14623,
+      "last_active_ts": 1798449666.3504782,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798448497.2857354,
-      "next_retry_ts": 1798449116.482438
+      "last_sync_ts": 1798449666.3504772,
+      "next_retry_ts": 0.0
     },
     "acc_6": {
       "slug": "forge99",
