@@ -674,3 +674,4 @@ Call log:
 [2026-12-28 11:32:57] [WARN] [acc_7] Quests processing warning: name 'save_acc_quests' is not defined
 [2026-12-28 18:05:55] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-28 18:05:57] [WARN] [acc_1] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-28 18:13:29] [WARN] [acc_1] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
