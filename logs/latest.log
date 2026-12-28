@@ -2170,3 +2170,5 @@ Call log:
 [2026-12-28 11:33:00] [INFO] [acc_5] (sunni) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
 [2026-12-28 11:33:01] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
 [2026-12-28 11:33:35] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-28 11:35:29] [INFO] === Deep Grind v2.9 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-28 11:35:29] [INFO] Version upgrade 2.8 -> 2.9: reconciled drops on 8 accounts and queued fresh quest verification.
