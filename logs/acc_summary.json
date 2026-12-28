@@ -1,6 +1,6 @@
 {
   "version": "2.6",
-  "updated_at": "2026-12-28 07:05:04",
+  "updated_at": "2026-12-28 08:05:04",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2126,14 +2126,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:04:33",
+          "ts": "2026-12-28 08:05:04",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 221,
+            "coins": 235,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2250,9 +2250,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 07:04:30",
+          "ts": "2026-12-28 08:05:01",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2260,13 +2260,12 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 07:04:29",
+          "ts": "2026-12-28 08:05:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "active_executed": [
               "share_titles",
-              "subscribe_team",
               "contest_votes",
               "add_bookmark"
             ]
@@ -2284,13 +2283,12 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 07:03:44",
+          "ts": "2026-12-28 08:04:38",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
-              "subscribe_team",
               "contest_votes",
               "add_bookmark"
             ],
@@ -2298,12 +2296,12 @@
               "rate_titles": false,
               "share_titles": true,
               "like_comments": false,
-              "subscribe_team": true,
+              "subscribe_team": false,
               "contest_votes": true,
               "forge_split": false,
               "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nЖивность\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПик боевых искусств\nИстория действий\nвчера\nПоток завершения\nНовое достижение\nвчера\nУ меня к"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nЖивность\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n6\nВся манга\nЧитаю\n6\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПик боевых искусств\nИстория действий\n1 час наз"
           }
         }
       },
@@ -2418,7 +2416,7 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 221,
+        "coins": 235,
         "cards_total": 0,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
