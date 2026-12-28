@@ -38,10 +38,10 @@
       "contest_retry_ts": 1798441497.7495599,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449190.502159,
+      "last_active_ts": 1798449720.8072197,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798449190.502158,
+      "last_sync_ts": 1798449720.807218,
       "next_retry_ts": 0.0
     },
     "acc_5": {
@@ -67,10 +67,10 @@
       "contest_retry_ts": 1798441577.8639252,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449189.6914806,
+      "last_active_ts": 1798449719.2707016,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798449189.6914787,
+      "last_sync_ts": 1798449719.2707002,
       "next_retry_ts": 0.0
     },
     "acc_4": {
@@ -96,10 +96,10 @@
       "contest_retry_ts": 1798441576.514285,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449189.237806,
+      "last_active_ts": 1798449720.4866543,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798449189.2378035,
+      "last_sync_ts": 1798449720.4866526,
       "next_retry_ts": 0.0
     },
     "acc_7": {
@@ -125,10 +125,10 @@
       "contest_retry_ts": 1798441577.0624368,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449187.4775326,
+      "last_active_ts": 1798449716.669324,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798449187.4775314,
+      "last_sync_ts": 1798449716.669319,
       "next_retry_ts": 0.0
     },
     "acc_3": {
@@ -241,10 +241,10 @@
       "contest_retry_ts": 1798441584.6382682,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449184.4698079,
+      "last_active_ts": 1798449717.7067916,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.34",
-      "last_sync_ts": 1798449184.469805,
+      "last_sync_ts": 1798449717.7067897,
       "next_retry_ts": 0.0
     }
   },

@@ -1,11 +1,11 @@
 {
   "version": "2.8",
-  "updated_at": "2026-12-28 11:21:06",
+  "updated_at": "2026-12-28 11:22:00",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 11:13:09",
+          "ts": "2026-12-28 11:22:00",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -129,7 +129,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:58",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -139,7 +139,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:13:04",
+          "ts": "2026-12-28 11:21:57",
           "ok": false,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -153,9 +153,7 @@
                 "Редактировать профиль",
                 "more options",
                 "Открыть задания",
-                "copy",
-                "Личные",
-                "Гильдийские"
+                "copy"
               ],
               "header": [
                 {
@@ -259,7 +257,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:13:04",
+          "ts": "2026-12-28 11:21:57",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -282,7 +280,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:13:04",
+        "ts": "2026-12-28 11:21:57",
         "step": "quests_done",
         "url": "https://senkuro.com/users/longer",
         "detail": {
@@ -296,9 +294,7 @@
               "Редактировать профиль",
               "more options",
               "Открыть задания",
-              "copy",
-              "Личные",
-              "Гильдийские"
+              "copy"
             ],
             "header": [
               {
@@ -1026,7 +1022,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 11:13:09",
+          "ts": "2026-12-28 11:21:59",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1150,7 +1146,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:56",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1160,7 +1156,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:13:04",
+          "ts": "2026-12-28 11:21:55",
           "ok": false,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1278,7 +1274,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:13:04",
+          "ts": "2026-12-28 11:21:55",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1301,7 +1297,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:13:04",
+        "ts": "2026-12-28 11:21:55",
         "step": "quests_done",
         "url": "https://senkuro.com/users/sunni",
         "detail": {
@@ -1422,7 +1418,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 11:13:04",
+          "ts": "2026-12-28 11:21:57",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1546,7 +1542,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:13:03",
+          "ts": "2026-12-28 11:21:56",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1556,7 +1552,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:13:02",
+          "ts": "2026-12-28 11:21:56",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1674,7 +1670,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:13:02",
+          "ts": "2026-12-28 11:21:56",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1697,7 +1693,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:13:02",
+        "ts": "2026-12-28 11:21:56",
         "step": "quests_done",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -1818,7 +1814,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 11:13:07",
+          "ts": "2026-12-28 11:21:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1942,7 +1938,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:13:06",
+          "ts": "2026-12-28 11:21:55",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1952,7 +1948,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:55",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2070,7 +2066,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:55",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2093,7 +2089,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:13:05",
+        "ts": "2026-12-28 11:21:55",
         "step": "quests_done",
         "url": "https://senkuro.com/users/macler",
         "detail": {
@@ -2214,7 +2210,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 11:13:10",
+          "ts": "2026-12-28 11:22:00",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2338,7 +2334,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:13:06",
+          "ts": "2026-12-28 11:21:58",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2348,7 +2344,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:57",
           "ok": false,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2466,7 +2462,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:13:05",
+          "ts": "2026-12-28 11:21:57",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2489,7 +2485,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:13:05",
+        "ts": "2026-12-28 11:21:57",
         "step": "quests_done",
         "url": "https://senkuro.com/users/natervibe",
         "detail": {
