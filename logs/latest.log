@@ -2353,3 +2353,35 @@ Call log:
 [2026-12-28 14:59:33] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
 [2026-12-28 14:59:36] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
 [2026-12-28 14:59:37] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'add_bookmark': 1}
+[2026-12-28 15:00:37] [INFO] [acc_3] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:40] [INFO] [acc_3] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:42] [INFO] [acc_6] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:42] [INFO] [acc_4] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:42] [INFO] [acc_7] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:43] [INFO] [acc_2] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:44] [INFO] [acc_5] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:45] [INFO] [acc_4] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:45] [INFO] [acc_6] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:45] [INFO] [acc_7] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:46] [INFO] [acc_2] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:47] [INFO] [acc_1] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:47] [INFO] [acc_8] Quest done: rate=False, share=True on 10 titles.
+[2026-12-28 15:00:48] [INFO] [acc_5] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:49] [INFO] [acc_3] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:50] [INFO] [acc_1] Growing MANHUA bookmarks (5 -> 6)...
+[2026-12-28 15:00:50] [INFO] [acc_8] Growing MANHUA bookmarks (6 -> 7)...
+[2026-12-28 15:00:51] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1)
+[2026-12-28 15:00:55] [INFO] [acc_6] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:56] [INFO] [acc_7] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:56] [INFO] [acc_4] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:56] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
+[2026-12-28 15:00:57] [INFO] [acc_2] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:57] [INFO] [acc_7] (macler) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 15:00:58] [INFO] [acc_5] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:00:59] [INFO] [acc_4] (longer) Lv.0 | Coins: 1567 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 15:00:59] [INFO] [acc_8] Added MANHUA bookmark: god-of-martial-arts
+[2026-12-28 15:01:00] [INFO] [acc_1] Added MANHUA bookmark: spare-me-great-lord
+[2026-12-28 15:01:00] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2434 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 15:01:01] [INFO] [acc_2] (sadly) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 15:01:03] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 15:01:03] [INFO] [acc_1] (veter) Lv.0 | Coins: 1567 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
