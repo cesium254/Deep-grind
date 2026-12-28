@@ -1,18 +1,18 @@
 {
   "version": "2.6",
-  "updated_at": "2026-12-27 20:22:14",
+  "updated_at": "2026-12-28 07:03:51",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:07",
+          "ts": "2026-12-28 07:02:59",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -27,16 +27,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:15",
+          "ts": "2026-12-28 07:03:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -151,11 +151,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:05",
+          "ts": "2026-12-28 07:03:46",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -307,14 +307,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:14",
+          "ts": "2026-12-28 07:03:02",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -329,16 +329,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:20",
+          "ts": "2026-12-28 07:03:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -453,11 +453,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:07",
+          "ts": "2026-12-28 07:03:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -609,14 +609,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:14",
+          "ts": "2026-12-28 07:03:05",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -631,16 +631,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:20",
+          "ts": "2026-12-28 07:03:20",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -755,11 +755,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:05",
+          "ts": "2026-12-28 07:03:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -911,14 +911,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:10",
+          "ts": "2026-12-28 07:03:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 153,
+            "coins": 203,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -933,16 +933,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:15",
+          "ts": "2026-12-28 07:03:19",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -1057,11 +1057,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:06",
+          "ts": "2026-12-28 07:03:49",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -1213,14 +1213,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:14",
+          "ts": "2026-12-28 07:03:03",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1235,16 +1235,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:20",
+          "ts": "2026-12-28 07:03:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -1359,11 +1359,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:08",
+          "ts": "2026-12-28 07:03:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -1515,14 +1515,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:06",
+          "ts": "2026-12-28 07:03:05",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1537,16 +1537,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:17",
+          "ts": "2026-12-28 07:03:21",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -1817,14 +1817,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:11",
+          "ts": "2026-12-28 07:02:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1839,16 +1839,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:20",
+          "ts": "2026-12-28 07:03:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "count": 5,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
-              "wu-lian-dian-feng",
               "xing-wu-shen-jue"
             ]
           }
@@ -1963,11 +1963,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:07",
+          "ts": "2026-12-28 07:03:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
@@ -2119,14 +2119,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-27 20:22:01",
+          "ts": "2026-12-28 07:03:00",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 143,
+            "coins": 193,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2265,37 +2265,37 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:02",
+          "ts": "2026-12-28 07:03:37",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:09",
+          "ts": "2026-12-28 07:03:44",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nЖивность\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПик боевых искусств\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновле"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nЖивность\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПик боевых искусств\nИстория действий\nвчера\nПоток завершения\nНовое достижение\nвчера\nУ меня к"
           }
         }
       },
