@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-28 16:11:28",
+  "updated_at": "2026-12-28 16:28:48",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -151,14 +151,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 14:30:10",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "ts": "2026-12-28 16:28:48",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 16,
+            "drop_clicked": false,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -188,110 +188,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:55",
-        "step": "quests_done",
-        "url": "https://senkuro.com/users/longer",
+        "ts": "2026-12-28 16:28:48",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
         "detail": {
-          "error": "name 'save_acc_quests' is not defined",
-          "dom": {
-            "title": "Долгий",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Редактировать профиль",
-              "more options",
-              "Открыть задания",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 131,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 248,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 582,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 679,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 788,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1221,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1261,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1301,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1349,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              },
-              {
-                "t": "Все карточки",
-                "x": 937,
-                "y": 682,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 916,
-                "y": 1034,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 959,
-                "y": 1204,
-                "w": 112,
-                "h": 36
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 8 8 8 Долгий 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 6 Все достижения Библиотека манги"
-          }
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 16,
+          "drop_clicked": false,
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1081,18 +985,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 14:30:12",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "ts": "2026-12-28 16:28:31",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 16,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:59:30",
+          "ts": "2026-12-28 16:28:40",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1118,110 +1022,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:55",
-        "step": "quests_done",
-        "url": "https://senkuro.com/users/sunni",
+        "ts": "2026-12-28 16:28:31",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
         "detail": {
-          "error": "name 'save_acc_quests' is not defined",
-          "dom": {
-            "title": "Под солнцем",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Редактировать профиль",
-              "more options",
-              "Открыть задания",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 163,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 280,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 614,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 711,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 820,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1253,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1293,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1333,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1381,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              },
-              {
-                "t": "Все карточки",
-                "x": 969,
-                "y": 682,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 948,
-                "y": 1034,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 991,
-                "y": 1204,
-                "w": 112,
-                "h": 36
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 8 8 8 Под солнцем 0 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 6 Все достижения Библиотека "
-          }
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 16,
+          "drop_clicked": false,
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1385,18 +1193,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 14:30:15",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "ts": "2026-12-28 16:28:29",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/10",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 16,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:59:29",
+          "ts": "2026-12-28 16:28:39",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1422,110 +1230,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:54",
-        "step": "quests_done",
-        "url": "https://senkuro.com/users/forge99",
+        "ts": "2026-12-28 16:28:29",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/10",
         "detail": {
-          "error": "name 'save_acc_quests' is not defined",
-          "dom": {
-            "title": "Пекарь",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Редактировать профиль",
-              "more options",
-              "Открыть задания",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 43,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 160,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 494,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 591,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 700,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1133,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1173,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1213,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1261,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              },
-              {
-                "t": "Все карточки",
-                "x": 849,
-                "y": 682,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 828,
-                "y": 1034,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 871,
-                "y": 1204,
-                "w": 112,
-                "h": 36
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 0 0 0 Пекарь 1 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 6 Все достижения Библиотека"
-          }
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 16,
+          "drop_clicked": false,
+          "drops_today": 2
         }
       },
       "meta": {
