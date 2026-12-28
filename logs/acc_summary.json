@@ -1,18 +1,18 @@
 {
-  "version": "3.2",
-  "updated_at": "2026-12-28 14:30:16",
+  "version": "3.3",
+  "updated_at": "2026-12-28 14:59:37",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:14",
+          "ts": "2026-12-28 14:59:19",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 1557,
+            "coins": 1567,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -162,20 +162,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:14",
+          "ts": "2026-12-28 14:59:33",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -310,9 +309,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:12",
+          "ts": "2026-12-28 14:59:14",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -467,20 +466,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:10",
+          "ts": "2026-12-28 14:59:29",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -519,7 +517,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:16",
+          "ts": "2026-12-28 14:59:18",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -676,20 +674,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:12",
+          "ts": "2026-12-28 14:59:30",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -728,7 +725,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:24:58",
+          "ts": "2026-12-28 14:59:23",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -885,20 +882,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:13",
+          "ts": "2026-12-28 14:59:36",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -937,14 +933,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:16",
+          "ts": "2026-12-28 14:59:14",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-            "level": 0,
-            "coins": 1557,
+            "level": 1,
+            "coins": 2434,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1094,20 +1090,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:13",
+          "ts": "2026-12-28 14:59:30",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -1242,14 +1237,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:16",
+          "ts": "2026-12-28 14:59:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2361,
+            "coins": 2434,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1399,20 +1394,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:11",
+          "ts": "2026-12-28 14:59:29",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -1547,9 +1541,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:30:13",
+          "ts": "2026-12-28 14:59:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1704,20 +1698,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:11",
+          "ts": "2026-12-28 14:59:31",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
@@ -1852,7 +1845,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:24:50",
+          "ts": "2026-12-28 14:59:24",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2009,20 +2002,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 14:03:15",
+          "ts": "2026-12-28 14:59:37",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
-              "contest_votes",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 15,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
