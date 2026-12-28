@@ -1,3 +1,5 @@
+import calendar
+import math
 import json
 import random
 import re
@@ -403,45 +405,146 @@ def _ensure_acc_record(state: dict, acc_key: str, slug_hint: str = "") -> dict:
     return rec
 
 
-def classify_quests(modal_text: str) -> dict[str, bool]:
-    """
-    Parses the Personal ('Личные') quests modal text (Daily + Weekly + Monthly) and returns flags
-    for allowed uncompleted quests only.
-    Strictly ignores: writing comments, getting comment replies/likes, anime episodes/titles,
-    avatar/banner/frame edits, card merge, and adding friends.
-    """
-    lines = [ln.strip().lower() for ln in modal_text.splitlines() if ln.strip()]
-    flags = {
-        "rate_titles": False,
-        "share_titles": False,
-        "like_comments": False,
-        "subscribe_team": False,
-        "contest_votes": False,
-        "forge_split": False,
-        "add_bookmark": False,
-    }
-    for i, ln in enumerate(lines):
-        next_line = lines[i + 1] if i + 1 < len(lines) else ""
-        if "выполнено" in ln or ("выполнено" in next_line and not re.search(r"\d+\s+из\s+\d+", next_line)):
-            continue
-        if any(bad in ln for bad in ("аниме", "эпизод", "аватар", "баннер", "рамк", "объедин", "друз", "получить ответ", "лайков на комментар", "оставить", "написать")):
-            continue
-        if "оценить" in ln and "комментар" in ln:
-            flags["like_comments"] = True
-        elif "оценить" in ln and "тайтл" in ln:
-            flags["rate_titles"] = True
-        elif "поделиться" in ln and "тайтл" in ln:
-            flags["share_titles"] = True
-        elif "подписаться на команду" in ln:
-            flags["subscribe_team"] = True
-        elif "проголосовать за" in ln and "карт" in ln:
-            flags["contest_votes"] = True
-        elif "расколоть" in ln:
-            flags["forge_split"] = True
-        elif "добавить" in ln and "заклад" in ln:
-            flags["add_bookmark"] = True
-    return flags
+_QUEST_IGNORE_KEYWORDS = (
+    "аниме", "эпизод", "аватар", "баннер", "рамк", "объедин",
+    "друз", "получить ответ", "лайков на комментар", "оставить", "написать",
+)
 
+_QUEST_DAILY_MAX = {
+    "share_titles": 5,
+    "rate_titles": 5,
+    "like_comments": 15,
+    "contest_votes": 15,
+    "subscribe_team": 1,
+    "forge_split": 1,
+    "add_bookmark": 2,
+}
+
+
+def _map_quest_action(title_lower: str) -> str:
+    if any(bad in title_lower for bad in _QUEST_IGNORE_KEYWORDS):
+        return "ignored"
+    if "оценить" in title_lower and "комментар" in title_lower:
+        return "like_comments"
+    if "оценить" in title_lower and "тайтл" in title_lower:
+        return "rate_titles"
+    if "поделиться" in title_lower and "тайтл" in title_lower:
+        return "share_titles"
+    if "подписаться на команду" in title_lower:
+        return "subscribe_team"
+    if "проголосовать за" in title_lower and "карт" in title_lower:
+        return "contest_votes"
+    if "расколоть" in title_lower:
+        return "forge_split"
+    if "добавить" in title_lower and "заклад" in title_lower:
+        return "add_bookmark"
+    return "passive_or_other"
+
+
+def extract_quests_slice(body_text: str) -> str:
+    """Strips profile/footer noise and keeps only the 'Задания' modal section."""
+    idx = body_text.rfind("Задания")
+    if idx != -1:
+        return body_text[idx:].strip()
+    return body_text.strip()
+
+
+def parse_quests_structured(modal_text: str) -> dict:
+    """
+    Parses the Personal ('Личные') quests modal text into structured Daily, Weekly, and Monthly lists
+    with exact done/target progress and mapped action.
+    """
+    clean = extract_quests_slice(modal_text)
+    raw_lines = [ln.strip() for ln in clean.splitlines() if ln.strip()]
+    sections = {"daily": [], "weekly": [], "monthly": []}
+    current_sec = "daily"
+    seen_titles = set()
+
+    i = 0
+    while i < len(raw_lines):
+        ln = raw_lines[i]
+        low = ln.lower()
+        if low.startswith("ежедневн"):
+            current_sec = "daily"
+            i += 1
+            continue
+        if low.startswith("еженедельн"):
+            current_sec = "weekly"
+            i += 1
+            continue
+        if low.startswith("ежемесячн"):
+            current_sec = "monthly"
+            i += 1
+            continue
+
+        # Look ahead up to 5 lines for "X из Y" or "Выполнено"
+        is_quest_header = (
+            len(ln) >= 8
+            and not low.startswith(("задания", "личные", "гильдийские", "сбросятся", "награда", "из", "посетить", "версия"))
+            and not re.fullmatch(r"\d+", ln)
+        )
+        if is_quest_header:
+            window = raw_lines[i + 1 : i + 6]
+            joined = " ".join(window)
+            m_prog = re.search(r"(\d+)\s+из\s+(\d+)", joined, re.IGNORECASE)
+            is_done_label = any("выполнено" in w.lower() for w in window[:2])
+            if m_prog or is_done_label:
+                done = int(m_prog.group(1)) if m_prog else 1
+                target = int(m_prog.group(2)) if m_prog else 1
+                completed = is_done_label or (done >= target and target > 0)
+                key = (current_sec, low)
+                if key not in seen_titles:
+                    seen_titles.add(key)
+                    sections[current_sec].append({
+                        "title": ln,
+                        "done": done,
+                        "target": target,
+                        "completed": completed,
+                        "action": _map_quest_action(low),
+                    })
+        i += 1
+
+    return {
+        "daily": sections["daily"],
+        "weekly": sections["weekly"],
+        "monthly": sections["monthly"],
+        "raw_quests_text": clean[:4000],
+    }
+
+
+def compute_daily_quest_plan(parsed: dict, now: datetime | None = None) -> dict[str, int]:
+    """
+    Computes exact target counts to execute today by combining:
+    - Daily quests: full remaining (target - done)
+    - Weekly quests: paced evenly over remaining days in week (Mon=7 .. Sun=1)
+    - Monthly quests: paced evenly over remaining days in month
+    Capped per action to natural human daily limits so nothing is brute-forced in 1 day.
+    """
+    now = now or datetime.now(KYIV_TZ)
+    days_left_week = max(1, 7 - now.weekday())
+    days_in_month = calendar.monthrange(now.year, now.month)[1]
+    days_left_month = max(1, days_in_month - now.day + 1)
+
+    plan = {k: 0 for k in _QUEST_DAILY_MAX}
+    for sec_name, divisor in (("daily", 1), ("weekly", days_left_week), ("monthly", days_left_month)):
+        for q in parsed.get(sec_name, []):
+            action = q.get("action")
+            if action not in plan or q.get("completed"):
+                continue
+            rem = max(0, int(q.get("target", 1)) - int(q.get("done", 0)))
+            if rem <= 0:
+                continue
+            need = rem if divisor == 1 else max(1, math.ceil(rem / divisor))
+            cap = _QUEST_DAILY_MAX[action]
+            plan[action] = max(plan[action], min(need, cap))
+    return plan
+
+
+def classify_quests(modal_text: str) -> dict[str, bool]:
+    """Backwards-compatible boolean wrapper around parse_quests_structured."""
+    parsed = parse_quests_structured(modal_text)
+    plan = compute_daily_quest_plan(parsed)
+    return {k: (v > 0) for k, v in plan.items()}
 
 _ACCOUNT_FINGERPRINTS = [
     {"viewport": {"width": 1280, "height": 800}, "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
@@ -913,26 +1016,38 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         if not candidates:
             candidates = [s for s in reversed(manga_slugs) if s not in state.get("bad_titles", [])]
 
+        def _chapter_key(url: str) -> str:
+            return re.sub(r"/pages/\d+.*$", "", url.split("?")[0]).rstrip("/")
+
+        def _blacklist_and_remove(bad_slug: str, reason: str):
+            if bad_slug not in state.setdefault("bad_titles", []):
+                state["bad_titles"].append(bad_slug)
+            try:
+                page.goto(f"{BASE_URL}/manga/{bad_slug}", wait_until="domcontentloaded", timeout=20_000)
+                _human_pause(1.0, 1.5)
+                bm_btn = page.locator("button:has-text('Читаю')").first
+                if bm_btn.is_visible(timeout=1500):
+                    bm_btn.click()
+                    _human_pause(0.5, 0.9)
+                    rm_opt = page.locator(
+                        "button:has-text('Удалить'), [role='menuitem']:has-text('Удалить'), "
+                        "li:has-text('Удалить'), div:text-is('Удалить из списка'), span:text-is('Удалить')"
+                    ).first
+                    if rm_opt.is_visible(timeout=1500):
+                        rm_opt.click()
+                        _human_pause(0.8, 1.2)
+                log(f"[{acc_key}] Blacklisted & removed bookmark ({reason}): {bad_slug}")
+            except Exception:
+                log(f"[{acc_key}] Blacklisted title ({reason}): {bad_slug}")
+
         target_slug = None
-        read_btn = None
+        chapters_read = 0
+        card_dropped = False
+        max_chapters = max(CHAPTERS_PER_DROP, 25)  # Hard cap in REAL chapters; cooldown starts ONLY on actual drop
+
         for cand in candidates:
             if not _check_title_valid(page, cand, state):
-                # Auto-remove DMCA/invalid title from bookmarks so it never clogs the list again
-                try:
-                    bm_btn = page.locator("button:has-text('Читаю')").first
-                    if bm_btn.is_visible(timeout=1200):
-                        bm_btn.click()
-                        _human_pause(0.5, 0.9)
-                        rm_opt = page.locator(
-                            "button:has-text('Удалить'), [role='menuitem']:has-text('Удалить'), "
-                            "li:has-text('Удалить'), div:text-is('Удалить из списка'), span:text-is('Удалить')"
-                        ).first
-                        if rm_opt.is_visible(timeout=1500):
-                            rm_opt.click()
-                            _human_pause(0.8, 1.2)
-                            log(f"[{acc_key}] Removed DMCA/invalid bookmark: {cand}")
-                except Exception:
-                    pass
+                _blacklist_and_remove(cand, "DMCA/invalid")
                 continue
             btn_loc = page.locator(
                 "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
@@ -940,162 +1055,97 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
                 "button:has-text('Начать читать'), a:has-text('Начать читать'), "
                 "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
             ).first
-            if btn_loc.is_visible(timeout=3000):
-                target_slug = cand
-                read_btn = btn_loc
-                break
+            if not btn_loc.is_visible(timeout=3000):
+                _blacklist_and_remove(cand, "no_read_button")
+                continue
 
-        if not target_slug or read_btn is None:
-            log(f"[{acc_key}] No readable bookmark found among {len(manga_slugs)} bookmarks.", "WARN")
-            trace_event(acc_key, "farm_drop", False, page.url, {"reason": "no_readable_bookmark", "slugs": manga_slugs[:8], "dom": _dom_snapshot(page)})
+            btn_loc.click()
+            _human_pause(2.2, 3.2)
+            _dismiss_age_gate(page)
+
+            # STRICT RULE: Official Senkuro native autoscroll button ONLY (zero mouse.wheel!)
+            native_autoscroll = False
+            try:
+                native_autoscroll = bool(
+                    page.evaluate(
+                        """() => {
+                            const p = document.querySelector('svg path[d^="M380-337"]');
+                            const btn = p ? (p.closest('button') || p.parentElement) : null;
+                            if (!btn) return false;
+                            if (!btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
+                                btn.click();
+                            }
+                            return true;
+                        }"""
+                    )
+                )
+            except Exception:
+                native_autoscroll = False
+
+            if not native_autoscroll:
+                _blacklist_and_remove(cand, "no_native_autoscroll")
+                continue
+
+            target_slug = cand
+            break
+
+        if not target_slug:
+            log(f"[{acc_key}] No readable bookmark with native autoscroll found among {len(manga_slugs)} bookmarks.", "WARN")
+            trace_event(acc_key, "farm_drop", False, page.url, {"reason": "no_autoscroll_bookmark", "slugs": manga_slugs[:8], "dom": _dom_snapshot(page)})
             return False
-        read_btn.click()
-        _human_pause(2.0, 3.2)
-        _dismiss_age_gate(page)
 
-        def _chapter_key(url: str) -> str:
-            # Strip /pages/N so page turns inside the same chapter do not double-count
-            return re.sub(r"/pages/\d+.*$", "", url.split("?")[0]).rstrip("/")
-
-        chapters_read = 0
-        card_dropped = False
-        max_chapters = max(CHAPTERS_PER_DROP, 25)  # Hard cap in REAL chapters; cooldown starts ONLY on actual drop
         next_btn = page.locator("a:has-text('Следующая глава'), button:has-text('Следующая глава'), a[aria-label*='Next' i]").first
         end_btn = page.locator("a:has-text('Перейти к тайтлу'), button:has-text('Перейти к тайтлу')").first
 
-        # Check if Senkuro native autoscroll button exists on this title (click ONCE, never mix with mouse.wheel!)
-        native_autoscroll = False
-        try:
-            native_autoscroll = bool(
-                page.evaluate(
-                    """() => {
-                        const p = document.querySelector('svg path[d^="M380-337"]');
-                        const btn = p ? (p.closest('button') || p.parentElement) : null;
-                        if (!btn) return false;
-                        if (!btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
-                            btn.click();
-                        }
-                        return true;
-                    }"""
-                )
-            )
-        except Exception:
-            native_autoscroll = False
-
         current_chap = _chapter_key(page.url)
-        if native_autoscroll:
-            # Pure native autoscroll mode: monitor real chapter transitions & card drops without fighting mouse.wheel
-            stagnant_ticks = 0
-            last_y = -1
-            deadline = time.time() + max_chapters * 45
-            while chapters_read < max_chapters and not card_dropped and time.time() < deadline:
-                time.sleep(1.0)
-                if _try_collect_card_drop(page, acc_key):
-                    card_dropped = True
-                    break
-                new_chap = _chapter_key(page.url)
-                if new_chap != current_chap:
-                    current_chap = new_chap
-                    chapters_read += 1
-                    stagnant_ticks = 0
-                    last_y = -1
-                    if chapters_read % 8 == 0:
-                        log(f"[{acc_key}] Autoscroll {target_slug}: {chapters_read}/{max_chapters} chapters...")
-                    continue
-                try:
-                    if end_btn.is_visible(timeout=120) and not next_btn.is_visible(timeout=120):
-                        rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
-                        log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
-                        chapters_read += 1
-                        break
-                    pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
-                    if pos["y"] == last_y:
-                        stagnant_ticks += 1
-                        if stagnant_ticks >= 6:
-                            if next_btn.is_visible(timeout=300):
-                                next_btn.click()
-                                _human_pause(1.5, 2.2)
-                                stagnant_ticks = 0
-                            elif stagnant_ticks >= 14:
-                                # Autoscroll paused/stalled; nudge once
-                                page.mouse.wheel(0, 700)
-                                stagnant_ticks = 0
-                    else:
-                        stagnant_ticks = 0
-                        last_y = pos["y"]
-                except Exception:
-                    pass
-        else:
-            # Fallback mode for titles without native autoscroll button (e.g. yeolhyeol-gangho)
-            while chapters_read < max_chapters and not card_dropped:
-                chapter_before = _chapter_key(page.url)
+        stagnant_ticks = 0
+        last_y = -1
+        deadline = time.time() + max_chapters * 45
+        while chapters_read < max_chapters and not card_dropped and time.time() < deadline:
+            time.sleep(1.0)
+            if _try_collect_card_drop(page, acc_key):
+                card_dropped = True
+                break
+            new_chap = _chapter_key(page.url)
+            if new_chap != current_chap:
+                current_chap = new_chap
+                chapters_read += 1
                 stagnant_ticks = 0
                 last_y = -1
-                for _ in range(90):
-                    page.mouse.wheel(0, random.randint(850, 1250))
-                    time.sleep(random.uniform(0.55, 0.90))
-                    if _try_collect_card_drop(page, acc_key):
-                        card_dropped = True
-                        break
-                    if _chapter_key(page.url) != chapter_before:
-                        break
-                    try:
-                        if next_btn.is_visible(timeout=150) or end_btn.is_visible(timeout=150):
-                            break
-                        pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
-                        if pos["y"] + pos["vh"] >= pos["h"] - 180:
-                            break
-                        if pos["y"] == last_y:
-                            stagnant_ticks += 1
-                            if stagnant_ticks >= 5:
-                                break
-                        else:
-                            stagnant_ticks = 0
-                            last_y = pos["y"]
-                    except Exception:
-                        pass
-
-                if card_dropped:
-                    chapters_read += 1
-                    break
-
-                if _chapter_key(page.url) != chapter_before:
-                    chapters_read += 1
-                    if chapters_read % 8 == 0:
-                        log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
-                    continue
-
-                try:
-                    if end_btn.is_visible(timeout=600) and not next_btn.is_visible(timeout=400):
-                        rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
-                        log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
-                        chapters_read += 1
-                        break
-                except Exception:
-                    pass
-
-                advanced = False
-                try:
-                    if next_btn.is_visible(timeout=2000):
-                        next_btn.click()
-                        _human_pause(1.8, 2.8)
-                        advanced = True
-                    else:
-                        page.keyboard.press("ArrowRight")
-                        _human_pause(1.5, 2.2)
-                        if _chapter_key(page.url) != chapter_before:
-                            advanced = True
-                except Exception:
-                    pass
-
-                if not advanced:
-                    break
-                chapters_read += 1
                 if chapters_read % 8 == 0:
-                    log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
-                if _try_collect_card_drop(page, acc_key):
-                    card_dropped = True
+                    log(f"[{acc_key}] Autoscroll {target_slug}: {chapters_read}/{max_chapters} chapters...")
+                continue
+            try:
+                if end_btn.is_visible(timeout=120) and not next_btn.is_visible(timeout=120):
+                    rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
+                    log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
+                    chapters_read += 1
                     break
+                pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
+                if pos["y"] == last_y:
+                    stagnant_ticks += 1
+                    if stagnant_ticks >= 6:
+                        if next_btn.is_visible(timeout=300):
+                            next_btn.click()
+                            _human_pause(1.5, 2.2)
+                            stagnant_ticks = 0
+                        elif stagnant_ticks >= 12:
+                            # Re-enable native autoscroll button if paused (never mouse.wheel)
+                            page.evaluate(
+                                """() => {
+                                    const p = document.querySelector('svg path[d^="M380-337"]');
+                                    const btn = p ? (p.closest('button') || p.parentElement) : null;
+                                    if (btn && !btn.classList.contains('button--accent') && !btn.classList.contains('active')) {
+                                        btn.click();
+                                    }
+                                }"""
+                            )
+                            stagnant_ticks = 0
+                else:
+                    stagnant_ticks = 0
+                    last_y = pos["y"]
+            except Exception:
+                pass
 
         if card_dropped:
             rec["last_drop_ts"] = time.time()
@@ -1145,7 +1195,7 @@ def _do_quest_subscribe_team(page: Page, acc_key: str):
         log(f"[{acc_key}] Team subscribe quest warning: {e}", "WARN")
 
 
-def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: bool, do_share: bool):
+def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: bool, do_share: bool, target: int = 3):
     """Verified against screenshots brave_GfStskeiT1 / brave_fU50G8tgEx / brave_EW9r8UmDEk / brave_hGzkjHZ5ar."""
     try:
         page.goto(URLS["latest_manga"], wait_until="domcontentloaded", timeout=25_000)
@@ -1156,7 +1206,7 @@ def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: boo
         )
         done = 0
         for href in links:
-            if done >= 3:
+            if done >= max(1, target):
                 break
             t_slug = _normalize_manga_slug(href)
             if not t_slug or not _check_title_valid(page, t_slug, state):
@@ -1381,41 +1431,70 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
             personal_tab.click()
             _human_pause(0.8, 1.4)
 
-        modal_text = page.locator("body").inner_text(timeout=4000)
-        # Scroll any scrollable quest modal container to capture Weekly/Monthly quests too
+        # Capture Daily + Weekly + Monthly sections cleanly (scroll modal in steps + click tabs if present)
+        collected_chunks = [extract_quests_slice(page.locator("body").inner_text(timeout=4000))]
+        for tab_label in ("Еженедельные", "Ежемесячные"):
+            try:
+                tab_loc = page.locator(f"button:has-text('{tab_label}'), [role='tab']:has-text('{tab_label}')").first
+                if tab_loc.is_visible(timeout=500):
+                    tab_loc.click()
+                    _human_pause(0.6, 1.0)
+                    collected_chunks.append(extract_quests_slice(page.locator("body").inner_text(timeout=3000)))
+            except Exception:
+                pass
         try:
-            page.evaluate(
-                """() => {
-                    const els = Array.from(document.querySelectorAll('div')).filter(d => d.scrollHeight > d.clientHeight + 40 && d.clientHeight > 200);
-                    for (const el of els.slice(-3)) { el.scrollTop = el.scrollHeight; }
-                }"""
-            )
-            _human_pause(0.6, 1.0)
-            modal_text += "\n" + page.locator("body").inner_text(timeout=3000)
+            for frac in (0.4, 0.8, 1.0):
+                page.evaluate(
+                    """(f) => {
+                        const els = Array.from(document.querySelectorAll('div')).filter(d => d.scrollHeight > d.clientHeight + 40 && d.clientHeight > 200);
+                        for (const el of els.slice(-3)) { el.scrollTop = Math.round(el.scrollHeight * f); }
+                    }""",
+                    frac,
+                )
+                _human_pause(0.4, 0.7)
+                collected_chunks.append(extract_quests_slice(page.locator("body").inner_text(timeout=3000)))
         except Exception:
             pass
 
         page.keyboard.press("Escape")
         _human_pause(0.5, 1.0)
 
-        flags = classify_quests(modal_text)
-        active_list = [k for k, v in flags.items() if v]
-        log(f"[{acc_key}] Personal quests active: {active_list or 'none'}")
-        trace_event(acc_key, "quests_modal", True, page.url, {"active": active_list, "flags": flags, "raw_sample": modal_text[:600]})
-        save_acc_quests(acc_key, {"date": datetime.now(KYIV_TZ).strftime("%Y-%m-%d"), "slug": rec.get("slug", ""), "active": active_list, "flags": flags, "raw_sample": modal_text[:1500]})
+        combined_text = "\n".join(collected_chunks)
+        parsed = parse_quests_structured(combined_text)
+        plan = compute_daily_quest_plan(parsed)
+        active_list = [k for k, v in plan.items() if v > 0]
+        ignored_titles = [
+            q["title"]
+            for sec in ("daily", "weekly", "monthly")
+            for q in parsed.get(sec, [])
+            if q.get("action") == "ignored" and not q.get("completed")
+        ]
+        log(f"[{acc_key}] Quests parsed (D={len(parsed['daily'])}, W={len(parsed['weekly'])}, M={len(parsed['monthly'])}) | Plan today: { {k: v for k, v in plan.items() if v > 0} or 'none' }")
+        trace_event(acc_key, "quests_modal", True, page.url, {"active": active_list, "plan_today": plan, "counts": {"daily": len(parsed["daily"]), "weekly": len(parsed["weekly"]), "monthly": len(parsed["monthly"])}})
+        save_acc_quests(acc_key, {
+            "date": datetime.now(KYIV_TZ).strftime("%Y-%m-%d"),
+            "slug": rec.get("slug", ""),
+            "daily": parsed["daily"],
+            "weekly": parsed["weekly"],
+            "monthly": parsed["monthly"],
+            "plan_today": plan,
+            "ignored_quests": ignored_titles,
+            "raw_quests_text": parsed["raw_quests_text"][:2500],
+        })
 
-        if flags["subscribe_team"]:
+        if plan["subscribe_team"] > 0:
             _do_quest_subscribe_team(page, acc_key)
-        if flags["rate_titles"] or flags["share_titles"]:
-            _do_quest_rate_and_share(page, acc_key, state, do_rate=flags["rate_titles"], do_share=flags["share_titles"])
-        if flags["like_comments"]:
-            _do_quest_like_comments(page, acc_key, state, target=10)
-        if flags["contest_votes"] and time.time() >= float(rec.get("contest_retry_ts", 0)):
-            _do_quest_contest_votes(page, acc_key, rec, target=10)
-        if flags["forge_split"]:
+        if plan["rate_titles"] > 0 or plan["share_titles"] > 0:
+            rs_target = max(plan["rate_titles"], plan["share_titles"])
+            _do_quest_rate_and_share(page, acc_key, state, do_rate=(plan["rate_titles"] > 0), do_share=(plan["share_titles"] > 0), target=rs_target)
+        if plan["like_comments"] > 0:
+            _do_quest_like_comments(page, acc_key, state, target=plan["like_comments"])
+        if plan["contest_votes"] > 0 and time.time() >= float(rec.get("contest_retry_ts", 0)):
+            _do_quest_contest_votes(page, acc_key, rec, target=plan["contest_votes"])
+        if plan["forge_split"] > 0:
             _run_forge_split_once(page, acc_key, rec)
-        if flags["add_bookmark"]:
-            _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=6)
+        if plan["add_bookmark"] > 0:
+            _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=6 + max(0, plan["add_bookmark"] - 1))
 
         rec["quests_checked_date"] = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
         trace_event(acc_key, "quests_done", True, page.url, {"active_executed": active_list})
@@ -1653,10 +1732,31 @@ def run_account_cycle(
             save_sessions(sessions)
             return
 
-        # Sync profile/cards once when needed (first run or >2h since last sync) — never spam every 30s
-        if not rec.get("user_id") or not rec.get("slug") or (time.time() - float(rec.get("last_sync_ts", 0))) >= 7200:
+        # Sync profile/cards on version upgrade (live reconcile) or when needed (>2h since last sync)
+        force_reconcile = bool(rec.get("needs_live_reconcile"))
+        if force_reconcile or not rec.get("user_id") or not rec.get("slug") or (time.time() - float(rec.get("last_sync_ts", 0))) >= 7200:
             _sync_profile_and_cards(page, acc, rec)
             rec["last_sync_ts"] = time.time()
+            if force_reconcile:
+                live_cards = sum(int(v) for v in (rec.get("cards") or {}).values())
+                if rec.get("drops_today", 0) > live_cards:
+                    rec["drops_today"] = live_cards
+                # Optionally check /settings/cards if cooldown timestamp is missing while cards > 0
+                if live_cards > 0 and float(rec.get("last_drop_ts", 0)) <= 0:
+                    try:
+                        page.goto(URLS["cards_settings"], wait_until="domcontentloaded", timeout=20_000)
+                        _human_pause(1.0, 1.5)
+                        stxt = page.locator("body").inner_text(timeout=3000).lower()
+                        m_min = re.search(r"(\d+)\s+минут", stxt)
+                        m_hr = re.search(r"(\d+)\s+час", stxt)
+                        if m_min:
+                            rec["last_drop_ts"] = time.time() - int(m_min.group(1)) * 60
+                        elif m_hr:
+                            rec["last_drop_ts"] = time.time() - int(m_hr.group(1)) * 3600
+                    except Exception:
+                        pass
+                rec["needs_live_reconcile"] = False
+                log(f"[{acc_key}] Live reconcile complete: live_cards={live_cards}, drops_today={rec.get('drops_today', 0)}.")
 
         _activate_pending_promos(page, acc_key, state)
 

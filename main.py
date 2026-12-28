@@ -55,6 +55,8 @@ def _account_needs_work(acc_key: str, state: dict, now: datetime) -> bool:
     rec = state.get("accounts", {}).get(acc_key)
     if not rec:
         return True
+    if rec.get("needs_live_reconcile"):
+        return True
 
     if time.time() < float(rec.get("next_retry_ts", 0)):
         return False
@@ -283,10 +285,10 @@ def main():
                     if float(rec.get("last_drop_ts", 0)) <= 0:
                         rec["last_drop_ts"] = time.time() - 35 * 60
                     reconciled += 1
-                if rec.get("quests_checked_date") != today_str:
-                    rec["quests_checked_date"] = ""
-                    rec["contest_retry_ts"] = 0.0
-            log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: reconciled drops on {reconciled} accounts and queued fresh quest verification.")
+                rec["needs_live_reconcile"] = True
+                rec["quests_checked_date"] = ""
+                rec["contest_retry_ts"] = 0.0
+            log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: queued live reconciliation (cards, cooldown, quests) on all accounts.")
         state["version"] = BOT_VERSION
         save_state(state)
         git_sync_db(f"start-v{BOT_VERSION}")
