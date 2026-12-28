@@ -1,7 +1,7 @@
 import os
 from zoneinfo import ZoneInfo
 
-BOT_VERSION = "2.6"
+BOT_VERSION = "2.8"
 KYIV_TZ = ZoneInfo("Europe/Kyiv")
 
 BASE_URL = "https://senkuro.com"
@@ -43,7 +43,7 @@ URLS = {
 ACTIVE_START_HOUR = 7
 ACTIVE_END_HOUR = 21
 DAILY_REPORT_HOUR = 20
-DAILY_REPORT_MINUTE = 30
+DAILY_REPORT_MINUTE = 58
 
 # Session & sync limits
 MAX_SESSION_SECONDS = 4 * 3600 + 10 * 60  # 4h 10m graceful shutdown before 4.5h cap
@@ -54,7 +54,7 @@ PARALLEL_WORKERS = 8  # Concurrent browser workers (each with its own unique Ope
 # Farming rules
 DROP_COOLDOWN_SECONDS = 3 * 3600 + 120  # 3h 02m (handles site 58->59m rounding quirk)
 TITLE_FINISHED_COOLDOWN_SECONDS = 12 * 3600  # 12h cooldown on finished manga
-CHAPTERS_PER_DROP = 16  # Read 15-16 chapters so card reliably drops on ch. 16
+CHAPTERS_PER_DROP = 40  # Safety ceiling per drop attempt; cooldown starts ONLY on actual card drop
 DAILY_DROPS_MIN = 4
 DAILY_DROPS_MAX = 5
 FORGE_DAILY_LIMIT = 5

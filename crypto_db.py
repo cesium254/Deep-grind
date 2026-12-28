@@ -131,6 +131,21 @@ def trace_event(acc_key: str, step: str, ok: bool, url: str = "", detail: dict |
         tmp.replace(ACC_SUMMARY_FILE)
 
 
+
+
+def save_acc_quests(acc_key: str, data: dict):
+    """Stores per-account quest snapshot & progress in state_db/logs/quests_<acc_key>.json."""
+    ts = datetime.now(KYIV_TZ).strftime("%Y-%m-%d %H:%M:%S")
+    payload = _sanitize_obj(data)
+    payload["updated_at"] = ts
+    payload["version"] = BOT_VERSION
+    with _db_lock:
+        LOGS_DIR.mkdir(parents=True, exist_ok=True)
+        q_file = LOGS_DIR / f"quests_{acc_key}.json"
+        tmp = q_file.with_suffix(".tmp")
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(q_file)
+
 def update_acc_summary_meta(acc_key: str, meta: dict):
     """Stores live account metrics (slug, level, coins, ip, session_ok) in logs/acc_summary.json."""
     ts = datetime.now(KYIV_TZ).strftime("%Y-%m-%d %H:%M:%S")

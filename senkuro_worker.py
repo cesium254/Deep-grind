@@ -936,8 +936,10 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         chapters_read = 0
         card_dropped = False
 
-        while chapters_read < CHAPTERS_PER_DROP and not card_dropped:
-            # Verified Senkuro native autoscroll button (svg path d^="M380-337")
+        max_chapters = max(CHAPTERS_PER_DROP, 40)  # Safety cap; stop as soon as card actually drops
+        while chapters_read < max_chapters and not card_dropped:
+            chapter_url_before = page.url
+            # Try native Senkuro autoscroll button if present (gracefully skip if title lacks it)
             try:
                 page.evaluate(
                     """() => {
@@ -951,41 +953,89 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
             except Exception:
                 pass
 
-            for _ in range(18):
-                page.mouse.wheel(0, random.randint(650, 950))
-                time.sleep(random.uniform(0.9, 1.5))
+            next_btn = page.locator("a:has-text('Следующая глава'), button:has-text('Следующая глава'), a[aria-label*='Next' i]").first
+            end_btn = page.locator("a:has-text('Перейти к тайтлу'), button:has-text('Перейти к тайтлу')").first
+
+            # Scroll all the way to the bottom of the chapter (up to 90 steps, stopping as soon as drop/next/end appears)
+            stagnant_ticks = 0
+            last_y = -1
+            for _ in range(90):
+                page.mouse.wheel(0, random.randint(900, 1350))
+                time.sleep(random.uniform(0.55, 0.95))
                 if _try_collect_card_drop(page, acc_key):
                     card_dropped = True
                     break
+                try:
+                    if next_btn.is_visible(timeout=150) or end_btn.is_visible(timeout=150):
+                        break
+                    pos = page.evaluate("() => ({ y: Math.round(window.scrollY), h: document.body.scrollHeight, vh: window.innerHeight })")
+                    if pos["y"] + pos["vh"] >= pos["h"] - 180:
+                        break
+                    if pos["y"] == last_y:
+                        stagnant_ticks += 1
+                        if stagnant_ticks >= 5:
+                            break
+                    else:
+                        stagnant_ticks = 0
+                        last_y = pos["y"]
+                except Exception:
+                    pass
 
             if card_dropped:
+                chapters_read += 1
                 break
 
-            chapters_read += 1
-            end_btn = page.locator("a:has-text('Перейти к тайтлу'), button:has-text('Перейти к тайтлу')").first
-            next_btn = page.locator("a:has-text('Следующая глава'), button:has-text('Следующая глава'), a[aria-label*='Next' i]").first
             try:
                 if end_btn.is_visible(timeout=600) and not next_btn.is_visible(timeout=400):
                     rec["title_cooldowns"][target_slug] = time.time() + TITLE_FINISHED_COOLDOWN_SECONDS
                     log(f"[{acc_key}] Finished {target_slug}; set 12h cooldown.")
+                    chapters_read += 1
                     break
             except Exception:
                 pass
 
+            advanced = False
             try:
-                if next_btn.is_visible(timeout=2500):
+                if next_btn.is_visible(timeout=2000):
                     next_btn.click()
-                    _human_pause(1.8, 3.0)
+                    _human_pause(1.8, 2.8)
+                    advanced = True
                 else:
-                    break
+                    # Fallback: ArrowRight advances chapter/page in Senkuro reader
+                    page.keyboard.press("ArrowRight")
+                    _human_pause(1.5, 2.2)
+                    if page.url != chapter_url_before:
+                        advanced = True
             except Exception:
+                pass
+
+            if not advanced:
+                break
+            chapters_read += 1
+            if _try_collect_card_drop(page, acc_key):
+                card_dropped = True
                 break
 
-        rec["last_drop_ts"] = time.time()
-        rec["drops_today"] = int(rec.get("drops_today", 0)) + 1
-        log(f"[{acc_key}] Farming cycle done (title={target_slug}, chapters={chapters_read}, drop_clicked={card_dropped}, drops_today={rec['drops_today']}/{rec['drops_target']}).")
-        trace_event(acc_key, "farm_drop", True, page.url, {"title": target_slug, "chapters": chapters_read, "drop_clicked": card_dropped, "drops_today": rec["drops_today"]})
-        return True
+        if card_dropped:
+            rec["last_drop_ts"] = time.time()
+            rec["drops_today"] = int(rec.get("drops_today", 0)) + 1
+        log(
+            f"[{acc_key}] Farming cycle done (title={target_slug}, chapters={chapters_read}, "
+            f"drop_clicked={card_dropped}, drops_today={rec['drops_today']}/{rec['drops_target']})."
+        )
+        trace_event(
+            acc_key,
+            "farm_drop",
+            card_dropped,
+            page.url,
+            {
+                "title": target_slug,
+                "chapters": chapters_read,
+                "drop_clicked": card_dropped,
+                "drops_today": rec["drops_today"],
+            },
+        )
+        return card_dropped
     except Exception as e:
         log(f"[{acc_key}] Card drop farming error: {e}", "WARN")
         trace_event(acc_key, "farm_drop", False, page.url, {"error": str(e), "dom": _dom_snapshot(page)})
@@ -1271,6 +1321,7 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         active_list = [k for k, v in flags.items() if v]
         log(f"[{acc_key}] Personal quests active: {active_list or 'none'}")
         trace_event(acc_key, "quests_modal", True, page.url, {"active": active_list, "flags": flags, "raw_sample": modal_text[:600]})
+        save_acc_quests(acc_key, {"date": datetime.now(KYIV_TZ).strftime("%Y-%m-%d"), "slug": rec.get("slug", ""), "active": active_list, "flags": flags, "raw_sample": modal_text[:1500]})
 
         if flags["subscribe_team"]:
             _do_quest_subscribe_team(page, acc_key)
