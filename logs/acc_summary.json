@@ -1,11 +1,11 @@
 {
   "version": "3.2",
-  "updated_at": "2026-12-28 14:03:15",
+  "updated_at": "2026-12-28 14:04:27",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:03:02",
+          "ts": "2026-12-28 14:04:24",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -129,7 +129,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:41",
+          "ts": "2026-12-28 14:04:22",
           "ok": true,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -139,7 +139,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:40",
+          "ts": "2026-12-28 14:04:21",
           "ok": true,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -303,16 +303,16 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:02:58",
+          "ts": "2026-12-28 14:04:18",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -434,7 +434,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:41",
+          "ts": "2026-12-28 14:04:17",
           "ok": true,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -444,7 +444,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:40",
+          "ts": "2026-12-28 14:04:16",
           "ok": true,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -512,14 +512,14 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.10",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:03:02",
+          "ts": "2026-12-28 14:04:27",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -643,7 +643,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:43",
+          "ts": "2026-12-28 14:04:24",
           "ok": true,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -653,7 +653,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:42",
+          "ts": "2026-12-28 14:04:23",
           "ok": true,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -728,7 +728,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:03:02",
+          "ts": "2026-12-28 14:04:25",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -852,7 +852,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:44",
+          "ts": "2026-12-28 14:04:22",
           "ok": true,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -862,7 +862,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:43",
+          "ts": "2026-12-28 14:04:21",
           "ok": true,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -937,7 +937,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:03:02",
+          "ts": "2026-12-28 14:04:24",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1061,7 +1061,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:46",
+          "ts": "2026-12-28 14:04:22",
           "ok": true,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -1071,7 +1071,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:45",
+          "ts": "2026-12-28 14:04:21",
           "ok": true,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -1235,16 +1235,16 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.244.209",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:02:58",
+          "ts": "2026-12-28 14:04:20",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1366,7 +1366,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:40",
+          "ts": "2026-12-28 14:04:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -1376,7 +1376,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:39",
+          "ts": "2026-12-28 14:04:18",
           "ok": true,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -1540,16 +1540,16 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.14",
+        "last_ip": "77.111.246.24",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:02:57",
+          "ts": "2026-12-28 14:04:21",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1671,7 +1671,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:44",
+          "ts": "2026-12-28 14:04:21",
           "ok": true,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -1681,7 +1681,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:44",
+          "ts": "2026-12-28 14:04:20",
           "ok": true,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -1845,14 +1845,14 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.17",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 14:03:05",
+          "ts": "2026-12-28 14:04:26",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1976,9 +1976,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:59:52",
+          "ts": "2026-12-28 14:04:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1986,9 +1986,9 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:59:51",
+          "ts": "2026-12-28 14:04:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "active_executed": [
               "share_titles",
@@ -2150,7 +2150,7 @@
         "cards_total": 1,
         "drops_today": 1,
         "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.34",
+        "last_ip": "77.111.246.22",
         "session_ok": true
       }
     }
