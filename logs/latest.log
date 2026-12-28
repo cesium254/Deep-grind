@@ -1886,3 +1886,4 @@ Call log:
 [2026-12-28 11:02:06] [INFO] [acc_6] (forge99) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-28 11:02:07] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-28 11:02:08] [INFO] [acc_7] (macler) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 11:02:41] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
