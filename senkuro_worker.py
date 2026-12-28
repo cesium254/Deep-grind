@@ -414,7 +414,7 @@ _QUEST_DAILY_MAX = {
     "share_titles": 10,
     "rate_titles": 10,
     "like_comments": 20,
-    "contest_votes": 50,
+    "contest_votes": 25,
     "subscribe_team": 1,
     "forge_split": 1,
     "add_bookmark": 3,
@@ -1253,7 +1253,7 @@ def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: boo
                     share_btn = page.locator("button:has-text('Поделиться'), a:has-text('Поделиться')").first
                     if share_btn.is_visible(timeout=2500):
                         share_btn.click()
-                        _human_pause(1.5, 2.2)
+                        _human_pause(2.0, 3.5)
                         page.keyboard.press("Escape")
                         _human_pause(0.6, 1.0)
                 except Exception:
@@ -1345,7 +1345,7 @@ def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 1
             if not clicked:
                 break
             votes += 1
-            _human_pause(1.2, 2.0)
+            _human_pause(1.8, 3.0)
         log(f"[{acc_key}] Quest done: voted {votes} times in card contest.")
     except Exception as e:
         log(f"[{acc_key}] Contest quest warning: {e}", "WARN")
@@ -1519,19 +1519,38 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
             "raw_quests_text": parsed["raw_quests_text"][:2500],
         })
 
+        today_str_q = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
+        done_today = rec.get("quest_actions_today") or {}
+        if done_today.get("date") != today_str_q:
+            done_today = {"date": today_str_q}
+        for act_k, cap_v in _QUEST_DAILY_MAX.items():
+            already = int(done_today.get(act_k, 0))
+            remaining_budget = max(0, cap_v - already)
+            plan[act_k] = min(plan.get(act_k, 0), remaining_budget)
+
         if plan["subscribe_team"] > 0:
             _do_quest_subscribe_team(page, acc_key)
+            done_today["subscribe_team"] = int(done_today.get("subscribe_team", 0)) + 1
         if plan["rate_titles"] > 0 or plan["share_titles"] > 0:
             rs_target = max(plan["rate_titles"], plan["share_titles"])
             _do_quest_rate_and_share(page, acc_key, state, do_rate=(plan["rate_titles"] > 0), do_share=(plan["share_titles"] > 0), target=rs_target)
+            if plan["rate_titles"] > 0:
+                done_today["rate_titles"] = int(done_today.get("rate_titles", 0)) + rs_target
+            if plan["share_titles"] > 0:
+                done_today["share_titles"] = int(done_today.get("share_titles", 0)) + rs_target
         if plan["like_comments"] > 0:
             _do_quest_like_comments(page, acc_key, state, target=plan["like_comments"])
+            done_today["like_comments"] = int(done_today.get("like_comments", 0)) + plan["like_comments"]
         if plan["contest_votes"] > 0 and time.time() >= float(rec.get("contest_retry_ts", 0)):
             _do_quest_contest_votes(page, acc_key, rec, target=plan["contest_votes"])
+            done_today["contest_votes"] = int(done_today.get("contest_votes", 0)) + plan["contest_votes"]
         if plan["forge_split"] > 0:
             _run_forge_split_once(page, acc_key, rec)
+            done_today["forge_split"] = int(done_today.get("forge_split", 0)) + 1
         if plan["add_bookmark"] > 0:
             _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=5, add_new_count=plan["add_bookmark"])
+            done_today["add_bookmark"] = int(done_today.get("add_bookmark", 0)) + plan["add_bookmark"]
+        rec["quest_actions_today"] = done_today
 
         rec["quests_checked_date"] = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
         trace_event(acc_key, "quests_done", True, page.url, {"active_executed": active_list})
@@ -1730,6 +1749,67 @@ def ensure_account_session(
             pass
 
 
+
+def _parse_cards_history_last_drop_ts(body_text: str) -> float | None:
+    """
+    Parse https://senkuro.com/settings/cards ('История карт') for the topmost
+    'Выпало' event (manhua reading drop — both full cards and shards).
+    Ignores 'Пак ...', 'Улучшение', 'Раскол'.
+    Respects Senkuro's floor-rounded hour labels ('1 час назад' = 1:00..1:59,
+    '2 часа назад' = 2:00..2:59, '3 часа назад' = >= 3:00).
+    Returns:
+      - float > 0: conservative timestamp of last reading drop (< 3h ago)
+      - 0.0: last reading drop was >= 3h ago (or none) -> cooldown is clear
+      - None: page didn't render 'История карт' properly
+    """
+    low = (body_text or "").lower()
+    if "история карт" not in low:
+        return None
+
+    lines = [ln.strip().lower() for ln in body_text.splitlines() if ln.strip()]
+    now = time.time()
+    time_re = re.compile(
+        r"^(только что|меньше минуты.*|\d+\s+секунд.*|\d+\s+минут.*|\d+\s+час.*|вчера|позавчера|\d+\s+дн.*|\d+\s+недел.*|\d+\s+месяц.*)$"
+    )
+    current_time_str = ""
+    for ln in lines:
+        if time_re.match(ln):
+            current_time_str = ln
+            continue
+        if ln == "выпало":
+            if not current_time_str:
+                return None
+            if "только что" in current_time_str or "меньше минуты" in current_time_str or "секунд" in current_time_str:
+                return now - 30
+            m_min = re.search(r"(\d+)\s+минут", current_time_str)
+            if m_min:
+                mins = int(m_min.group(1))
+                return (now - mins * 60) if mins < 180 else 0.0
+            m_hr = re.search(r"(\d+)\s+час", current_time_str)
+            if m_hr:
+                hrs = int(m_hr.group(1))
+                # Floor-rounding safe bound: 1h -> now-3600, 2h -> now-7200, >=3h -> cooldown clear
+                return (now - hrs * 3600) if hrs < 3 else 0.0
+            # вчера / позавчера / N дней / недель / месяцев -> cooldown definitely clear
+            return 0.0
+    # Page loaded ('История карт' present) but no 'Выпало' entries visible
+    return 0.0
+
+
+def _check_cards_history_last_drop(page: Page, acc_key: str) -> float | None:
+    """Open /settings/cards and extract the topmost reading drop ('Выпало') timestamp."""
+    try:
+        page.goto(URLS["cards_settings"], wait_until="domcontentloaded", timeout=20_000)
+        _human_pause(1.2, 1.8)
+        body_text = page.locator("body").inner_text(timeout=4000)
+        ts = _parse_cards_history_last_drop_ts(body_text)
+        log(f"[{acc_key}] Checked /settings/cards ('Выпало'): ts={'clear(>=3h)' if ts == 0.0 else ('unparsed' if ts is None else f'{int((time.time()-ts)/60)}m ago')}.")
+        return ts
+    except Exception as e:
+        log(f"[{acc_key}] /settings/cards check failed: {e}", "WARN")
+        return None
+
+
 def run_account_cycle(
     browser: Browser,
     acc: dict,
@@ -1776,22 +1856,16 @@ def run_account_cycle(
             rec["last_sync_ts"] = time.time()
             if force_reconcile:
                 live_cards = sum(int(v) for v in (rec.get("cards") or {}).values())
-                if rec.get("drops_today", 0) > live_cards:
-                    rec["drops_today"] = live_cards
-                # Optionally check /settings/cards if cooldown timestamp is missing while cards > 0
-                if live_cards > 0 and float(rec.get("last_drop_ts", 0)) <= 0:
-                    try:
-                        page.goto(URLS["cards_settings"], wait_until="domcontentloaded", timeout=20_000)
-                        _human_pause(1.0, 1.5)
-                        stxt = page.locator("body").inner_text(timeout=3000).lower()
-                        m_min = re.search(r"(\d+)\s+минут", stxt)
-                        m_hr = re.search(r"(\d+)\s+час", stxt)
-                        if m_min:
-                            rec["last_drop_ts"] = time.time() - int(m_min.group(1)) * 60
-                        elif m_hr:
-                            rec["last_drop_ts"] = time.time() - int(m_hr.group(1)) * 3600
-                    except Exception:
-                        pass
+                # Never compare drops_today against total inventory (forge/previous days change live_cards).
+                # Instead, verify actual cooldown via /settings/cards ('Выпало' only).
+                site_drop_ts = _check_cards_history_last_drop(page, acc_key)
+                if site_drop_ts == 0.0:
+                    rec["last_drop_ts"] = 0.0
+                elif site_drop_ts is not None and site_drop_ts > 0:
+                    local_ts = float(rec.get("last_drop_ts", 0))
+                    # Keep exact local timestamp if it already falls in the same ~1h bucket
+                    if local_ts <= 0 or abs(local_ts - site_drop_ts) > 3900:
+                        rec["last_drop_ts"] = site_drop_ts
                 rec["needs_live_reconcile"] = False
                 log(f"[{acc_key}] Live reconcile complete: live_cards={live_cards}, drops_today={rec.get('drops_today', 0)}.")
 
@@ -1805,7 +1879,13 @@ def run_account_cycle(
                 if _farm_one_card_drop(page, acc_key, rec, state):
                     did_work = True
                 else:
-                    rec["next_retry_ts"] = time.time() + 600
+                    # Disputed case (no drop after reading): verify /settings/cards for an active cooldown
+                    site_drop_ts = _check_cards_history_last_drop(page, acc_key)
+                    if site_drop_ts is not None and site_drop_ts > 0:
+                        rec["last_drop_ts"] = site_drop_ts
+                        rec["next_retry_ts"] = 0.0
+                    else:
+                        rec["next_retry_ts"] = time.time() + 600
 
         # 2. Personal quests AFTER reading (every day including Sunday)
         if rec.get("quests_checked_date") != today_str or (
