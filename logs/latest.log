@@ -2528,3 +2528,4 @@ Call log:
 [2026-12-28 21:10:43] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-28 22:10:28] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 00:29:57] [INFO] === Deep Grind v3.5 session ended cleanly ===
+[2026-12-29 00:31:23] [INFO] === Deep Grind v3.5 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
