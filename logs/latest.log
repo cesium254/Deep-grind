@@ -1827,3 +1827,4 @@ Call log:
 [2026-12-28 08:04:55] [INFO] [acc_8] Quest done: rate=False, share=True on 3 titles.
 [2026-12-28 08:04:57] [INFO] [acc_8] Contest empty after 0 votes; will retry in 1h.
 [2026-12-28 08:05:04] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 235 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 08:05:37] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5', 'acc_6', 'acc_7']
