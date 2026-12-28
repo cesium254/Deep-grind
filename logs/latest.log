@@ -2492,3 +2492,6 @@ Call log:
 [2026-12-28 18:04:52] [INFO] [acc_2] Collected card drop (2-stage verified)!
 [2026-12-28 18:04:52] [INFO] [acc_2] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=3/5).
 [2026-12-28 18:04:58] [INFO] [acc_2] (sadly) Lv.0 | Coins: 1567 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-28 18:05:31] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_8']
+[2026-12-28 18:05:55] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-28 18:05:57] [WARN] [acc_1] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
