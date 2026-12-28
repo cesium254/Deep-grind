@@ -2514,3 +2514,4 @@ Call log:
 [2026-12-28 18:33:24] [INFO] [acc_4] Collected card drop (2-stage verified)!
 [2026-12-28 18:33:24] [INFO] [acc_4] Farming cycle done (title=ni-tian-xie-shen, chapters=0, drop_clicked=True, drops_today=2/5).
 [2026-12-28 18:33:29] [INFO] [acc_4] (longer) Lv.0 | Coins: 1577 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-28 18:35:03] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_8']
