@@ -25,7 +25,7 @@ from config import (
     URLS,
 )
 import traceback
-from crypto_db import log, save_sessions, save_state, trace_event, update_acc_summary_meta
+from crypto_db import log, save_acc_quests, save_sessions, save_state, trace_event, update_acc_summary_meta
 from native_auth import convert_cdp_cookies_to_playwright, login_via_camoufox
 from tg_bot import send_photo_bytes
 
@@ -889,7 +889,27 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         for s in list(cooldowns.keys()):
             if now_ts >= float(cooldowns[s]):
                 cooldowns.pop(s, None)
-        candidates = [s for s in reversed(manga_slugs) if s not in cooldowns and s not in state.get("bad_titles", [])]
+        bad_set = set(state.get("bad_titles", []))
+        stale_bad = [s for s in manga_slugs if s in bad_set]
+        for bad_slug in stale_bad[:2]:
+            try:
+                page.goto(f"{BASE_URL}/manga/{bad_slug}", wait_until="domcontentloaded", timeout=20_000)
+                _human_pause(1.0, 1.6)
+                bm_btn = page.locator("button:has-text('Читаю')").first
+                if bm_btn.is_visible(timeout=1200):
+                    bm_btn.click()
+                    _human_pause(0.5, 0.9)
+                    rm_opt = page.locator(
+                        "button:has-text('Удалить'), [role='menuitem']:has-text('Удалить'), "
+                        "li:has-text('Удалить'), div:text-is('Удалить из списка'), span:text-is('Удалить')"
+                    ).first
+                    if rm_opt.is_visible(timeout=1500):
+                        rm_opt.click()
+                        _human_pause(0.8, 1.2)
+                        log(f"[{acc_key}] Cleaned blacklisted bookmark from DB: {bad_slug}")
+            except Exception:
+                pass
+        candidates = [s for s in reversed(manga_slugs) if s not in cooldowns and s not in bad_set]
         if not candidates:
             candidates = [s for s in reversed(manga_slugs) if s not in state.get("bad_titles", [])]
 
@@ -1340,6 +1360,8 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         trace_event(acc_key, "quests_done", True, page.url, {"active_executed": active_list})
     except Exception as e:
         log(f"[{acc_key}] Quests processing warning: {e}", "WARN")
+        if float(rec.get("contest_retry_ts", 0)) > 0 and time.time() >= float(rec.get("contest_retry_ts", 0)):
+            rec["contest_retry_ts"] = time.time() + 600
         trace_event(acc_key, "quests_done", False, page.url, {"error": str(e), "dom": _dom_snapshot(page)})
 
 

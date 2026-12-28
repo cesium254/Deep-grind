@@ -262,6 +262,22 @@ def main():
     log(f"=== Deep Grind v{BOT_VERSION} started (event={EVENT_NAME}) | Accounts: {len(accounts)} | Saved sessions: {len(sessions)} | Parallel workers: {PARALLEL_WORKERS} ===")
 
     if EVENT_NAME == "push" or state.get("version") != BOT_VERSION:
+        prev_ver = state.get("version", "")
+        if prev_ver != BOT_VERSION:
+            reconciled = 0
+            for acc_k, rec in state.get("accounts", {}).items():
+                if not isinstance(rec, dict):
+                    continue
+                cards_total = int(rec.get("cards_total", 0))
+                drops_today = int(rec.get("drops_today", 0))
+                if drops_today > cards_total:
+                    rec["drops_today"] = cards_total
+                    if cards_total == 0:
+                        rec["last_drop_ts"] = 0.0
+                    reconciled += 1
+                rec["quests_checked_date"] = ""
+                rec["contest_retry_ts"] = 0.0
+            log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: reconciled drops on {reconciled} accounts and queued fresh quest verification.")
         state["version"] = BOT_VERSION
         save_state(state)
         git_sync_db(f"start-v{BOT_VERSION}")
@@ -328,10 +344,21 @@ def main():
                 consecutive_site_errors = 0
 
             cutoff = time.time() - 7 * 86400
-            state["promo_queue"] = [
-                item for item in state.get("promo_queue", [])
-                if item.get("added_ts", 0) > cutoff and len(item.get("activated_by", [])) < len(accounts)
-            ]
+            remaining_promos = []
+            history = state.setdefault("promo_history", [])
+            for item in state.get("promo_queue", []):
+                if len(item.get("activated_by", [])) >= len(accounts):
+                    if not any(h.get("code") == item.get("code") for h in history):
+                        history.append({
+                            "code": item.get("code"),
+                            "added_ts": item.get("added_ts", 0),
+                            "completed_ts": time.time(),
+                            "activated_by": list(item.get("activated_by", [])),
+                        })
+                elif item.get("added_ts", 0) > cutoff:
+                    remaining_promos.append(item)
+            state["promo_history"] = history[-30:]
+            state["promo_queue"] = remaining_promos
             save_state(state)
             git_sync_db("after-parallel-wave")
             time.sleep(30)
