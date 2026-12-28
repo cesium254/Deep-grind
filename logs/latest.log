@@ -1767,3 +1767,58 @@ Call log:
 [2026-12-28 07:03:49] [INFO] [acc_1] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=1, drop_clicked=False, drops_today=1/5).
 [2026-12-28 07:03:50] [INFO] [acc_8] Quest done: subscribe/unsubscribe unnamed_manga.
 [2026-12-28 07:03:51] [INFO] [acc_2] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=1, drop_clicked=False, drops_today=1/5).
+[2026-12-28 07:03:53] [INFO] [acc_6] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=1, drop_clicked=False, drops_today=1/5).
+[2026-12-28 07:03:54] [INFO] [acc_4] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:03:55] [INFO] [acc_5] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:03:55] [INFO] [acc_3] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:03:56] [INFO] [acc_7] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:03:59] [INFO] [acc_1] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:04:00] [INFO] [acc_2] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:04:02] [INFO] [acc_4] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:03] [INFO] [acc_5] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:03] [INFO] [acc_6] Personal quests active: ['share_titles', 'subscribe_team', 'contest_votes', 'add_bookmark']
+[2026-12-28 07:04:04] [INFO] [acc_3] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:04] [INFO] [acc_7] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:07] [INFO] [acc_1] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:09] [INFO] [acc_2] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:10] [INFO] [acc_8] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:11] [INFO] [acc_6] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-28 07:04:16] [INFO] [acc_8] Contest empty after 2 votes; will retry in 1h.
+[2026-12-28 07:04:19] [INFO] [acc_8] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:22] [INFO] [acc_4] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:23] [INFO] [acc_5] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:23] [INFO] [acc_7] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:26] [INFO] [acc_3] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:29] [INFO] [acc_8] Added MANHUA bookmark: spare-me-great-lord
+[2026-12-28 07:04:30] [INFO] [acc_1] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:31] [INFO] [acc_7] Contest empty after 3 votes; will retry in 1h.
+[2026-12-28 07:04:31] [INFO] [acc_5] Contest empty after 3 votes; will retry in 1h.
+[2026-12-28 07:04:32] [INFO] [acc_4] Contest empty after 4 votes; will retry in 1h.
+[2026-12-28 07:04:32] [INFO] [acc_2] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:33] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 221 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:04:34] [INFO] [acc_5] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:34] [INFO] [acc_7] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:34] [INFO] [acc_4] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:37] [INFO] [acc_6] Quest done: rate=False, share=True on 3 titles.
+[2026-12-28 07:04:42] [INFO] [acc_6] Contest empty after 1 votes; will retry in 1h.
+[2026-12-28 07:04:43] [INFO] [acc_5] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:04:43] [INFO] [acc_7] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:04:43] [INFO] [acc_4] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:04:44] [INFO] [acc_6] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:47] [INFO] [acc_3] Quest done: voted 10 times in card contest.
+[2026-12-28 07:04:47] [INFO] [acc_5] (sunni) Lv.0 | Coins: 221 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:04:48] [INFO] [acc_4] (longer) Lv.0 | Coins: 221 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:04:48] [INFO] [acc_7] (macler) Lv.0 | Coins: 221 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:04:50] [INFO] [acc_3] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:51] [INFO] [acc_1] Quest done: voted 10 times in card contest.
+[2026-12-28 07:04:52] [INFO] [acc_2] Quest done: voted 10 times in card contest.
+[2026-12-28 07:04:53] [INFO] [acc_6] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:04:53] [INFO] [acc_1] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:54] [INFO] [acc_2] Populating MANHUA bookmarks (5/6)...
+[2026-12-28 07:04:58] [INFO] [acc_3] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:05:00] [INFO] [acc_1] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:05:00] [INFO] [acc_2] Added MANHUA bookmark: ni-tian-xie-shen
+[2026-12-28 07:05:01] [INFO] [acc_6] (forge99) Lv.0 | Coins: 204 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:05:02] [INFO] [acc_3] (vortex) Lv.0 | Coins: 221 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:05:04] [INFO] [acc_1] (veter) Lv.0 | Coins: 214 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-28 07:05:04] [INFO] [acc_2] (sadly) Lv.0 | Coins: 204 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)

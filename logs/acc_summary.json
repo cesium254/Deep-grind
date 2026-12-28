@@ -1,18 +1,18 @@
 {
   "version": "2.6",
-  "updated_at": "2026-12-28 07:03:51",
+  "updated_at": "2026-12-28 07:05:04",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:02:59",
+          "ts": "2026-12-28 07:04:48",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 0,
-            "coins": 193,
+            "coins": 221,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -27,12 +27,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:15",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -128,9 +129,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:04",
+          "ts": "2026-12-28 07:04:45",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -138,15 +139,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:03",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -162,26 +163,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:14",
+          "ts": "2026-12-28 07:03:54",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nДолгий\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n17 минут назад\n"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nДолгий\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n33 секунды назад\nПощади меня, Великий господи"
           }
         }
       },
@@ -296,10 +297,10 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 0,
-        "coins": 143,
+        "coins": 221,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
+        "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.126",
         "session_ok": true
       }
@@ -307,14 +308,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:02",
+          "ts": "2026-12-28 07:05:02",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 0,
-            "coins": 193,
+            "coins": 221,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -329,12 +330,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:16",
+          "ts": "2026-12-28 07:04:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -430,9 +432,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:11",
+          "ts": "2026-12-28 07:04:59",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -440,15 +442,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:09",
+          "ts": "2026-12-28 07:04:58",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -464,26 +466,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:15",
+          "ts": "2026-12-28 07:03:55",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nВорлак\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут назад\n"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nВорлак\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n33 секунды назад\nПощади меня, Великий господи"
           }
         }
       },
@@ -598,10 +600,10 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 0,
-        "coins": 143,
+        "coins": 221,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
+        "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.244.209",
         "session_ok": true
       }
@@ -609,14 +611,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:05",
+          "ts": "2026-12-28 07:05:04",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 0,
-            "coins": 193,
+            "coins": 204,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -631,12 +633,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:20",
+          "ts": "2026-12-28 07:05:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -732,9 +735,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:11",
+          "ts": "2026-12-28 07:05:01",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -742,15 +745,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:10",
+          "ts": "2026-12-28 07:05:00",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -766,26 +769,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:15",
+          "ts": "2026-12-28 07:04:00",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n1\n1\n1\nСкучаю\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут назад\n"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n2\n2\n2\nСкучаю\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n35 секунд назад\nПощади меня, Великий господин"
           }
         }
       },
@@ -900,10 +903,10 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 0,
-        "coins": 143,
+        "coins": 204,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
+        "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.244.210",
         "session_ok": true
       }
@@ -911,14 +914,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:04",
+          "ts": "2026-12-28 07:05:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 203,
+            "coins": 214,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -933,12 +936,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:19",
+          "ts": "2026-12-28 07:05:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -1034,9 +1038,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:07",
+          "ts": "2026-12-28 07:05:01",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1044,15 +1048,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:06",
+          "ts": "2026-12-28 07:05:00",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -1068,26 +1072,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:14",
+          "ts": "2026-12-28 07:03:59",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n7\n7\n7\nVeter\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут назад\nТ"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n8\n8\n8\nVeter\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n33 секунды назад\nПощади меня, Великий господин"
           }
         }
       },
@@ -1202,10 +1206,10 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 153,
+        "coins": 214,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
+        "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.244.37",
         "session_ok": true
       }
@@ -1213,14 +1217,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:03",
+          "ts": "2026-12-28 07:04:47",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 0,
-            "coins": 193,
+            "coins": 221,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1235,12 +1239,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:17",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -1336,9 +1341,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:11",
+          "ts": "2026-12-28 07:04:44",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1346,15 +1351,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:10",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -1370,26 +1375,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:17",
+          "ts": "2026-12-28 07:03:55",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nПод солнцем\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут н"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nПод солнцем\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n33 секунды назад\nПощади меня, Великий го"
           }
         }
       },
@@ -1504,25 +1509,25 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 0,
-        "coins": 143,
+        "coins": 221,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
-        "last_ip": "77.111.246.10",
+        "quests_checked_date": "2026-12-28",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:05",
+          "ts": "2026-12-28 07:05:01",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 0,
-            "coins": 193,
+            "coins": 204,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1537,12 +1542,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:21",
+          "ts": "2026-12-28 07:04:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -1638,9 +1644,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:03",
+          "ts": "2026-12-28 07:04:59",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1648,50 +1654,50 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:02",
+          "ts": "2026-12-28 07:04:53",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2026-12-27 20:21:05",
+          "ts": "2026-12-28 07:03:54",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/14",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/15",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 1,
             "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:12",
+          "ts": "2026-12-28 07:04:03",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nПекарь\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут назад\n"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nПекарь\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n36 секунд назад\nПощади меня, Великий господин"
           }
         }
       },
@@ -1806,25 +1812,25 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 0,
-        "coins": 143,
+        "coins": 204,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
-        "last_ip": "77.111.246.14",
+        "quests_checked_date": "2026-12-28",
+        "last_ip": "77.111.246.40",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:02:59",
+          "ts": "2026-12-28 07:04:48",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 0,
-            "coins": 193,
+            "coins": 221,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -1839,12 +1845,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 07:03:15",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
@@ -1940,9 +1947,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:22:08",
+          "ts": "2026-12-28 07:04:44",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1950,15 +1957,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:22:07",
+          "ts": "2026-12-28 07:04:43",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -1974,26 +1981,26 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-27 20:21:16",
+          "ts": "2026-12-28 07:03:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ],
             "flags": {
               "rate_titles": false,
               "share_titles": true,
-              "like_comments": true,
+              "like_comments": false,
               "subscribe_team": true,
               "contest_votes": true,
               "forge_split": false,
-              "add_bookmark": false
+              "add_bookmark": true
             },
-            "raw_sample": "Поиск\nКаталог\nЭкосистема\n5\n5\n5\nLecler\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n4\nВсе достижения\nБиблиотека манги\n4\nВся манга\nЧитаю\n4\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nЧитаю\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nИстория действий\n16 минут назад\nУ меня каждую неделю новая профессия\nОбновление закладки : Читаю\n16 минут назад\n"
+            "raw_sample": "Поиск\nКаталог\nЭкосистема\n6\n6\n6\nLecler\n0\nУровень\nРедактировать профиль\nЗадания теперь в меню профиля\nНажми на аватар в правом верхнем углу экрана и найди «Задания».\nОткрыть задания\nКоллекционные карточки\nВсе карточки\nДостижения\n6\nВсе достижения\nБиблиотека манги\n5\nВся манга\nЧитаю\n5\nЧитаю\n1 гл\nМаньхуа\nПерерождение бессмертного горожанина-культиватора\nЧитаю\nМаньхуа\nПощади меня, Великий господин!\nЧитаю\n1 гл\nМаньхуа\nМаг на полную ставку\nЧитаю\nМаньхуа\nУ меня каждую неделю новая профессия\nЧитаю\nМаньхуа\nТехника Бога звёздных боевых искусств\nИстория действий\n36 секунд назад\nПощади меня, Великий господин"
           }
         }
       },
@@ -2108,25 +2115,25 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 0,
-        "coins": 143,
+        "coins": 221,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
-        "last_ip": "77.111.246.18",
+        "quests_checked_date": "2026-12-28",
+        "last_ip": "77.111.246.17",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-28 07:03:00",
+          "ts": "2026-12-28 07:04:33",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 193,
+            "coins": 221,
             "cards_total": 0,
             "cards": {
               "R": 0,
@@ -2141,13 +2148,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-27 20:04:16",
+          "ts": "2026-12-28 07:04:29",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
               "quanzhi-fashi",
+              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye",
               "wu-lian-dian-feng",
@@ -2242,9 +2250,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-27 20:21:58",
+          "ts": "2026-12-28 07:04:30",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2252,15 +2260,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-27 20:21:57",
+          "ts": "2026-12-28 07:04:29",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "subscribe_team",
-              "contest_votes"
+              "contest_votes",
+              "add_bookmark"
             ]
           }
         },
@@ -2410,10 +2418,10 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 143,
+        "coins": 221,
         "cards_total": 0,
         "drops_today": 1,
-        "quests_checked_date": "2026-12-27",
+        "quests_checked_date": "2026-12-28",
         "last_ip": "77.111.246.26",
         "session_ok": true
       }
