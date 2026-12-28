@@ -2229,3 +2229,5 @@ Call log:
 [2026-12-28 11:59:48] [INFO] [acc_5] (sunni) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
 [2026-12-28 11:59:51] [INFO] [acc_8] Added MANHUA bookmark: ni-tian-xie-shen
 [2026-12-28 11:59:54] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1557 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 12:59:12] [INFO] === Deep Grind v3.1 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-28 12:59:12] [INFO] Version upgrade 3.0 -> 3.1: reconciled drops on 0 accounts and queued fresh quest verification.
