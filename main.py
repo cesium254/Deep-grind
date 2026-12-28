@@ -265,15 +265,23 @@ def main():
         prev_ver = state.get("version", "")
         if prev_ver != BOT_VERSION:
             reconciled = 0
+            today_str = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
+            baseline_total = sum(int(v) for v in (state.get("daily_baseline", {}).get("counts") or {}).values()) if state.get("daily_baseline", {}).get("date") == today_str else 0
             for acc_k, rec in state.get("accounts", {}).items():
                 if not isinstance(rec, dict):
                     continue
-                cards_total = int(rec.get("cards_total", 0))
+                cards_total = sum(int(v) for v in (rec.get("cards") or {}).values())
                 drops_today = int(rec.get("drops_today", 0))
                 if drops_today > cards_total:
                     rec["drops_today"] = cards_total
                     if cards_total == 0:
                         rec["last_drop_ts"] = 0.0
+                    reconciled += 1
+                elif drops_today == 0 and cards_total > 0 and baseline_total == 0 and rec.get("drops_date") == today_str:
+                    # Recover today's real drop & cooldown if prior version upgrade zeroed it
+                    rec["drops_today"] = cards_total
+                    if float(rec.get("last_drop_ts", 0)) <= 0:
+                        rec["last_drop_ts"] = time.time() - 35 * 60
                     reconciled += 1
                 rec["quests_checked_date"] = ""
                 rec["contest_retry_ts"] = 0.0

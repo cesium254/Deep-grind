@@ -956,7 +956,7 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         chapters_read = 0
         card_dropped = False
 
-        max_chapters = max(CHAPTERS_PER_DROP, 40)  # Safety cap; stop as soon as card actually drops
+        max_chapters = max(CHAPTERS_PER_DROP, 25)  # Safety cap (cards drop ~ch.16-17); cooldown starts ONLY on actual drop
         while chapters_read < max_chapters and not card_dropped:
             chapter_url_before = page.url
             # Try native Senkuro autoscroll button if present (gracefully skip if title lacks it)
@@ -1032,6 +1032,8 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
             if not advanced:
                 break
             chapters_read += 1
+            if chapters_read % 8 == 0:
+                log(f"[{acc_key}] Reading {target_slug}: {chapters_read}/{max_chapters} chapters...")
             if _try_collect_card_drop(page, acc_key):
                 card_dropped = True
                 break
