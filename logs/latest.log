@@ -1934,3 +1934,21 @@ Call log:
 [2026-12-28 11:12:06] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
 [2026-12-28 11:12:06] [INFO] [acc_4] (longer) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
 [2026-12-28 11:12:39] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-28 11:12:54] [INFO] [acc_1] Activated promo code via GraphQL: HAPPYNEWSWEETIE
+[2026-12-28 11:12:55] [INFO] [acc_2] Activated promo code via GraphQL: HAPPYNEWSWEETIE
+[2026-12-28 11:12:56] [INFO] [acc_3] Activated promo code via GraphQL: HAPPYNEWSWEETIE
+[2026-12-28 11:13:02] [INFO] [acc_6] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:13:02] [WARN] [acc_6] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:13:04] [INFO] [acc_4] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:13:04] [WARN] [acc_4] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:13:04] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2351 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 11:13:04] [INFO] [acc_5] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:13:04] [WARN] [acc_5] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:13:05] [INFO] [acc_8] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:13:05] [WARN] [acc_8] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:13:05] [INFO] [acc_7] Personal quests active: ['share_titles', 'contest_votes', 'add_bookmark']
+[2026-12-28 11:13:05] [WARN] [acc_7] Quests processing warning: name 'save_acc_quests' is not defined
+[2026-12-28 11:13:07] [INFO] [acc_7] (macler) Lv.1 | Coins: 2351 | Cards: 1 (S:0 A:0 B:0 C:0 D:1 F:0)
+[2026-12-28 11:13:09] [INFO] [acc_4] (longer) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 11:13:09] [INFO] [acc_5] (sunni) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)
+[2026-12-28 11:13:10] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1474 | Cards: 1 (S:0 A:0 B:0 C:0 D:0 F:1)

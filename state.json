@@ -22,7 +22,10 @@
         "acc_6",
         "acc_4",
         "acc_8",
-        "acc_7"
+        "acc_7",
+        "acc_1",
+        "acc_2",
+        "acc_3"
       ]
     }
   ],
@@ -50,10 +53,10 @@
       "contest_retry_ts": 1798441497.7495599,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449126.420158,
+      "last_active_ts": 1798449190.502159,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798449126.4201572,
+      "last_sync_ts": 1798449190.502158,
       "next_retry_ts": 0.0
     },
     "acc_5": {
@@ -79,10 +82,10 @@
       "contest_retry_ts": 1798441577.8639252,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449125.1571486,
+      "last_active_ts": 1798449189.6914806,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798449125.1571462,
+      "last_sync_ts": 1798449189.6914787,
       "next_retry_ts": 0.0
     },
     "acc_4": {
@@ -108,16 +111,16 @@
       "contest_retry_ts": 1798441576.514285,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449126.8846111,
+      "last_active_ts": 1798449189.237806,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798449126.88461,
+      "last_sync_ts": 1798449189.2378035,
       "next_retry_ts": 0.0
     },
     "acc_7": {
       "slug": "macler",
       "level": 1,
-      "coins": 2251,
+      "coins": 2351,
       "cards": {
         "R": 0,
         "S": 0,
@@ -137,10 +140,10 @@
       "contest_retry_ts": 1798441577.0624368,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449124.1086745,
+      "last_active_ts": 1798449187.4775326,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798449124.108673,
+      "last_sync_ts": 1798449187.4775314,
       "next_retry_ts": 0.0
     },
     "acc_3": {
@@ -233,7 +236,7 @@
     "acc_6": {
       "slug": "forge99",
       "level": 1,
-      "coins": 2251,
+      "coins": 2351,
       "cards": {
         "R": 0,
         "S": 0,
@@ -253,10 +256,10 @@
       "contest_retry_ts": 1798441584.6382682,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798449123.368178,
+      "last_active_ts": 1798449184.4698079,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.34",
-      "last_sync_ts": 1798449123.3681767,
+      "last_sync_ts": 1798449184.469805,
       "next_retry_ts": 0.0
     }
   },
