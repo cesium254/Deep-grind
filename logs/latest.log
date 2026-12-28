@@ -2185,3 +2185,11 @@ Call log:
 [2026-12-28 11:38:35] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: wu-lian-dian-feng
 [2026-12-28 11:56:03] [INFO] === Deep Grind v3.0 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2026-12-28 11:56:03] [INFO] Version upgrade 2.9 -> 3.0: reconciled drops on 8 accounts and queued fresh quest verification.
+[2026-12-28 11:56:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-28 11:56:07] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-28 11:56:08] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-28 11:56:09] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.210
+[2026-12-28 11:56:35] [INFO] [acc_3] Opera VPN ready (AM #1) on :18084 -> IP 77.111.246.10
+[2026-12-28 11:57:01] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
+[2026-12-28 11:57:13] [INFO] [acc_5] Opera VPN ready (EU #1) on :18086 -> IP 77.111.244.209
+[2026-12-28 11:57:38] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.14
