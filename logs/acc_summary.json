@@ -1,6 +1,6 @@
 {
   "version": "2.8",
-  "updated_at": "2026-12-28 11:32:06",
+  "updated_at": "2026-12-28 11:32:55",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -139,7 +139,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:32:01",
+          "ts": "2026-12-28 11:32:55",
           "ok": false,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -257,7 +257,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:32:01",
+          "ts": "2026-12-28 11:32:55",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -280,7 +280,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:01",
+        "ts": "2026-12-28 11:32:55",
         "step": "quests_done",
         "url": "https://senkuro.com/users/longer",
         "detail": {
@@ -1156,7 +1156,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:32:00",
+          "ts": "2026-12-28 11:32:55",
           "ok": false,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1274,7 +1274,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:31:59",
+          "ts": "2026-12-28 11:32:55",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1297,7 +1297,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:00",
+        "ts": "2026-12-28 11:32:55",
         "step": "quests_done",
         "url": "https://senkuro.com/users/sunni",
         "detail": {
@@ -1542,7 +1542,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 11:32:02",
+          "ts": "2026-12-28 11:32:55",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1552,7 +1552,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 11:32:01",
+          "ts": "2026-12-28 11:32:54",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1670,7 +1670,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 11:32:01",
+          "ts": "2026-12-28 11:32:54",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1693,7 +1693,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:01",
+        "ts": "2026-12-28 11:32:54",
         "step": "quests_done",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
