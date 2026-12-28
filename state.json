@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "paused": false,
   "pause_reason": "",
   "tg_last_update_id": 846946800,
@@ -34,7 +34,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -42,7 +42,8 @@
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.34",
       "last_sync_ts": 1798451994.7185977,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_5": {
       "slug": "sunni",
@@ -63,7 +64,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -71,7 +72,8 @@
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.244.209",
       "last_sync_ts": 1798451988.8521042,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_4": {
       "slug": "longer",
@@ -92,7 +94,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -100,7 +102,8 @@
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.126",
       "last_sync_ts": 1798451984.3669512,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_7": {
       "slug": "macler",
@@ -121,7 +124,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -129,7 +132,8 @@
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.17",
       "last_sync_ts": 1798451985.5869737,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_3": {
       "slug": "vortex",
@@ -150,7 +154,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -158,7 +162,8 @@
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.246.10",
       "last_sync_ts": 1798451981.9002082,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_1": {
       "slug": "veter",
@@ -179,7 +184,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -187,7 +192,8 @@
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
       "last_sync_ts": 1798451987.5407732,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_2": {
       "slug": "sadly",
@@ -208,7 +214,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -216,7 +222,8 @@
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
       "last_sync_ts": 1798451986.898281,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     },
     "acc_6": {
       "slug": "forge99",
@@ -237,7 +244,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -245,7 +252,8 @@
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.14",
       "last_sync_ts": 1798451981.278711,
-      "next_retry_ts": 0.0
+      "next_retry_ts": 0.0,
+      "needs_live_reconcile": true
     }
   },
   "daily_baseline": {
