@@ -2385,3 +2385,5 @@ Call log:
 [2026-12-28 15:01:01] [INFO] [acc_2] (sadly) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
 [2026-12-28 15:01:03] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1557 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
 [2026-12-28 15:01:03] [INFO] [acc_1] (veter) Lv.0 | Coins: 1567 | Cards: 2 (S:0 A:0 B:0 C:0 D:0 F:2)
+[2026-12-28 16:06:46] [INFO] === Deep Grind v3.5 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-28 16:06:46] [INFO] Version upgrade 3.3 -> 3.5: queued live reconciliation (cards, cooldown, quests) on all accounts.

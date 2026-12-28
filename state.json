@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
+  "version": "3.5",
   "paused": false,
   "pause_reason": "",
   "tg_last_update_id": 846946800,
@@ -34,7 +34,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -43,7 +43,7 @@
       "last_ip": "77.111.246.28",
       "last_sync_ts": 1798462863.3495445,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_5": {
       "slug": "sunni",
@@ -64,7 +64,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -73,7 +73,7 @@
       "last_ip": "77.111.244.209",
       "last_sync_ts": 1798462860.5785952,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_4": {
       "slug": "longer",
@@ -94,7 +94,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -103,7 +103,7 @@
       "last_ip": "77.111.246.126",
       "last_sync_ts": 1798462859.829654,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_7": {
       "slug": "macler",
@@ -124,7 +124,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -133,7 +133,7 @@
       "last_ip": "77.111.246.25",
       "last_sync_ts": 1798462857.6908512,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_3": {
       "slug": "vortex",
@@ -154,7 +154,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -163,7 +163,7 @@
       "last_ip": "77.111.246.14",
       "last_sync_ts": 1798462851.2670493,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_1": {
       "slug": "veter",
@@ -184,7 +184,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -193,7 +193,7 @@
       "last_ip": "77.111.244.37",
       "last_sync_ts": 1798462863.543345,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_2": {
       "slug": "sadly",
@@ -214,7 +214,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -223,7 +223,7 @@
       "last_ip": "77.111.244.210",
       "last_sync_ts": 1798462861.546961,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     },
     "acc_6": {
       "slug": "forge99",
@@ -244,7 +244,7 @@
       "drops_date": "2026-12-28",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-28",
+      "quests_checked_date": "",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
@@ -253,7 +253,7 @@
       "last_ip": "77.111.246.27",
       "last_sync_ts": 1798462856.7500134,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": false
+      "needs_live_reconcile": true
     }
   },
   "daily_baseline": {
