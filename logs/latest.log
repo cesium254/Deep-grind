@@ -3003,3 +3003,7 @@ Call log:
 [2026-12-29 15:39:52] [INFO] [acc_8] Collected card drop (2-stage verified)!
 [2026-12-29 15:39:52] [INFO] [acc_8] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=3/5).
 [2026-12-29 15:39:55] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1) | Shards: 2
+[2026-12-29 15:40:28] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
+[2026-12-29 15:40:39] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 2}
+[2026-12-29 15:40:41] [INFO] [acc_4] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 15:40:53] [INFO] [acc_4] (longer) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 1

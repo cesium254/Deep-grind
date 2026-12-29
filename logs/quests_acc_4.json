@@ -107,7 +107,7 @@
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 159,
+      "done": 160,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
@@ -128,7 +128,7 @@
     },
     {
       "title": "Собрать 70 выпадения карт",
-      "done": 5,
+      "done": 6,
       "target": 70,
       "completed": false,
       "action": "passive_or_other"
@@ -156,6 +156,6 @@
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "updated_at": "2026-12-29 14:40:18",
+  "updated_at": "2026-12-29 15:40:52",
   "version": "3.8"
 }
