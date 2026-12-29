@@ -2761,3 +2761,7 @@ Call log:
 [2026-12-29 11:05:58] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 11:05:58] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 11:15:09] [INFO] [acc_8] Autoscroll martial-god-asura: 8/25 chapters...
+[2026-12-29 11:16:01] [INFO] [acc_8] Collected card drop (2-stage verified)!
+[2026-12-29 11:16:01] [INFO] [acc_8] Farming cycle done (title=martial-god-asura, chapters=8, drop_clicked=True, drops_today=2/5).
+[2026-12-29 11:16:05] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 11:16:08] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)

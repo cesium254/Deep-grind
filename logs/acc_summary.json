@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 11:05:02",
+  "updated_at": "2026-12-29 11:16:08",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1508,7 +1508,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:05:02",
+          "ts": "2026-12-29 11:16:08",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1635,9 +1635,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 11:04:59",
+          "ts": "2026-12-29 11:16:05",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1657,14 +1657,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:04:45",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+          "ts": "2026-12-29 11:16:01",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "martial-god-asura",
+            "chapters": 8,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1711,7 +1711,7 @@
         "level": 0,
         "coins": 1667,
         "cards_total": 4,
-        "drops_today": 1,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.126",
         "session_ok": true
