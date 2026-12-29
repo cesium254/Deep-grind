@@ -1,18 +1,18 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 07:23:20",
+  "updated_at": "2026-12-29 07:25:06",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:51",
+          "ts": "2026-12-29 07:25:06",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2454,
+            "coins": 2496,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -27,13 +27,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:30:03",
+          "ts": "2026-12-29 07:25:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -131,9 +132,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:33:26",
+          "ts": "2026-12-29 07:25:05",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -141,12 +142,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:30:03",
+          "ts": "2026-12-29 07:25:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -205,26 +209,26 @@
       "meta": {
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-        "level": 0,
-        "coins": 1577,
+        "level": 1,
+        "coins": 2496,
         "cards_total": 2,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.244.209",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:51",
+          "ts": "2026-12-29 07:24:56",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2444,
+            "coins": 2472,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -239,13 +243,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:11:03",
+          "ts": "2026-12-29 07:24:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -343,9 +348,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:04:49",
+          "ts": "2026-12-29 07:24:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -353,12 +358,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:11:03",
+          "ts": "2026-12-29 07:24:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -418,25 +426,25 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
-        "coins": 2444,
+        "coins": 2472,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.126",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
+        "last_ip": "77.111.244.209",
         "session_ok": true
       }
     },
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:52",
+          "ts": "2026-12-29 07:24:51",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2444,
+            "coins": 2472,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -451,13 +459,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:11:23",
+          "ts": "2026-12-29 07:24:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -555,9 +564,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:04:55",
+          "ts": "2026-12-29 07:24:50",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -565,12 +574,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:11:23",
+          "ts": "2026-12-29 07:24:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -629,11 +641,11 @@
       "meta": {
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-        "level": 0,
-        "coins": 1567,
+        "level": 1,
+        "coins": 2472,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.210",
         "session_ok": true
       }
@@ -641,15 +653,15 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:56",
+          "ts": "2026-12-29 07:24:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 1577,
-            "cards_total": 3,
+            "coins": 1605,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -657,19 +669,20 @@
               "B": 0,
               "C": 0,
               "D": 0,
-              "F": 3
+              "F": 4
             },
             "viewer_errs": []
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:11:22",
+          "ts": "2026-12-29 07:23:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -766,9 +779,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:13:29",
+          "ts": "2026-12-29 07:24:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -776,12 +789,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:11:22",
+          "ts": "2026-12-29 07:23:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -841,10 +857,10 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 1577,
-        "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
+        "coins": 1605,
+        "cards_total": 4,
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.37",
         "session_ok": true
       }
@@ -852,14 +868,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:50",
+          "ts": "2026-12-29 07:25:04",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2444,
+            "coins": 2486,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -874,13 +890,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:29:44",
+          "ts": "2026-12-29 07:25:02",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -978,9 +995,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:33:21",
+          "ts": "2026-12-29 07:25:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -988,12 +1005,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:29:44",
+          "ts": "2026-12-29 07:25:02",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -1053,25 +1073,25 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2444,
+        "coins": 2486,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.14",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
+        "last_ip": "77.111.246.24",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:50",
+          "ts": "2026-12-29 07:25:01",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2444,
+            "coins": 2472,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1086,13 +1106,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:29:41",
+          "ts": "2026-12-29 07:24:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -1190,9 +1211,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:33:21",
+          "ts": "2026-12-29 07:25:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1200,12 +1221,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:29:41",
+          "ts": "2026-12-29 07:24:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -1265,25 +1289,25 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 2444,
+        "coins": 2472,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.24",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:51",
+          "ts": "2026-12-29 07:24:57",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2444,
+            "coins": 2472,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1298,13 +1322,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:11:04",
+          "ts": "2026-12-29 07:24:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -1402,9 +1427,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:04:50",
+          "ts": "2026-12-29 07:24:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1412,12 +1437,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:11:04",
+          "ts": "2026-12-29 07:24:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -1477,10 +1505,10 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2444,
+        "coins": 2472,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.21",
         "session_ok": true
       }
@@ -1488,14 +1516,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:03:56",
+          "ts": "2026-12-29 07:25:06",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1567,
+            "coins": 1609,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1510,13 +1538,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-28 16:11:08",
+          "ts": "2026-12-29 07:25:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -1614,9 +1643,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-28 18:43:58",
+          "ts": "2026-12-29 07:25:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180104610898354/pages/1",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1624,12 +1653,15 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-28 16:11:08",
+          "ts": "2026-12-29 07:25:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "active_executed": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ]
           }
@@ -1689,11 +1721,11 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1567,
+        "coins": 1609,
         "cards_total": 3,
-        "drops_today": 3,
-        "quests_checked_date": "2026-12-28",
-        "last_ip": "77.111.246.27",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-29",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     }

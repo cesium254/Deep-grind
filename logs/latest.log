@@ -2593,3 +2593,44 @@ Call log:
 [2026-12-29 07:23:20] [INFO] [acc_5] Quest done: subscribe/unsubscribe unnamed_manga.
 [2026-12-29 07:23:22] [INFO] [acc_4] Quest done: subscribe/unsubscribe unnamed_manga.
 [2026-12-29 07:23:27] [INFO] [acc_8] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:45] [INFO] [acc_1] Quest done: voted 10 times in card contest.
+[2026-12-29 07:23:48] [INFO] [acc_1] Growing MANHUA bookmarks (7 -> 8)...
+[2026-12-29 07:23:56] [INFO] [acc_1] Added MANHUA bookmark: martial-god-asura
+[2026-12-29 07:24:00] [WARN] [acc_1] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 07:24:04] [INFO] [acc_1] (veter) Lv.0 | Coins: 1605 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 07:24:12] [INFO] [acc_3] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:16] [INFO] [acc_2] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:16] [INFO] [acc_7] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:25] [INFO] [acc_6] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:26] [INFO] [acc_5] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:26] [INFO] [acc_4] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:33] [INFO] [acc_8] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:24:39] [INFO] [acc_2] Contest empty after 7 votes; will retry in 1h.
+[2026-12-29 07:24:41] [INFO] [acc_2] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:42] [INFO] [acc_3] Quest done: voted 10 times in card contest.
+[2026-12-29 07:24:45] [INFO] [acc_3] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:45] [INFO] [acc_7] Quest done: voted 10 times in card contest.
+[2026-12-29 07:24:48] [INFO] [acc_7] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:48] [INFO] [acc_2] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:24:50] [INFO] [acc_8] Contest empty after 5 votes; will retry in 1h.
+[2026-12-29 07:24:50] [INFO] [acc_6] Contest empty after 8 votes; will retry in 1h.
+[2026-12-29 07:24:51] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2472 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 07:24:52] [INFO] [acc_8] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:53] [INFO] [acc_6] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:53] [INFO] [acc_5] Quest done: voted 10 times in card contest.
+[2026-12-29 07:24:53] [INFO] [acc_3] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:24:55] [INFO] [acc_4] Quest done: voted 10 times in card contest.
+[2026-12-29 07:24:55] [INFO] [acc_7] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:24:55] [INFO] [acc_5] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:56] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2472 | Cards: 3 (S:0 A:0 B:0 C:1 D:0 F:2)
+[2026-12-29 07:24:57] [INFO] [acc_4] Growing MANHUA bookmarks (8 -> 9)...
+[2026-12-29 07:24:57] [INFO] [acc_7] (macler) Lv.1 | Coins: 2472 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 07:24:59] [INFO] [acc_6] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:25:00] [INFO] [acc_8] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:25:01] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2472 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1)
+[2026-12-29 07:25:02] [INFO] [acc_5] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:25:04] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 07:25:04] [INFO] [acc_4] Added MANHUA bookmark: kaiju-yizuo-shan
+[2026-12-29 07:25:04] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2486 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 07:25:06] [INFO] [acc_4] (longer) Lv.1 | Coins: 2496 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1)
+[2026-12-29 07:25:06] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1609 | Cards: 3 (S:0 A:0 B:0 C:0 D:0 F:3)
