@@ -1,6 +1,6 @@
 {
   "version": "3.8",
-  "updated_at": "2026-12-29 14:59:01",
+  "updated_at": "2026-12-29 14:59:14",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -911,9 +911,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 14:39:39",
+          "ts": "2026-12-29 14:59:14",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
@@ -1048,23 +1048,22 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:25:54",
+          "ts": "2026-12-29 14:59:14",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 4
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 12:25:50",
+          "ts": "2026-12-29 14:59:13",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ]
           }
@@ -1130,7 +1129,7 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2554,
+        "coins": 2575,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-29",
@@ -1590,7 +1589,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 14:39:49",
+          "ts": "2026-12-29 14:59:13",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1727,23 +1726,22 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:06:27",
+          "ts": "2026-12-29 14:59:12",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 4
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 12:06:22",
+          "ts": "2026-12-29 14:59:11",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ]
           }
@@ -1760,19 +1758,18 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 12:06:22",
+          "ts": "2026-12-29 14:59:11",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ],
             "plan_today": {
               "share_titles": 8,
               "rate_titles": 0,
-              "like_comments": 10,
+              "like_comments": 0,
               "contest_votes": 6,
               "subscribe_team": 0,
               "forge_split": 0,
@@ -1801,11 +1798,11 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1677,
+        "coins": 1687,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.26",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     }
