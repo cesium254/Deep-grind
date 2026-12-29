@@ -2714,3 +2714,14 @@ Call log:
 [2026-12-29 10:44:30] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.10
 [2026-12-29 10:44:56] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.18
 [2026-12-29 10:45:22] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.14
+[2026-12-29 10:45:33] [INFO] [acc_4] (longer) Lv.1 | Coins: 2554 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 10:45:33] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
+[2026-12-29 10:45:33] [INFO] [acc_7] (macler) Lv.1 | Coins: 2554 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 10:45:34] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:1 D:0 F:3)
+[2026-12-29 10:45:52] [WARN] [acc_2] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:53] [WARN] [acc_5] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:54] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:54] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:54] [WARN] [acc_7] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:55] [WARN] [acc_3] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 10:45:55] [WARN] [acc_4] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
