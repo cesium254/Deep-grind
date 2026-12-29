@@ -3128,3 +3128,5 @@ Call log:
 [2026-12-29 19:00:26] [INFO] [acc_8] Collected card drop (2-stage verified)!
 [2026-12-29 19:00:26] [INFO] [acc_8] Farming cycle done (title=ni-tian-xie-shen, chapters=15, drop_clicked=True, drops_today=4/5).
 [2026-12-29 19:00:29] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2) | Shards: 2
+[2026-12-29 19:01:02] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
+[2026-12-29 19:01:09] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 1

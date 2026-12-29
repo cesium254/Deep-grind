@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 19:00:29",
+  "updated_at": "2026-12-29 19:01:09",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -911,9 +911,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:49:18",
+          "ts": "2026-12-29 19:01:09",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
