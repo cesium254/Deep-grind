@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 19:20:29",
+  "updated_at": "2026-12-29 19:21:39",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -234,9 +234,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:08:44",
+          "ts": "2026-12-29 19:21:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -371,9 +371,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 18:08:43",
+          "ts": "2026-12-29 19:21:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -381,7 +381,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 16:06:03",
+          "ts": "2026-12-29 19:21:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -403,7 +403,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 16:05:49",
+          "ts": "2026-12-29 19:21:20",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -683,14 +683,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:09:52",
+          "ts": "2026-12-29 19:21:39",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
-            "level": 0,
-            "coins": 2475,
+            "level": 1,
+            "coins": 2575,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -819,9 +819,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 18:09:49",
+          "ts": "2026-12-29 19:21:39",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -829,7 +829,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 16:06:25",
+          "ts": "2026-12-29 19:21:38",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -851,7 +851,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 16:06:12",
+          "ts": "2026-12-29 19:21:21",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -899,8 +899,8 @@
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
-        "level": 0,
-        "coins": 2475,
+        "level": 1,
+        "coins": 2575,
         "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-29",
@@ -1360,9 +1360,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:43:38",
+          "ts": "2026-12-29 19:21:37",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473729634427292/pages/1",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1497,9 +1497,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 18:43:37",
+          "ts": "2026-12-29 19:21:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473729634427292/pages/1",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1507,7 +1507,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 16:06:05",
+          "ts": "2026-12-29 19:21:35",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1529,7 +1529,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 16:05:49",
+          "ts": "2026-12-29 19:21:21",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
