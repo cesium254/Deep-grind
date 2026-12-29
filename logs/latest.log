@@ -2760,3 +2760,4 @@ Call log:
 [2026-12-29 11:05:35] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_6', 'acc_8']
 [2026-12-29 11:05:58] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 11:05:58] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 11:15:09] [INFO] [acc_8] Autoscroll martial-god-asura: 8/25 chapters...
