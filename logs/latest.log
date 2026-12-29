@@ -2913,3 +2913,5 @@ Call log:
 [2026-12-29 14:30:43] [INFO] === Deep Grind v3.7 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2026-12-29 14:32:32] [INFO] === Deep Grind v3.7 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2026-12-29 14:34:26] [INFO] === Deep Grind v3.7 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-29 14:37:02] [INFO] === Deep Grind v3.8 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-29 14:37:02] [INFO] Version upgrade 3.6 -> 3.8: queued live reconciliation (cards, cooldown, quests) on all accounts.
