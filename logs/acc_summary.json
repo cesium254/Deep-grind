@@ -1,6 +1,6 @@
 {
   "version": "3.6",
-  "updated_at": "2026-12-29 12:25:57",
+  "updated_at": "2026-12-29 12:45:39",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -373,11 +373,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:25:56",
+          "ts": "2026-12-29 12:45:38",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 4
           }
@@ -395,12 +395,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:25:14",
+          "ts": "2026-12-29 12:45:35",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
             "drops_today": 2
           }
@@ -442,12 +442,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:14",
+        "ts": "2026-12-29 12:45:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
           "drops_today": 2
         }
@@ -604,11 +604,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:25:35",
+          "ts": "2026-12-29 12:45:38",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 3
           }
@@ -626,12 +626,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:25:16",
+          "ts": "2026-12-29 12:45:35",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
             "drops_today": 2
           }
@@ -664,12 +664,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:16",
+        "ts": "2026-12-29 12:45:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
           "drops_today": 2
         }
@@ -1509,9 +1509,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:25:49",
+          "ts": "2026-12-29 12:45:38",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1531,12 +1531,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:25:13",
+          "ts": "2026-12-29 12:45:35",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
             "drops_today": 2
           }
@@ -1578,12 +1578,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:13",
+        "ts": "2026-12-29 12:45:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
           "drops_today": 2
         }
