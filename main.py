@@ -1,6 +1,7 @@
 import os
 import shutil
 import time
+import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
 from playwright.sync_api import sync_playwright
@@ -278,19 +279,10 @@ def main():
         if prev_ver != BOT_VERSION:
             if "spare-me-great-lord" in state.get("bad_titles", []):
                 state["bad_titles"] = [s for s in state["bad_titles"] if s != "spare-me-great-lord"]
-            reconciled = 0
-            today_str = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
-            baseline_total = sum(int(v) for v in (state.get("daily_baseline", {}).get("counts") or {}).values()) if state.get("daily_baseline", {}).get("date") == today_str else 0
             for acc_k, rec in state.get("accounts", {}).items():
                 if not isinstance(rec, dict):
                     continue
                 # Inventory count is independent from drops_today (forge/multi-day balances).
-                elif drops_today == 0 and cards_total > 0 and baseline_total == 0 and rec.get("drops_date") == today_str:
-                    # Recover today's real drop & cooldown if prior version upgrade zeroed it
-                    rec["drops_today"] = cards_total
-                    if float(rec.get("last_drop_ts", 0)) <= 0:
-                        rec["last_drop_ts"] = time.time() - 35 * 60
-                    reconciled += 1
                 rec["needs_live_reconcile"] = True
                 rec["quests_checked_date"] = ""
                 rec["contest_retry_ts"] = 0.0
@@ -386,4 +378,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        log(f"FATAL UNHANDLED EXCEPTION:\n{traceback.format_exc()}", "ERROR")
+        raise
