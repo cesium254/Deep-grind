@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 15:49:18",
+  "updated_at": "2026-12-29 16:06:01",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -163,18 +163,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 15:20:49",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873191095984559/pages/11",
+          "ts": "2026-12-29 16:05:36",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 15:40:39",
+          "ts": "2026-12-29 16:05:47",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -209,14 +209,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:10",
+        "ts": "2026-12-29 16:05:36",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
         "detail": {
-          "title": "martial-god-asura",
-          "chapters": 17,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -392,18 +392,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 14:45:48",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331071625414146/pages/5",
+          "ts": "2026-12-29 16:05:37",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 14:45:56",
+          "ts": "2026-12-29 16:05:49",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -415,7 +415,7 @@
               "share_titles": 9,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 3,
+              "contest_votes": 2,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -438,14 +438,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:45:35",
+        "ts": "2026-12-29 16:05:37",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -463,9 +463,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:34",
+          "ts": "2026-12-29 16:06:01",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -600,7 +600,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 14:46:00",
+          "ts": "2026-12-29 16:06:00",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -610,7 +610,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 14:45:59",
+          "ts": "2026-12-29 16:05:59",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -621,18 +621,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 14:45:50",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331071625414146/pages/5",
+          "ts": "2026-12-29 16:05:47",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/5",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 16,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 14:45:59",
+          "ts": "2026-12-29 16:05:59",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -658,14 +658,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:45:35",
+        "ts": "2026-12-29 16:05:47",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/5",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 16,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -1140,9 +1140,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:29",
+          "ts": "2026-12-29 16:05:51",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1277,7 +1277,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 14:51:07",
+          "ts": "2026-12-29 16:05:50",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1287,7 +1287,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 14:51:06",
+          "ts": "2026-12-29 16:05:49",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1298,18 +1298,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 14:50:58",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873463574684079/pages/12",
+          "ts": "2026-12-29 16:05:37",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 7,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 14:51:06",
+          "ts": "2026-12-29 16:05:48",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1335,14 +1335,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:08",
+        "ts": "2026-12-29 16:05:37",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
         "detail": {
-          "title": "martial-god-asura",
-          "chapters": 17,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -1518,18 +1518,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 14:45:53",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331071625414146/pages/5",
+          "ts": "2026-12-29 16:05:38",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 14:46:03",
+          "ts": "2026-12-29 16:05:49",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1541,7 +1541,7 @@
               "share_titles": 8,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 4,
+              "contest_votes": 2,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1564,14 +1564,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:45:35",
+        "ts": "2026-12-29 16:05:38",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
