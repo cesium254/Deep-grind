@@ -3113,3 +3113,10 @@ Call log:
 [2026-12-29 18:23:46] [INFO] [acc_4] (longer) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 1
 [2026-12-29 18:42:41] [INFO] [acc_4] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=3/4).
 [2026-12-29 18:42:43] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 18:43:17] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_6', 'acc_7', 'acc_8']
+[2026-12-29 18:43:24] [INFO] [acc_7] (macler) Lv.1 | Coins: 2575 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
+[2026-12-29 18:43:25] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2554 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1)
+[2026-12-29 18:43:28] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1) | Shards: 2
+[2026-12-29 18:43:37] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-29 18:43:37] [INFO] [acc_7] Farming cycle done (title=kaiju-yizuo-shan, chapters=0, drop_clicked=True, drops_today=4/5).
+[2026-12-29 18:43:38] [INFO] [acc_7] (macler) Lv.1 | Coins: 2575 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1) | Shards: 1

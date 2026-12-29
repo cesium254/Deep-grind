@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 18:42:44",
+  "updated_at": "2026-12-29 18:43:38",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1140,9 +1140,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 16:05:51",
+          "ts": "2026-12-29 18:43:25",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1360,15 +1360,15 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 16:06:07",
+          "ts": "2026-12-29 18:43:38",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473729634427292/pages/1",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 2575,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1376,7 +1376,7 @@
               "B": 0,
               "C": 1,
               "D": 0,
-              "F": 0
+              "F": 1
             },
             "shards_total": 1,
             "shards": {
@@ -1497,9 +1497,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:26:04",
+          "ts": "2026-12-29 18:43:37",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473729634427292/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1518,14 +1518,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:26:02",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/9",
+          "ts": "2026-12-29 18:43:37",
+          "ok": true,
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473729634427292/pages/1",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 17,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "kaiju-yizuo-shan",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -1579,8 +1579,8 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 2575,
-        "cards_total": 1,
-        "drops_today": 3,
+        "cards_total": 2,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.26",
         "session_ok": true
@@ -1589,7 +1589,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:47:02",
+          "ts": "2026-12-29 18:43:28",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
