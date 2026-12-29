@@ -3079,3 +3079,11 @@ Call log:
 [2026-12-29 16:05:52] [INFO] [acc_7] Contest empty after 0 votes; will retry with next 3h farm cycle.
 [2026-12-29 16:05:59] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 6}
 [2026-12-29 16:06:01] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2564 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
+[2026-12-29 16:06:03] [INFO] [acc_1] Farming cycle done (title=quanzhi-fashi, chapters=17, drop_clicked=False, drops_today=3/5).
+[2026-12-29 16:06:04] [INFO] [acc_4] (longer) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 1
+[2026-12-29 16:06:04] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2565 | Cards: 4 (S:0 A:0 B:1 C:1 D:2 F:0)
+[2026-12-29 16:06:05] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-29 16:06:07] [INFO] [acc_7] (macler) Lv.1 | Coins: 2575 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
+[2026-12-29 16:06:12] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 4}
+[2026-12-29 16:06:14] [INFO] [acc_1] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-29 16:06:29] [INFO] [acc_1] (veter) Lv.0 | Coins: 1698 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)

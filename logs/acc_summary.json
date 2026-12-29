@@ -1,13 +1,13 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 16:06:01",
+  "updated_at": "2026-12-29 16:06:29",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:30",
+          "ts": "2026-12-29 16:06:04",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -142,7 +142,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 15:40:53",
+          "ts": "2026-12-29 16:06:04",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -152,7 +152,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 15:40:52",
+          "ts": "2026-12-29 16:06:03",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -227,16 +227,16 @@
         "cards_total": 3,
         "drops_today": 3,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.27",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:29",
+          "ts": "2026-12-29 16:06:04",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -371,7 +371,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 14:46:17",
+          "ts": "2026-12-29 16:06:04",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -381,7 +381,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 14:46:16",
+          "ts": "2026-12-29 16:06:03",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -456,7 +456,7 @@
         "cards_total": 4,
         "drops_today": 3,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.24",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
@@ -672,7 +672,7 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 2554,
+        "coins": 2564,
         "cards_total": 1,
         "drops_today": 3,
         "quests_checked_date": "2026-12-29",
@@ -683,7 +683,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:41",
+          "ts": "2026-12-29 16:06:29",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -819,17 +819,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 14:50:37",
+          "ts": "2026-12-29 16:06:26",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 2,
             "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 14:50:33",
+          "ts": "2026-12-29 16:06:25",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -840,18 +840,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 14:50:01",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873949811958191/pages/11",
+          "ts": "2026-12-29 16:06:03",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/3",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 8,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 14:50:09",
+          "ts": "2026-12-29 16:06:12",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -863,7 +863,7 @@
               "share_titles": 9,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 8,
+              "contest_votes": 4,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -886,14 +886,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 14:05:03",
+        "ts": "2026-12-29 16:06:03",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807020437917/pages/3",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/3",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 3,
+          "title": "quanzhi-fashi",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -1360,9 +1360,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 15:46:31",
+          "ts": "2026-12-29 16:06:07",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1497,17 +1497,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 14:46:30",
+          "ts": "2026-12-29 16:06:06",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 14:46:24",
+          "ts": "2026-12-29 16:06:05",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -1578,7 +1578,7 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2565,
+        "coins": 2575,
         "cards_total": 1,
         "drops_today": 3,
         "quests_checked_date": "2026-12-29",
