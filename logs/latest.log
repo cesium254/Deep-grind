@@ -2982,3 +2982,9 @@ Call log:
 [2026-12-29 14:50:58] [INFO] [acc_6] Farming cycle done (title=ni-tian-xie-shen, chapters=7, drop_clicked=True, drops_today=3/5).
 [2026-12-29 14:51:06] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 6}
 [2026-12-29 14:51:08] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2554 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1)
+[2026-12-29 14:58:46] [INFO] [acc_5] Farming cycle done (title=ni-tian-xie-shen, chapters=14, drop_clicked=False, drops_today=2/4).
+[2026-12-29 14:58:48] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=120m ago.
+[2026-12-29 14:58:55] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 5}
+[2026-12-29 14:59:01] [INFO] [acc_5] Contest empty after 2 votes; will retry in 1h.
+[2026-12-29 14:59:01] [INFO] [acc_8] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=2/5).
+[2026-12-29 14:59:03] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).

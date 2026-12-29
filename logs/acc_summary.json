@@ -1,6 +1,6 @@
 {
   "version": "3.8",
-  "updated_at": "2026-12-29 14:51:08",
+  "updated_at": "2026-12-29 14:59:01",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1070,31 +1070,30 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:25:09",
+          "ts": "2026-12-29 14:58:46",
           "ok": false,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873703052665263/pages/10",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 17,
+            "title": "ni-tian-xie-shen",
+            "chapters": 14,
             "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 12:25:19",
+          "ts": "2026-12-29 14:58:55",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ],
             "plan_today": {
               "share_titles": 8,
               "rate_titles": 0,
-              "like_comments": 10,
-              "contest_votes": 8,
+              "like_comments": 0,
+              "contest_votes": 5,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1117,12 +1116,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 12:25:09",
+        "ts": "2026-12-29 14:58:46",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873703052665263/pages/10",
         "detail": {
-          "title": "martial-god-asura",
-          "chapters": 17,
+          "title": "ni-tian-xie-shen",
+          "chapters": 14,
           "drop_clicked": false,
           "drops_today": 2
         }
@@ -1750,13 +1749,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:16:01",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "ts": "2026-12-29 14:59:01",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/4",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 8,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1788,14 +1787,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 11:04:45",
+        "ts": "2026-12-29 14:59:01",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/4",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "spare-me-great-lord",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
