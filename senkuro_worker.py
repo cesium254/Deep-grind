@@ -1366,8 +1366,8 @@ def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 1
         while votes < target:
             body = page.locator("body").inner_text(timeout=2000)
             if "Нет активных турниров карточек" in body:
-                rec["contest_retry_ts"] = time.time() + 3600
-                log(f"[{acc_key}] Contest empty after {votes} votes; will retry in 1h.")
+                rec["contest_retry_ts"] = time.time() + DROP_COOLDOWN_SECONDS
+                log(f"[{acc_key}] Contest empty after {votes} votes; will retry with next 3h farm cycle.")
                 return votes
             clicked = page.evaluate(
                 """() => {
