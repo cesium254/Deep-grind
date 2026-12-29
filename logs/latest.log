@@ -2767,3 +2767,4 @@ Call log:
 [2026-12-29 11:16:08] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
 [2026-12-29 11:24:47] [INFO] [acc_6] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/5).
 [2026-12-29 11:24:49] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 11:25:24] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
