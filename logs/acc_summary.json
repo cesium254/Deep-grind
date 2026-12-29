@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 11:44:40",
+  "updated_at": "2026-12-29 11:50:36",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1080,15 +1080,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:04:57",
+          "ts": "2026-12-29 11:50:36",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594060190376321/pages/1",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 2544,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1096,7 +1096,7 @@
               "B": 0,
               "C": 0,
               "D": 2,
-              "F": 2
+              "F": 3
             },
             "viewer_errs": []
           }
@@ -1207,13 +1207,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 11:24:50",
+          "ts": "2026-12-29 11:50:35",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594060190376321/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
-            "available": 5
+            "available": 0
           }
         },
         "quests_done": {
@@ -1229,14 +1229,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:24:47",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+          "ts": "2026-12-29 11:50:31",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594059871609217/pages/12",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1282,8 +1282,8 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 2544,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.210",
         "session_ok": true
