@@ -689,3 +689,10 @@ Call log:
 [2026-12-29 07:04:17] [WARN] [acc_1] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 07:24:00] [WARN] [acc_1] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 07:25:04] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 07:26:13] [WARN] [acc_2] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:14] [WARN] [acc_5] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:14] [WARN] [acc_4] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:15] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:16] [WARN] [acc_3] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:16] [WARN] [acc_7] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:26:16] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
