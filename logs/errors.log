@@ -729,3 +729,4 @@ Call log:
 [2026-12-29 11:55:38] [WARN] [acc_5] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 12:00:41] [WARN] [acc_4] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 12:00:41] [WARN] [acc_5] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 13:08:50] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
