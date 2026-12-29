@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 18:54:53",
+  "updated_at": "2026-12-29 19:00:29",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1589,7 +1589,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:43:28",
+          "ts": "2026-12-29 19:00:29",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1597,7 +1597,7 @@
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
             "coins": 1687,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1605,7 +1605,7 @@
               "B": 0,
               "C": 0,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -1726,9 +1726,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 15:46:58",
+          "ts": "2026-12-29 19:00:27",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874154309509551/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1747,14 +1747,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 15:39:52",
+          "ts": "2026-12-29 19:00:26",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108687761842/pages/11",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874154309509551/pages/12",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 8,
+            "title": "ni-tian-xie-shen",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 3
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -1799,8 +1799,8 @@
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
         "coins": 1687,
-        "cards_total": 2,
-        "drops_today": 3,
+        "cards_total": 3,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.10",
         "session_ok": true
