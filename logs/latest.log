@@ -3130,3 +3130,4 @@ Call log:
 [2026-12-29 19:00:29] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2) | Shards: 2
 [2026-12-29 19:01:02] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
 [2026-12-29 19:01:09] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 1
+[2026-12-29 19:10:19] [INFO] [acc_4] Autoscroll quanzhi-fashi: 8/25 chapters...
