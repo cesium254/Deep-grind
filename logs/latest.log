@@ -2532,3 +2532,8 @@ Call log:
 [2026-12-29 03:13:59] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
 [2026-12-29 04:41:50] [INFO] === Deep Grind v3.5 session ended cleanly ===
 [2026-12-29 04:43:31] [INFO] === Deep Grind v3.5 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-29 07:00:55] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-29 07:00:55] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-29 07:00:57] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-29 07:00:58] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.210
+[2026-12-29 07:01:10] [INFO] [acc_3] Opera VPN ready (EU #1) on :18084 -> IP 77.111.244.209
