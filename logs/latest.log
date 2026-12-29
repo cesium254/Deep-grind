@@ -3046,3 +3046,8 @@ Call log:
 [2026-12-29 15:46:58] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 6}
 [2026-12-29 15:47:02] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1) | Shards: 2
 [2026-12-29 15:47:12] [WARN] [acc_1] Reader toolbar did not finish loading on wo-meizou-suiji-yige-xinziye (1/3); skipping without blacklisting.
+[2026-12-29 15:48:54] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2026-12-29 15:48:54] [INFO] [acc_5] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=0, drop_clicked=True, drops_today=3/4).
+[2026-12-29 15:49:03] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 3}
+[2026-12-29 15:49:05] [INFO] [acc_5] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-29 15:49:18] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 1

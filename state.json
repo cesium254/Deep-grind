@@ -74,24 +74,24 @@
         "S": 0,
         "A": 0,
         "B": 0,
-        "C": 0,
+        "C": 1,
         "D": 2,
         "F": 0
       },
-      "last_drop_ts": 0.0,
-      "drops_today": 2,
+      "last_drop_ts": 1798552134.7687016,
+      "drops_today": 3,
       "drops_target": 4,
       "drops_date": "2026-12-29",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
-      "contest_retry_ts": 0.0,
+      "quests_checked_date": "2026-12-29",
+      "contest_retry_ts": 1798563065.6716647,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798549154.608999,
+      "last_active_ts": 1798552158.6321893,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.25",
-      "last_sync_ts": 1798551990.5015512,
+      "last_sync_ts": 1798552158.632188,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -308,7 +308,9 @@
         "F": 0
       },
       "forge_crafts_today": 2,
-      "toolbar_miss_counts": {}
+      "toolbar_miss_counts": {
+        "wo-meizou-suiji-yige-xinziye": 1
+      }
     },
     "acc_2": {
       "slug": "sadly",

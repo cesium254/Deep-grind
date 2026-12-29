@@ -5,7 +5,7 @@
   "daily": [
     {
       "title": "Проголосовать за 10 карт",
-      "done": 5,
+      "done": 7,
       "target": 10,
       "completed": false,
       "action": "contest_votes"
@@ -107,7 +107,7 @@
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 175,
+      "done": 176,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
@@ -121,7 +121,7 @@
     },
     {
       "title": "Проголосовать за 230 карт",
-      "done": 15,
+      "done": 17,
       "target": 230,
       "completed": false,
       "action": "contest_votes"
@@ -138,7 +138,7 @@
     "share_titles": 0,
     "rate_titles": 0,
     "like_comments": 0,
-    "contest_votes": 5,
+    "contest_votes": 3,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 0
@@ -156,6 +156,6 @@
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "updated_at": "2026-12-29 14:59:13",
-  "version": "3.8"
+  "updated_at": "2026-12-29 15:49:17",
+  "version": "3.9"
 }
