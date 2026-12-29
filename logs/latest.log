@@ -2896,3 +2896,4 @@ Call log:
 [2026-12-29 12:45:37] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=60m ago.
 [2026-12-29 13:08:50] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 13:16:04] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 13:20:11] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
