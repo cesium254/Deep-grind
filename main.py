@@ -2,7 +2,7 @@ import os
 import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime
+from datetime import datetime, timedelta
 from playwright.sync_api import sync_playwright
 
 from config import (
@@ -33,6 +33,7 @@ from proxy_manager import OperaProxyPool
 from senkuro_worker import SenkuroSiteError, ensure_account_session, run_account_cycle
 from tg_bot import (
     aggregate_cards,
+    aggregate_shards,
     poll_commands,
     send_daily_report,
     send_message,
@@ -135,6 +136,15 @@ def _handle_reports_and_milestones(state: dict, now: datetime):
         state["daily_baseline"] = {
             "date": today_str,
             "totals": aggregate_cards(state),
+            "shards": aggregate_shards(state),
+        }
+    if state.get("weekly_baseline", {}).get("week") != week_str:
+        mon_dt = now - timedelta(days=now.weekday())
+        state["weekly_baseline"] = {
+            "week": week_str,
+            "monday_date": mon_dt.strftime("%d.%m.%Y"),
+            "totals": aggregate_cards(state),
+            "shards": aggregate_shards(state),
         }
 
     accs = state.get("accounts", {})
@@ -274,13 +284,7 @@ def main():
             for acc_k, rec in state.get("accounts", {}).items():
                 if not isinstance(rec, dict):
                     continue
-                cards_total = sum(int(v) for v in (rec.get("cards") or {}).values())
-                drops_today = int(rec.get("drops_today", 0))
-                if drops_today > cards_total:
-                    rec["drops_today"] = cards_total
-                    if cards_total == 0:
-                        rec["last_drop_ts"] = 0.0
-                    reconciled += 1
+                # Inventory count is independent from drops_today (forge/multi-day balances).
                 elif drops_today == 0 and cards_total > 0 and baseline_total == 0 and rec.get("drops_date") == today_str:
                     # Recover today's real drop & cooldown if prior version upgrade zeroed it
                     rec["drops_today"] = cards_total

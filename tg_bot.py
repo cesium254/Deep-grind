@@ -1,5 +1,5 @@
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 import requests
 
 from config import KYIV_TZ, RANK_EMOJI, RANK_ORDER, TELEGRAM_BOT_KEY, TELEGRAM_USER_ID
@@ -176,19 +176,26 @@ def send_daily_report(state: dict):
     date_label = datetime.now(KYIV_TZ).strftime("%d.%m.%Y")
     totals = aggregate_cards(state)
     shards = aggregate_shards(state)
-    baseline = state.get("daily_baseline", {}).get("totals", {})
+    bl = state.get("daily_baseline", {})
+    baseline = bl.get("totals", {})
+    shards_bl = bl.get("shards", {})
     added = {r: max(0, totals[r] - int(baseline.get(r, 0))) for r in RANK_ORDER}
+    added_shards = {r: max(0, shards[r] - int(shards_bl.get(r, 0))) for r in RANK_ORDER}
     crafts_today = sum(int(acc.get("forge_crafts_today", 0)) for acc in state.get("accounts", {}).values())
 
     lines = [
         f"🃏 Итоги дня · {date_label}",
         "",
-        "За сегодня:",
+        "За сегодня (после переплавок):",
         format_rank_lines(added, skip_zero=True, prefix_plus=True),
+    ]
+    if sum(added_shards.values()) > 0:
+        lines.append(f"💎 +{format_rank_lines(added_shards, skip_zero=True)}")
+    lines.extend([
         "",
         "На ферме сейчас (8 аккаунтов):",
         format_rank_grid(totals),
-    ]
+    ])
     if sum(shards.values()) > 0:
         lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
     if crafts_today > 0:
@@ -197,16 +204,31 @@ def send_daily_report(state: dict):
 
 
 def send_weekly_report(state: dict):
-    date_label = datetime.now(KYIV_TZ).strftime("%d.%m.%Y")
+    now = datetime.now(KYIV_TZ)
+    sun_label = now.strftime("%d.%m.%Y")
+    wbl = state.get("weekly_baseline", {})
+    mon_dt = now - timedelta(days=now.weekday())
+    mon_short = (wbl.get("monday_date") or mon_dt.strftime("%d.%m.%Y"))[:5]
     totals = aggregate_cards(state)
     shards = aggregate_shards(state)
+    baseline = wbl.get("totals", {})
+    shards_bl = wbl.get("shards", {})
+    added = {r: max(0, totals[r] - int(baseline.get(r, 0))) for r in RANK_ORDER}
+    added_shards = {r: max(0, shards[r] - int(shards_bl.get(r, 0))) for r in RANK_ORDER}
+
     lines = [
-        f"🃏 Итоги недели · {date_label}",
-        "(после Хардкор-паков и кузницы)",
+        f"🃏 Итоги недели · {mon_short}–{sun_label}",
+        "",
+        "За неделю (после паков и переплавок):",
+        format_rank_lines(added, skip_zero=True, prefix_plus=True),
+    ]
+    if sum(added_shards.values()) > 0:
+        lines.append(f"💎 +{format_rank_lines(added_shards, skip_zero=True)}")
+    lines.extend([
         "",
         "На ферме сейчас (8 аккаунтов):",
         format_rank_grid(totals),
-    ]
+    ])
     if sum(shards.values()) > 0:
         lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
     send_message("\n".join(lines))

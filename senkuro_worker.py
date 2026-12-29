@@ -434,7 +434,7 @@ def _map_quest_action(title_lower: str) -> str:
     if any(bad in title_lower for bad in _QUEST_IGNORE_KEYWORDS):
         return "ignored"
     if "оценить" in title_lower and "комментар" in title_lower:
-        return "like_comments"
+        return "ignored"
     if "оценить" in title_lower and "тайтл" in title_lower:
         return "rate_titles"
     if "поделиться" in title_lower and "тайтл" in title_lower:
@@ -1566,6 +1566,13 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         done_today = rec.get("quest_actions_today") or {}
         if done_today.get("date") != today_str_q:
             done_today = {"date": today_str_q}
+        # Trust the live site: if a daily quest shows 0 progress on site, reset any stale local counter for it
+        for dq in parsed.get("daily", []):
+            act_k = dq.get("action")
+            if act_k in _QUEST_DAILY_MAX and not dq.get("completed") and int(dq.get("done", 0)) == 0:
+                if int(done_today.get(act_k, 0)) > 0:
+                    log(f"[{acc_key}] Live site shows 0 progress for daily '{act_k}'; resetting stale local counter.")
+                    done_today[act_k] = 0
         for act_k, cap_v in _QUEST_DAILY_MAX.items():
             already = int(done_today.get(act_k, 0))
             remaining_budget = max(0, cap_v - already)
@@ -1596,6 +1603,38 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
             _ensure_manhua_bookmarks(page, acc_key, rec, state, min_count=5, add_new_count=plan["add_bookmark"])
             done_today["add_bookmark"] = int(done_today.get("add_bookmark", 0)) + plan["add_bookmark"]
         rec["quest_actions_today"] = done_today
+        executed_any = any(int(plan.get(k, 0)) > 0 for k in ("subscribe_team", "rate_titles", "share_titles", "contest_votes", "forge_split", "add_bookmark"))
+        if executed_any:
+            # Brief pause + re-verify quests modal on site so logs/quests_acc_N.json reflects actual post-execution status
+            try:
+                _human_pause(6.0, 9.0)
+                page.goto(target_url, wait_until="domcontentloaded", timeout=25_000)
+                _human_pause(1.2, 1.8)
+                dbtn2 = page.locator("button:has-text('Открыть задания')").first
+                if dbtn2.is_visible(timeout=2000):
+                    dbtn2.click()
+                    _human_pause(1.2, 1.8)
+                    ptab2 = page.locator("button:has-text('Личные'), [role='tab']:has-text('Личные'), div:text-is('Личные')").first
+                    if ptab2.is_visible(timeout=2000):
+                        ptab2.click()
+                        _human_pause(0.8, 1.2)
+                    post_chunks = [extract_quests_slice(page.locator("body").inner_text(timeout=3500))]
+                    page.keyboard.press("Escape")
+                    post_parsed = parse_quests_structured("\n".join(post_chunks))
+                    if post_parsed.get("daily"):
+                        save_acc_quests(acc_key, {
+                            "date": today_str_q,
+                            "slug": rec.get("slug", ""),
+                            "verified_after_run": True,
+                            "daily": post_parsed["daily"],
+                            "weekly": post_parsed["weekly"] or parsed["weekly"],
+                            "monthly": post_parsed["monthly"] or parsed["monthly"],
+                            "plan_today": plan,
+                            "quest_actions_today": done_today,
+                            "ignored_quests": ignored_titles,
+                        })
+            except Exception:
+                pass
 
         rec["quests_checked_date"] = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
         trace_event(acc_key, "quests_done", True, page.url, {"active_executed": active_list})
