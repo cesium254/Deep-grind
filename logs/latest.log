@@ -2642,3 +2642,6 @@ Call log:
 [2026-12-29 07:26:16] [WARN] [acc_3] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 07:26:16] [WARN] [acc_7] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 07:26:16] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 07:29:38] [INFO] [acc_8] Collected card drop (2-stage verified)!
+[2026-12-29 07:29:38] [INFO] [acc_8] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=2, drop_clicked=True, drops_today=1/5).
+[2026-12-29 07:29:42] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
