@@ -2670,3 +2670,10 @@ Call log:
 [2026-12-29 07:38:42] [INFO] [acc_5] Farming cycle done (title=quanzhi-fashi, chapters=10, drop_clicked=True, drops_today=1/4).
 [2026-12-29 07:38:46] [WARN] [acc_5] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 07:38:47] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
+[2026-12-29 08:25:27] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_6', 'acc_8']
+[2026-12-29 08:25:42] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 08:25:42] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 08:25:43] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 08:25:47] [INFO] [acc_2] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 08:25:47] [INFO] [acc_8] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 08:25:47] [INFO] [acc_6] Contest empty after 0 votes; will retry in 1h.

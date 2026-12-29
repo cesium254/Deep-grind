@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 07:38:47",
+  "updated_at": "2026-12-29 08:25:47",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -574,16 +574,14 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 07:24:48",
+          "ts": "2026-12-29 08:25:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "active_executed": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ]
           }
         },
@@ -599,25 +597,23 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 07:23:02",
+          "ts": "2026-12-29 08:25:43",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 10,
-              "contest_votes": 10,
-              "subscribe_team": 1,
+              "contest_votes": 6,
+              "subscribe_team": 0,
               "forge_split": 0,
-              "add_bookmark": 1
+              "add_bookmark": 0
             },
             "counts": {
               "daily": 6,
@@ -1221,16 +1217,14 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 07:24:59",
+          "ts": "2026-12-29 08:25:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "active_executed": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ]
           }
         },
@@ -1246,25 +1240,23 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 07:23:13",
+          "ts": "2026-12-29 08:25:42",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 10,
+              "share_titles": 8,
               "rate_titles": 0,
               "like_comments": 10,
-              "contest_votes": 10,
-              "subscribe_team": 1,
+              "contest_votes": 6,
+              "subscribe_team": 0,
               "forge_split": 0,
-              "add_bookmark": 1
+              "add_bookmark": 0
             },
             "counts": {
               "daily": 6,
@@ -1653,16 +1645,14 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 07:25:00",
+          "ts": "2026-12-29 08:25:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "active_executed": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ]
           }
         },
@@ -1678,25 +1668,23 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 07:23:20",
+          "ts": "2026-12-29 08:25:42",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 10,
+              "share_titles": 8,
               "rate_titles": 0,
               "like_comments": 10,
-              "contest_votes": 10,
-              "subscribe_team": 1,
+              "contest_votes": 6,
+              "subscribe_team": 0,
               "forge_split": 0,
-              "add_bookmark": 1
+              "add_bookmark": 0
             },
             "counts": {
               "daily": 6,
