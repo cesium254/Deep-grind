@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 10:45:34",
+  "updated_at": "2026-12-29 11:05:02",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -132,9 +132,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:38:39",
+          "ts": "2026-12-29 11:04:50",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -156,13 +156,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:38:38",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
+          "ts": "2026-12-29 11:04:47",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 10,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -196,14 +196,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:23:04",
+        "ts": "2026-12-29 11:04:47",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -214,29 +214,29 @@
         "cards_total": 3,
         "drops_today": 1,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 10:45:34",
+          "ts": "2026-12-29 11:03:52",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 2544,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 1,
-              "D": 0,
+              "D": 1,
               "F": 3
             },
             "viewer_errs": []
@@ -348,9 +348,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:33:48",
+          "ts": "2026-12-29 11:03:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -372,14 +372,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:33:44",
+          "ts": "2026-12-29 11:03:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107127480754/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 2,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -427,17 +427,17 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 2544,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.244.209",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     },
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 09:27:23",
+          "ts": "2026-12-29 11:04:12",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -445,14 +445,14 @@
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
             "coins": 2544,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 2,
               "F": 3
             },
             "viewer_errs": []
@@ -564,7 +564,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 09:27:22",
+          "ts": "2026-12-29 11:04:11",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -574,7 +574,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 09:27:18",
+          "ts": "2026-12-29 11:04:07",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -586,18 +586,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:33:41",
+          "ts": "2026-12-29 11:03:57",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107127480754/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 2,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 09:27:16",
+          "ts": "2026-12-29 11:04:05",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -639,8 +639,8 @@
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
         "coins": 2544,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.209",
         "session_ok": true
@@ -991,9 +991,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:38:46",
+          "ts": "2026-12-29 11:04:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1015,13 +1015,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:38:42",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
+          "ts": "2026-12-29 11:04:43",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 10,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1055,14 +1055,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:23:02",
+        "ts": "2026-12-29 11:04:43",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1073,14 +1073,14 @@
         "cards_total": 4,
         "drops_today": 1,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.24",
+        "last_ip": "77.111.246.18",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 09:27:20",
+          "ts": "2026-12-29 11:04:57",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -1207,7 +1207,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 09:27:19",
+          "ts": "2026-12-29 11:04:56",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -1217,7 +1217,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 09:27:18",
+          "ts": "2026-12-29 11:04:55",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -1229,18 +1229,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:38:28",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
+          "ts": "2026-12-29 11:04:45",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 10,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 09:27:16",
+          "ts": "2026-12-29 11:04:53",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1267,14 +1267,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:23:02",
+        "ts": "2026-12-29 11:04:45",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1292,22 +1292,22 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 10:45:33",
+          "ts": "2026-12-29 11:03:59",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108687761842/pages/1",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 2554,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 2,
               "F": 2
             },
             "viewer_errs": []
@@ -1419,9 +1419,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:33:45",
+          "ts": "2026-12-29 11:03:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108184445362/pages/11",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1443,14 +1443,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:33:44",
+          "ts": "2026-12-29 11:03:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108184445362/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 2,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1497,18 +1497,18 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2544,
-        "cards_total": 3,
-        "drops_today": 1,
+        "coins": 2554,
+        "cards_total": 4,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.21",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 09:27:23",
+          "ts": "2026-12-29 11:05:02",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1635,7 +1635,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 09:27:20",
+          "ts": "2026-12-29 11:04:59",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -1645,7 +1645,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 09:27:16",
+          "ts": "2026-12-29 11:04:56",
           "ok": true,
           "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
@@ -1657,18 +1657,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:29:38",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592771851182465/pages/12",
+          "ts": "2026-12-29 11:04:45",
+          "ok": false,
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 09:27:14",
+          "ts": "2026-12-29 11:04:54",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1695,14 +1695,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:23:07",
+        "ts": "2026-12-29 11:04:45",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
