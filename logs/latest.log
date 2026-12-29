@@ -2705,3 +2705,7 @@ Call log:
 [2026-12-29 10:24:23] [INFO] [acc_1] (veter) Lv.0 | Coins: 1677 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
 [2026-12-29 10:24:41] [WARN] [acc_1] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
 [2026-12-29 10:33:51] [INFO] [acc_1] Autoscroll trong-sinh-do-thi-tu-tien: 8/25 chapters...
+[2026-12-29 10:42:59] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-29 10:42:59] [INFO] [acc_1] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=2/5).
+[2026-12-29 10:43:02] [WARN] [acc_1] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 10:43:04] [INFO] [acc_1] (veter) Lv.0 | Coins: 1677 | Cards: 5 (S:0 A:0 B:0 C:0 D:0 F:5)

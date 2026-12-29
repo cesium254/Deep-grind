@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 10:24:23",
+  "updated_at": "2026-12-29 10:43:05",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -649,7 +649,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 10:24:23",
+          "ts": "2026-12-29 10:43:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -657,7 +657,7 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
             "coins": 1677,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -665,7 +665,7 @@
               "B": 0,
               "C": 0,
               "D": 0,
-              "F": 4
+              "F": 5
             },
             "viewer_errs": []
           }
@@ -775,9 +775,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:24:00",
+          "ts": "2026-12-29 10:43:02",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382407627137/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -799,14 +799,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:22:04",
+          "ts": "2026-12-29 10:42:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107127480754/pages/11",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/12",
           "detail": {
-            "title": "quanzhi-fashi",
+            "title": "trong-sinh-do-thi-tu-tien",
             "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -853,9 +853,9 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 1605,
-        "cards_total": 4,
-        "drops_today": 1,
+        "coins": 1677,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.37",
         "session_ok": true
