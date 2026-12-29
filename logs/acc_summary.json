@@ -1,19 +1,19 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 07:33:49",
+  "updated_at": "2026-12-29 07:38:47",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:25:06",
+          "ts": "2026-12-29 07:38:40",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2496,
-            "cards_total": 2,
+            "coins": 2554,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -21,7 +21,7 @@
               "B": 0,
               "C": 0,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "viewer_errs": []
           }
@@ -132,9 +132,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:25:05",
+          "ts": "2026-12-29 07:38:39",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -156,14 +156,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:23:04",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+          "ts": "2026-12-29 07:38:38",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 5,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 10,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -210,9 +210,9 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 2496,
-        "cards_total": 2,
-        "drops_today": 0,
+        "coins": 2554,
+        "cards_total": 3,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.126",
         "session_ok": true
@@ -868,15 +868,15 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:25:04",
+          "ts": "2026-12-29 07:38:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2486,
-            "cards_total": 3,
+            "coins": 2544,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -884,7 +884,7 @@
               "B": 0,
               "C": 0,
               "D": 1,
-              "F": 2
+              "F": 3
             },
             "viewer_errs": []
           }
@@ -995,13 +995,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:25:03",
+          "ts": "2026-12-29 07:38:46",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
-            "available": 5
+            "available": 0
           }
         },
         "quests_done": {
@@ -1019,14 +1019,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:23:02",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+          "ts": "2026-12-29 07:38:42",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 5,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 10,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1073,9 +1073,9 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2486,
-        "cards_total": 3,
-        "drops_today": 0,
+        "coins": 2544,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.24",
         "session_ok": true
@@ -1084,15 +1084,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:25:01",
+          "ts": "2026-12-29 07:38:30",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106640941490/pages/1",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2472,
-            "cards_total": 3,
+            "coins": 2544,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1100,7 +1100,7 @@
               "B": 0,
               "C": 0,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "viewer_errs": []
           }
@@ -1211,9 +1211,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 07:25:00",
+          "ts": "2026-12-29 07:38:29",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1235,14 +1235,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 07:23:02",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+          "ts": "2026-12-29 07:38:28",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180106154402226/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 5,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 10,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1289,9 +1289,9 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 2472,
-        "cards_total": 3,
-        "drops_today": 0,
+        "coins": 2544,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.14",
         "session_ok": true
