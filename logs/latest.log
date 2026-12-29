@@ -3140,3 +3140,4 @@ Call log:
 [2026-12-29 19:20:06] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-29 19:20:13] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 3}
 [2026-12-29 19:20:15] [INFO] [acc_5] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-29 19:20:29] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 1

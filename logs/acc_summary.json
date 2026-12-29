@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 19:20:13",
+  "updated_at": "2026-12-29 19:20:29",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -911,9 +911,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:01:09",
+          "ts": "2026-12-29 19:20:29",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
@@ -1048,7 +1048,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 15:49:18",
+          "ts": "2026-12-29 19:20:28",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1058,7 +1058,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 15:49:17",
+          "ts": "2026-12-29 19:20:27",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
