@@ -3095,3 +3095,6 @@ Call log:
 [2026-12-29 16:26:09] [INFO] [acc_6] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=3/5).
 [2026-12-29 16:26:11] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=60m ago.
 [2026-12-29 18:05:54] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 18:07:57] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3']
+[2026-12-29 18:08:03] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2565 | Cards: 4 (S:0 A:0 B:1 C:1 D:2 F:0)
+[2026-12-29 18:08:08] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2564 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
