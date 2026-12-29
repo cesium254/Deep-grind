@@ -39,11 +39,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798549153.9598508,
+      "last_active_ts": 1798550328.3730252,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.21",
       "last_sync_ts": 1798549153.95985,
-      "next_retry_ts": 0.0,
+      "next_retry_ts": 1798550927.8520188,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",

@@ -2992,3 +2992,5 @@ Call log:
 [2026-12-29 14:59:13] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1687 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1) | Shards: 1
 [2026-12-29 14:59:14] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2575 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0) | Shards: 1
 [2026-12-29 14:59:47] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_8']
+[2026-12-29 15:18:46] [INFO] [acc_8] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=4, drop_clicked=False, drops_today=2/5).
+[2026-12-29 15:18:47] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
