@@ -2765,3 +2765,5 @@ Call log:
 [2026-12-29 11:16:01] [INFO] [acc_8] Farming cycle done (title=martial-god-asura, chapters=8, drop_clicked=True, drops_today=2/5).
 [2026-12-29 11:16:05] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 11:16:08] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 11:24:47] [INFO] [acc_6] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/5).
+[2026-12-29 11:24:49] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
