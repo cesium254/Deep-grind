@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 18:08:50",
+  "updated_at": "2026-12-29 18:09:52",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -683,20 +683,20 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 16:06:29",
+          "ts": "2026-12-29 18:09:52",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 1698,
-            "cards_total": 2,
+            "coins": 2475,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
+              "B": 1,
               "C": 0,
               "D": 2,
               "F": 0
@@ -819,9 +819,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:06:26",
+          "ts": "2026-12-29 18:09:49",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -840,14 +840,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:06:03",
-          "ok": false,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/3",
+          "ts": "2026-12-29 18:09:48",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 17,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -900,9 +900,9 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
-        "coins": 1698,
-        "cards_total": 2,
-        "drops_today": 3,
+        "coins": 2475,
+        "cards_total": 3,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.37",
         "session_ok": true
