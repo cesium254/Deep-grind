@@ -3111,3 +3111,5 @@ Call log:
 [2026-12-29 18:09:52] [INFO] [acc_1] (veter) Lv.0 | Coins: 2475 | Cards: 3 (S:0 A:0 B:1 C:0 D:2 F:0)
 [2026-12-29 18:23:42] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
 [2026-12-29 18:23:46] [INFO] [acc_4] (longer) Lv.1 | Coins: 2575 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 1
+[2026-12-29 18:42:41] [INFO] [acc_4] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=3/4).
+[2026-12-29 18:42:43] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
