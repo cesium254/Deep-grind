@@ -146,36 +146,67 @@ def aggregate_cards(state: dict) -> dict[str, int]:
     return totals
 
 
-def format_rank_lines(counts: dict[str, int], skip_zero: bool = True) -> str:
-    lines = []
+def aggregate_shards(state: dict) -> dict[str, int]:
+    totals = {r: 0 for r in RANK_ORDER}
+    for acc in state.get("accounts", {}).values():
+        shards = acc.get("shards", {})
+        for r in RANK_ORDER:
+            totals[r] += int(shards.get(r, 0))
+    return totals
+
+
+def format_rank_lines(counts: dict[str, int], skip_zero: bool = True, prefix_plus: bool = False) -> str:
+    parts = []
     for r in RANK_ORDER:
         val = int(counts.get(r, 0))
         if skip_zero and val == 0:
             continue
-        lines.append(f"{RANK_EMOJI[r]}: {val}")
-    return "\n".join(lines) if lines else "нет"
+        num = f"+{val}" if (prefix_plus and val > 0) else str(val)
+        parts.append(f"{RANK_EMOJI[r]} {num}")
+    return "  ·  ".join(parts) if parts else "без изменений"
+
+
+def format_rank_grid(counts: dict[str, int]) -> str:
+    row1 = "  |  ".join(f"{RANK_EMOJI[r]} {int(counts.get(r, 0))}" for r in ("S", "A", "B"))
+    row2 = "  |  ".join(f"{RANK_EMOJI[r]} {int(counts.get(r, 0))}" for r in ("C", "D", "F"))
+    return f"{row1}\n{row2}"
 
 
 def send_daily_report(state: dict):
+    date_label = datetime.now(KYIV_TZ).strftime("%d.%m.%Y")
     totals = aggregate_cards(state)
+    shards = aggregate_shards(state)
     baseline = state.get("daily_baseline", {}).get("totals", {})
     added = {r: max(0, totals[r] - int(baseline.get(r, 0))) for r in RANK_ORDER}
-    total_sum = sum(totals.values())
-    added_sum = sum(added.values())
+    crafts_today = sum(int(acc.get("forge_crafts_today", 0)) for acc in state.get("accounts", {}).values())
 
-    msg = (
-        f"Итоги дня (все 8 аккаунтов, после переплавки)\n\n"
-        f"Добавилось за сегодня (+{added_sum}):\n{format_rank_lines(added, skip_zero=True)}\n\n"
-        f"Всего сейчас на ферме ({total_sum}):\n{format_rank_lines(totals, skip_zero=True)}"
-    )
-    send_message(msg)
+    lines = [
+        f"🃏 Итоги дня · {date_label}",
+        "",
+        "За сегодня:",
+        format_rank_lines(added, skip_zero=True, prefix_plus=True),
+        "",
+        "На ферме сейчас (8 аккаунтов):",
+        format_rank_grid(totals),
+    ]
+    if sum(shards.values()) > 0:
+        lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
+    if crafts_today > 0:
+        lines.extend(["", f"⚒ Переплавок сегодня: {crafts_today}"])
+    send_message("\n".join(lines))
 
 
 def send_weekly_report(state: dict):
+    date_label = datetime.now(KYIV_TZ).strftime("%d.%m.%Y")
     totals = aggregate_cards(state)
-    total_sum = sum(totals.values())
-    msg = (
-        f"Недельный отчёт (воскресенье, после Хардкор-паков и переплавки)\n\n"
-        f"Всего сейчас на ферме ({total_sum}):\n{format_rank_lines(totals, skip_zero=True)}"
-    )
-    send_message(msg)
+    shards = aggregate_shards(state)
+    lines = [
+        f"🃏 Итоги недели · {date_label}",
+        "(после Хардкор-паков и кузницы)",
+        "",
+        "На ферме сейчас (8 аккаунтов):",
+        format_rank_grid(totals),
+    ]
+    if sum(shards.values()) > 0:
+        lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
+    send_message("\n".join(lines))

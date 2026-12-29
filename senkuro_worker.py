@@ -765,21 +765,28 @@ def _sync_profile_and_cards(page: Page, acc: dict, rec: dict):
     if rec.get("user_id"):
         nodes = _fetch_user_cards_gql(page, rec["user_id"])
         counts = {r: 0 for r in RANK_ORDER}
+        shards = {r: 0 for r in RANK_ORDER}
         for n in nodes:
-            if n.get("shard"):
-                continue
             rank = str((n.get("card") or {}).get("rank") or "").upper()
             qty = max(1, int(n.get("quantity") or 1))
-            if rank in counts:
+            if rank not in counts:
+                continue
+            if n.get("shard"):
+                shards[rank] += qty
+            else:
                 counts[rank] += qty
         rec["cards"] = counts
+        rec["shards"] = shards
+        shards_sum = sum(shards.values())
+        shards_note = f" | Shards: {shards_sum}" if shards_sum else ""
         log(
             f"[{acc_key}] ({rec['slug']}) Lv.{rec['level']} | Coins: {rec['coins']} | "
-            f"Cards: {sum(counts.values())} (S:{counts['S']} A:{counts['A']} B:{counts['B']} C:{counts['C']} D:{counts['D']} F:{counts['F']})"
+            f"Cards: {sum(counts.values())} (S:{counts['S']} A:{counts['A']} B:{counts['B']} C:{counts['C']} D:{counts['D']} F:{counts['F']}){shards_note}"
         )
         trace_event(acc_key, "profile_sync", True, page.url, {
             "slug": rec["slug"], "user_id": rec["user_id"], "level": rec["level"],
             "coins": rec["coins"], "cards_total": sum(counts.values()), "cards": counts,
+            "shards_total": shards_sum, "shards": shards,
             "viewer_errs": v_res.get("errors") or []
         })
     else:
@@ -1117,11 +1124,20 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
                 time.sleep(1.0)
 
             if not native_autoscroll:
+                miss_map = rec.setdefault("toolbar_miss_counts", {})
                 if toolbar_mounted and "/chapters/" in page.url:
                     _blacklist_and_remove(cand, "no_native_autoscroll")
+                    miss_map.pop(cand, None)
                 else:
-                    log(f"[{acc_key}] Reader toolbar did not finish loading on {cand}; skipping without blacklisting.", "WARN")
+                    miss_map[cand] = int(miss_map.get(cand, 0)) + 1
+                    if miss_map[cand] >= 3:
+                        _blacklist_and_remove(cand, "repeated_no_autoscroll_3x")
+                        miss_map.pop(cand, None)
+                    else:
+                        log(f"[{acc_key}] Reader toolbar did not finish loading on {cand} ({miss_map[cand]}/3); skipping without blacklisting.", "WARN")
                 continue
+            else:
+                rec.setdefault("toolbar_miss_counts", {}).pop(cand, None)
 
             target_slug = cand
             break
@@ -1279,46 +1295,69 @@ def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: boo
         log(f"[{acc_key}] Rate/share quest warning: {e}", "WARN")
 
 
-def _do_quest_like_comments(page: Page, acc_key: str, state: dict, target: int = 10):
-    """Likes up to 10 non-deleted comments on popular manhua title page."""
+def _do_quest_like_comments(page: Page, acc_key: str, state: dict, target: int = 10) -> int:
+    """Likes up to `target` non-deleted comments on popular manhua title page. Returns actual liked count."""
+    liked = 0
     try:
-        page.goto(URLS["manhua_chapters"], wait_until="domcontentloaded", timeout=25_000)
+        page.goto(f"{BASE_URL}/manga/quanzhi-fashi", wait_until="domcontentloaded", timeout=25_000)
         _human_pause(1.5, 2.2)
-        first_href = page.eval_on_selector("a[href*='/manga/']", "el => el ? el.getAttribute('href') : ''")
-        t_slug = _normalize_manga_slug(first_href or "")
-        if not t_slug or not _check_title_valid(page, t_slug, state):
-            return
-        comm_tab = page.locator("button:has-text('Комментарии'), a:has-text('Комментарии')").first
-        if comm_tab.is_visible(timeout=3000):
+        comm_tab = page.locator("button:has-text('Комментарии'), a:has-text('Комментарии'), [role='tab']:has-text('Комментарии')").first
+        if comm_tab.is_visible(timeout=3500):
             comm_tab.click()
-            _human_pause(1.5, 2.5)
-        liked = 0
-        for _ in range(5):
+            _human_pause(1.8, 2.6)
+        for _ in range(6):
             if liked >= target:
                 break
-            like_btns = page.locator("button[aria-label*='лайк' i], button[aria-label*='like' i], button:has(svg[class*='thumb' i]), button:has(svg[class*='up' i])")
-            count = like_btns.count()
-            for i in range(count):
-                if liked >= target:
-                    break
-                try:
-                    btn = like_btns.nth(i)
-                    parent_text = btn.locator("xpath=ancestor::div[3]").inner_text(timeout=500)
-                    if "Комментарий удалён" in parent_text:
-                        continue
-                    btn.click()
-                    liked += 1
-                    _human_pause(0.5, 1.1)
-                except Exception:
-                    continue
-            page.mouse.wheel(0, 800)
-            _human_pause(1.0, 1.6)
+            # Try structural comment upvote detection (handles Senkuro's inline SVG vote buttons)
+            clicked_batch = page.evaluate(
+                """(need) => {
+                    const doneAttr = 'data-dg-liked';
+                    let clicked = 0;
+                    // Find reply buttons as anchors for real comment blocks
+                    const replyBtns = [...document.querySelectorAll('button')].filter(b =>
+                        /ответить/i.test((b.innerText || '').trim())
+                    );
+                    for (const rb of replyBtns) {
+                        if (clicked >= need) break;
+                        const bar = rb.parentElement;
+                        const block = bar ? (bar.parentElement || bar) : null;
+                        if (!block) continue;
+                        const txt = (block.innerText || '');
+                        if (txt.includes('Комментарий удалён')) continue;
+                        // Look for small SVG icon buttons in the same action bar (first = upvote)
+                        const iconBtns = [...bar.querySelectorAll('button')].filter(b => {
+                            if (b === rb || b.getAttribute(doneAttr)) return false;
+                            if (/ответить|пожаловаться|скрыть/i.test(b.innerText || '')) return false;
+                            const r = b.getBoundingClientRect();
+                            return r.width >= 16 && r.width <= 72 && r.height >= 16 && r.height <= 48 && b.querySelector('svg');
+                        });
+                        if (iconBtns.length > 0) {
+                            const up = iconBtns[0];
+                            if (!up.classList.contains('active') && !up.classList.contains('button--accent')) {
+                                up.click();
+                                up.setAttribute(doneAttr, '1');
+                                clicked++;
+                            }
+                        }
+                    }
+                    return clicked;
+                }""",
+                target - liked,
+            )
+            if clicked_batch and int(clicked_batch) > 0:
+                liked += int(clicked_batch)
+                _human_pause(0.8, 1.4)
+            else:
+                page.mouse.wheel(0, 900)
+                _human_pause(1.2, 1.8)
         log(f"[{acc_key}] Quest done: liked {liked} comments.")
+        trace_event(acc_key, "quest_like_comments", liked > 0, page.url, {"liked": liked, "target": target})
     except Exception as e:
         log(f"[{acc_key}] Like comments quest warning: {e}", "WARN")
+    return liked
 
 
-def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 10):
+def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 10) -> int:
     """Votes randomly on /contests/pending-cards (verified against brave_mYpzzjOIRi / brave_hG4D0tE9rR)."""
     try:
         page.goto(URLS["contest"], wait_until="domcontentloaded", timeout=25_000)
@@ -1329,7 +1368,7 @@ def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 1
             if "Нет активных турниров карточек" in body:
                 rec["contest_retry_ts"] = time.time() + 3600
                 log(f"[{acc_key}] Contest empty after {votes} votes; will retry in 1h.")
-                return
+                return votes
             clicked = page.evaluate(
                 """() => {
                     const candidates = [...document.querySelectorAll("[class*='card' i], main button:has(img)")].filter(el => {
@@ -1347,8 +1386,10 @@ def _do_quest_contest_votes(page: Page, acc_key: str, rec: dict, target: int = 1
             votes += 1
             _human_pause(1.8, 3.0)
         log(f"[{acc_key}] Quest done: voted {votes} times in card contest.")
+        return votes
     except Exception as e:
         log(f"[{acc_key}] Contest quest warning: {e}", "WARN")
+        return 0
 
 
 def _expand_craftable_by_rank(cards_nodes: list[dict]) -> dict[str, list[dict]]:
@@ -1370,8 +1411,9 @@ def _expand_craftable_by_rank(cards_nodes: list[dict]) -> dict[str, list[dict]]:
 
 
 def _compress_units_for_gql(units: list[dict]) -> list[dict]:
-    c = Counter((u["cardId"], u["modifier"], bool(u["shard"])) for u in units)
-    return [{"cardId": cid, "quantity": qty, "modifier": mod, "shard": sh} for (cid, mod, sh), qty in c.items()]
+    # Senkuro ForgeCardItemInput accepts cardId, quantity, modifier (NO "shard" field!)
+    c = Counter((u["cardId"], u["modifier"]) for u in units)
+    return [{"cardId": cid, "quantity": qty, "modifier": mod} for (cid, mod), qty in c.items()]
 
 
 def _run_forge_craft(page: Page, acc_key: str, rec: dict, max_crafts: int = FORGE_DAILY_LIMIT):
@@ -1407,6 +1449,7 @@ def _run_forge_craft(page: Page, acc_key: str, rec: dict, max_crafts: int = FORG
                         forged += 1
                         available -= 1
                         rec["forge_used_today"] = int(rec.get("forge_used_today", 0)) + 1
+                        rec["forge_crafts_today"] = int(rec.get("forge_crafts_today", 0)) + 1
                         did_one = True
                         log(f"[{acc_key}] Forged 3x{r} upgrade via GraphQL (left={available}).")
                         break
@@ -1539,11 +1582,13 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
             if plan["share_titles"] > 0:
                 done_today["share_titles"] = int(done_today.get("share_titles", 0)) + rs_target
         if plan["like_comments"] > 0:
-            _do_quest_like_comments(page, acc_key, state, target=plan["like_comments"])
-            done_today["like_comments"] = int(done_today.get("like_comments", 0)) + plan["like_comments"]
+            actual_liked = _do_quest_like_comments(page, acc_key, state, target=plan["like_comments"])
+            if actual_liked > 0:
+                done_today["like_comments"] = int(done_today.get("like_comments", 0)) + actual_liked
         if plan["contest_votes"] > 0 and time.time() >= float(rec.get("contest_retry_ts", 0)):
-            _do_quest_contest_votes(page, acc_key, rec, target=plan["contest_votes"])
-            done_today["contest_votes"] = int(done_today.get("contest_votes", 0)) + plan["contest_votes"]
+            actual_votes = _do_quest_contest_votes(page, acc_key, rec, target=plan["contest_votes"])
+            if actual_votes > 0:
+                done_today["contest_votes"] = int(done_today.get("contest_votes", 0)) + actual_votes
         if plan["forge_split"] > 0:
             _run_forge_split_once(page, acc_key, rec)
             done_today["forge_split"] = int(done_today.get("forge_split", 0)) + 1
@@ -1827,6 +1872,7 @@ def run_account_cycle(
     if rec.get("drops_date") != today_str:
         rec["drops_date"] = today_str
         rec["drops_today"] = 0
+        rec["forge_crafts_today"] = 0
         rec["drops_target"] = random.randint(4, 5)
 
     if proxy_pool is not None:
@@ -1855,6 +1901,10 @@ def run_account_cycle(
             _sync_profile_and_cards(page, acc, rec)
             rec["last_sync_ts"] = time.time()
             if force_reconcile:
+                # Permanently blacklist confirmed no-autoscroll titles (e.g. xing-wu-shen-jue)
+                bad_list = state.setdefault("bad_titles", [])
+                if "xing-wu-shen-jue" not in bad_list:
+                    bad_list.append("xing-wu-shen-jue")
                 live_cards = sum(int(v) for v in (rec.get("cards") or {}).values())
                 # Never compare drops_today against total inventory (forge/previous days change live_cards).
                 # Instead, verify actual cooldown via /settings/cards ('Выпало' only).
