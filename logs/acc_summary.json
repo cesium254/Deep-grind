@@ -1,6 +1,6 @@
 {
   "version": "3.6",
-  "updated_at": "2026-12-29 12:07:07",
+  "updated_at": "2026-12-29 12:25:14",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -166,13 +166,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:00:37",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594059871609217/pages/12",
+          "ts": "2026-12-29 12:25:10",
+          "ok": false,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "martial-god-asura",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -206,14 +206,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 11:44:34",
+        "ts": "2026-12-29 12:25:10",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "martial-god-asura",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -392,13 +392,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:03:47",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107127480754/pages/11",
+          "ts": "2026-12-29 12:25:14",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -432,14 +432,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:22:50",
+        "ts": "2026-12-29 12:25:14",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "spare-me-great-lord",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1070,13 +1070,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 12:00:38",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594059871609217/pages/12",
+          "ts": "2026-12-29 12:25:09",
+          "ok": false,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "martial-god-asura",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1110,14 +1110,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 11:44:34",
+        "ts": "2026-12-29 12:25:09",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "martial-god-asura",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1294,13 +1294,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:50:31",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594059871609217/pages/12",
+          "ts": "2026-12-29 12:25:08",
+          "ok": false,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
-            "drop_clicked": true,
+            "title": "martial-god-asura",
+            "chapters": 17,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1332,14 +1332,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 11:24:47",
+        "ts": "2026-12-29 12:25:08",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331231109629442/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "martial-god-asura",
+          "chapters": 17,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1518,13 +1518,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 11:03:58",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108184445362/pages/11",
+          "ts": "2026-12-29 12:25:13",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1558,14 +1558,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 07:22:51",
+        "ts": "2026-12-29 12:25:13",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "spare-me-great-lord",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 2
         }
       },
       "meta": {
