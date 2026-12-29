@@ -1,13 +1,13 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 18:09:52",
+  "updated_at": "2026-12-29 18:23:46",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 16:06:04",
+          "ts": "2026-12-29 18:23:46",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
