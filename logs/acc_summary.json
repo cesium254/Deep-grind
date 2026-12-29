@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 19:12:56",
+  "updated_at": "2026-12-29 19:20:13",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1069,18 +1069,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 15:48:54",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/4",
+          "ts": "2026-12-29 19:20:04",
+          "ok": false,
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 15:49:03",
+          "ts": "2026-12-29 19:20:13",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1115,14 +1115,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 14:58:46",
+        "ts": "2026-12-29 19:20:04",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873703052665263/pages/10",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 14,
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
