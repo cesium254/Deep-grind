@@ -2684,3 +2684,19 @@ Call log:
 [2026-12-29 08:25:54] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
 [2026-12-29 08:54:05] [INFO] === Deep Grind v3.5 session ended cleanly ===
 [2026-12-29 08:55:23] [INFO] === Deep Grind v3.5 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-29 09:26:05] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_6', 'acc_8']
+[2026-12-29 09:26:05] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-29 09:26:06] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.209
+[2026-12-29 09:26:18] [INFO] [acc_6] Opera VPN ready (EU #1) on :18087 -> IP 77.111.244.210
+[2026-12-29 09:26:43] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.126
+[2026-12-29 09:27:14] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 09:27:16] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 09:27:16] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 09:27:16] [INFO] [acc_8] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 09:27:18] [INFO] [acc_6] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 09:27:18] [INFO] [acc_2] Contest empty after 0 votes; will retry in 1h.
+[2026-12-29 09:27:20] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:2 F:2)
+[2026-12-29 09:27:20] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 09:27:22] [WARN] [acc_2] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 09:27:23] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
+[2026-12-29 09:27:23] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)

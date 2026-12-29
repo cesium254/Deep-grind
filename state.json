@@ -35,13 +35,13 @@
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
-      "contest_retry_ts": 1798529147.6630378,
+      "contest_retry_ts": 1798532836.6576927,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798525554.195002,
+      "last_active_ts": 1798529243.4018788,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798525554.1950011,
+      "last_ip": "77.111.246.126",
+      "last_sync_ts": 1798529243.4018755,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -49,7 +49,7 @@
         "subscribe_team": 1,
         "share_titles": 10,
         "like_comments": 20,
-        "contest_votes": 16,
+        "contest_votes": 22,
         "add_bookmark": 1
       }
     },
@@ -263,13 +263,13 @@
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
-      "contest_retry_ts": 1798529147.6263077,
+      "contest_retry_ts": 1798532838.6880443,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798525552.4522786,
+      "last_active_ts": 1798529243.3570013,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-      "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798525552.4522767,
+      "last_ip": "77.111.244.209",
+      "last_sync_ts": 1798529243.3570004,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -277,7 +277,7 @@
         "subscribe_team": 1,
         "share_titles": 10,
         "like_comments": 20,
-        "contest_votes": 16,
+        "contest_votes": 22,
         "add_bookmark": 1
       }
     },
@@ -301,13 +301,13 @@
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
-      "contest_retry_ts": 1798529147.7791755,
+      "contest_retry_ts": 1798532838.5169704,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798525550.2020597,
+      "last_active_ts": 1798529240.1012444,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798525550.2020578,
+      "last_ip": "77.111.244.210",
+      "last_sync_ts": 1798529240.1012423,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -315,7 +315,7 @@
         "subscribe_team": 1,
         "share_titles": 10,
         "like_comments": 20,
-        "contest_votes": 16,
+        "contest_votes": 22,
         "add_bookmark": 1
       }
     }
