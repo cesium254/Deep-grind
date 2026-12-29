@@ -2899,3 +2899,5 @@ Call log:
 [2026-12-29 13:20:11] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 13:46:00] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1']
 [2026-12-29 13:46:14] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 14:05:03] [INFO] [acc_1] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=2/5).
+[2026-12-29 14:05:05] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
