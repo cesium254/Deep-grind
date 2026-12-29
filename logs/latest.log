@@ -2971,3 +2971,14 @@ Call log:
 [2026-12-29 14:46:30] [INFO] [acc_7] Forged 3xD upgrade via GraphQL (left=3).
 [2026-12-29 14:46:31] [INFO] [acc_7] (macler) Lv.1 | Coins: 2565 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
 [2026-12-29 14:49:02] [INFO] [acc_1] Autoscroll ni-tian-xie-shen: 8/25 chapters...
+[2026-12-29 14:50:01] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-29 14:50:01] [INFO] [acc_1] Farming cycle done (title=ni-tian-xie-shen, chapters=8, drop_clicked=True, drops_today=3/5).
+[2026-12-29 14:50:09] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 8}
+[2026-12-29 14:50:23] [INFO] [acc_1] Contest empty after 5 votes; will retry in 1h.
+[2026-12-29 14:50:37] [INFO] [acc_1] Forged 3xF upgrade via GraphQL (left=3).
+[2026-12-29 14:50:39] [INFO] [acc_1] (veter) Lv.0 | Coins: 1698 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
+[2026-12-29 14:50:57] [INFO] [acc_5] Autoscroll ni-tian-xie-shen: 8/25 chapters...
+[2026-12-29 14:50:58] [INFO] [acc_6] Collected card drop (2-stage verified)!
+[2026-12-29 14:50:58] [INFO] [acc_6] Farming cycle done (title=ni-tian-xie-shen, chapters=7, drop_clicked=True, drops_today=3/5).
+[2026-12-29 14:51:06] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 6}
+[2026-12-29 14:51:08] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2554 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1)

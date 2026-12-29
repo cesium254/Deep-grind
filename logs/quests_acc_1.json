@@ -1,17 +1,11 @@
 {
   "date": "2026-12-29",
   "slug": "veter",
+  "verified_after_run": true,
   "daily": [
     {
-      "title": "Оценить 10 комментариев",
-      "done": 0,
-      "target": 10,
-      "completed": false,
-      "action": "like_comments"
-    },
-    {
       "title": "Проголосовать за 10 карт",
-      "done": 2,
+      "done": 4,
       "target": 10,
       "completed": false,
       "action": "contest_votes"
@@ -36,6 +30,13 @@
       "target": 1,
       "completed": true,
       "action": "add_bookmark"
+    },
+    {
+      "title": "Оценить 10 комментариев",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "ignored"
     },
     {
       "title": "Подписаться на команду",
@@ -106,7 +107,7 @@
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 143,
+      "done": 158,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
@@ -120,34 +121,41 @@
     },
     {
       "title": "Проголосовать за 230 карт",
-      "done": 2,
+      "done": 4,
       "target": 230,
       "completed": false,
       "action": "contest_votes"
     },
     {
       "title": "Собрать 70 выпадения карт",
-      "done": 5,
+      "done": 6,
       "target": 70,
       "completed": false,
       "action": "passive_or_other"
     }
   ],
   "plan_today": {
-    "share_titles": 9,
+    "share_titles": 0,
     "rate_titles": 0,
-    "like_comments": 10,
-    "contest_votes": 8,
+    "like_comments": 0,
+    "contest_votes": 7,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 0
+  },
+  "quest_actions_today": {
+    "date": "2026-12-29",
+    "subscribe_team": 1,
+    "share_titles": 10,
+    "like_comments": 20,
+    "contest_votes": 23,
+    "add_bookmark": 1
   },
   "ignored_quests": [
     "Посмотреть 2 аниме",
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "raw_quests_text": "Задания\nЛичные\nГильдийские\nЕжедневные\nСбросятся через 13:53:37\nОценить 10 комментариев\n0\nиз\n10\nНаграда:\n11\n19\nПроголосовать за 10 карт\n2\nиз\n10\nНаграда:\n15\n22\nПосетить сайт\nВыполнено\nНаграда:\n11\n22\nЗавершить 3 задания\nВыполнено\nНаграда:\n23\n33\nПоделиться 3 тайтлами\nВыполнено\nНаграда:\n14\n27\nДобавить закладку\nВыполнено\nНаграда:\n6\n17\nПодписаться на команду\nВыполнено\nНаграда:\n17\n31\nЕженедельные\nСбросятся через 5д. 13:53:37\nПосещать сайт неделю\n2\nиз\n7\nНаграда:\n109\n211\nПосмотреть 2 аниме\n0\nиз\n2\nНаграда:\n33\n48\nПодружиться с 4 пользователями\n0\nиз\n4\nНаграда:\n51\n109\nОбновить рамку\n0\nиз\n1\nНаграда:\n11\n24\nОбъединить карты 3 раза\n0\nиз\n3\nНаграда:\n75\n60\nПрочитать 92 главы манги\nВыполнено\nНаграда:\n73\n146\nДобавить 5 закладок\nВыполнено\nНаграда:\n29\n51\nЕжемесячные\nСбросятся через 2д. 13:53:37\nПосещать сайт 25 дней\n3\nиз\n25\nНаграда:\n497\n497\nПрочитать 350 глав манги\n143\nиз\n350\nНаграда:\n207\n399\nПоделиться 69 тайтлами\n42\nиз\n69\nНаграда:\n147\n267\nПроголосовать за 230 карт\n2\nиз\n230\nНаграда:\n500\n421\nСобрать 70 выпадения карт\n5\nиз\n70\nНаграда:\n640\n480",
-  "updated_at": "2026-12-29 12:06:23",
-  "version": "3.6"
+  "updated_at": "2026-12-29 14:50:33",
+  "version": "3.8"
 }
