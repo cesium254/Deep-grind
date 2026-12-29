@@ -2792,3 +2792,5 @@ Call log:
 [2026-12-29 12:00:41] [INFO] [acc_4] (longer) Lv.1 | Coins: 2554 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
 [2026-12-29 12:00:41] [WARN] [acc_5] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 12:00:42] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
+[2026-12-29 12:03:10] [INFO] === Deep Grind v3.6 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-29 12:03:10] [INFO] Version upgrade 3.5 -> 3.6: queued live reconciliation (cards, cooldown, quests) on all accounts.
