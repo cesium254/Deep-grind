@@ -681,3 +681,4 @@ Call log:
 [2026-12-28 21:07:39] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-28 21:10:43] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-28 22:10:28] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 03:13:59] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
