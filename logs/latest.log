@@ -3092,3 +3092,5 @@ Call log:
 [2026-12-29 16:24:07] [INFO] [acc_7] Autoscroll ni-tian-xie-shen: 16/25 chapters...
 [2026-12-29 16:26:02] [INFO] [acc_7] Farming cycle done (title=ni-tian-xie-shen, chapters=17, drop_clicked=False, drops_today=3/5).
 [2026-12-29 16:26:03] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-29 16:26:09] [INFO] [acc_6] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=3/5).
+[2026-12-29 16:26:11] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=60m ago.

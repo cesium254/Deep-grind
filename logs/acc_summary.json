@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 16:26:04",
+  "updated_at": "2026-12-29 16:26:12",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1277,9 +1277,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:05:50",
+          "ts": "2026-12-29 16:26:12",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1298,12 +1298,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:05:37",
+          "ts": "2026-12-29 16:26:09",
           "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
             "drop_clicked": false,
             "drops_today": 3
           }
@@ -1335,12 +1335,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:05:37",
+        "ts": "2026-12-29 16:26:09",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 4,
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
           "drop_clicked": false,
           "drops_today": 3
         }
