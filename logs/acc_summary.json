@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 07:03:56",
+  "updated_at": "2026-12-29 07:23:20",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -152,31 +152,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:33:24",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "ts": "2026-12-29 07:23:04",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:28:58",
+          "ts": "2026-12-29 07:23:15",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -189,14 +192,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 16:28:48",
+        "ts": "2026-12-29 07:23:04",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 16,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
@@ -361,31 +364,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:04:48",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "ts": "2026-12-29 07:22:50",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:09:44",
+          "ts": "2026-12-29 07:23:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -398,14 +404,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:01:55",
+        "ts": "2026-12-29 07:22:50",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/xing-wu-shen-jue/chapters/91806505761857927/pages/1",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "xing-wu-shen-jue",
-          "chapters": 0,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
@@ -570,31 +576,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:04:52",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "ts": "2026-12-29 07:22:50",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:09:55",
+          "ts": "2026-12-29 07:23:02",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -607,14 +616,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:01:56",
+        "ts": "2026-12-29 07:22:50",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/xing-wu-shen-jue/chapters/91806505761857927/pages/1",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "xing-wu-shen-jue",
-          "chapters": 0,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
@@ -778,31 +787,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:13:25",
+          "ts": "2026-12-29 07:22:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463995997020572/pages/3",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107127480754/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 2,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 3
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:09:58",
+          "ts": "2026-12-29 07:22:11",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -987,31 +999,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:33:20",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "ts": "2026-12-29 07:23:02",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:28:40",
+          "ts": "2026-12-29 07:23:13",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -1024,14 +1039,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 16:28:31",
+        "ts": "2026-12-29 07:23:02",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/9",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 16,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 0
         }
       },
       "meta": {
@@ -1196,31 +1211,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:33:20",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/253749411744597510/pages/4",
+          "ts": "2026-12-29 07:23:02",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:28:39",
+          "ts": "2026-12-29 07:23:13",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -1233,14 +1251,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 16:28:29",
+        "ts": "2026-12-29 07:23:02",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/10",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 16,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 0
         }
       },
       "meta": {
@@ -1405,31 +1423,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:04:50",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "ts": "2026-12-29 07:22:51",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:09:43",
+          "ts": "2026-12-29 07:23:02",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -1442,110 +1463,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 11:32:57",
-        "step": "quests_done",
-        "url": "https://senkuro.com/users/macler",
+        "ts": "2026-12-29 07:22:51",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "error": "name 'save_acc_quests' is not defined",
-          "dom": {
-            "title": "Lecler",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Редактировать профиль",
-              "more options",
-              "Открыть задания",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 20,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 137,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 454,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 551,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 660,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1075,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1115,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1155,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1203,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              },
-              {
-                "t": "Все карточки",
-                "x": 791,
-                "y": 682,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 770,
-                "y": 1034,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 814,
-                "y": 1204,
-                "w": 112,
-                "h": 36
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 0 0 0 Lecler 1 Уровень Редактировать профиль Задания теперь в меню профиля Нажми на аватар в правом верхнем углу экрана и найди «Задания». Открыть задания Коллекционные карточки Все карточки Достижения 6 Все достижения Библиотека"
-          }
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -1710,31 +1635,34 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-28 18:43:54",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180104074027442/pages/11",
+          "ts": "2026-12-29 07:23:07",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 7,
-            "drop_clicked": true,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-28 16:09:49",
+          "ts": "2026-12-29 07:23:20",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "share_titles",
+              "like_comments",
+              "contest_votes",
+              "subscribe_team",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
-              "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
+              "like_comments": 10,
+              "contest_votes": 10,
+              "subscribe_team": 1,
               "forge_split": 0,
               "add_bookmark": 1
             },
@@ -1747,14 +1675,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-28 18:24:45",
+        "ts": "2026-12-29 07:23:07",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999436349852/pages/2",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 0
         }
       },
       "meta": {

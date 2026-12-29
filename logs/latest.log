@@ -2560,3 +2560,36 @@ Call log:
 [2026-12-29 07:16:32] [INFO] [acc_7] Autoscroll ni-tian-xie-shen: 8/25 chapters...
 [2026-12-29 07:16:33] [INFO] [acc_2] Autoscroll ni-tian-xie-shen: 8/25 chapters...
 [2026-12-29 07:16:48] [INFO] [acc_8] Autoscroll ni-tian-xie-shen: 8/25 chapters...
+[2026-12-29 07:22:04] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-29 07:22:04] [INFO] [acc_1] Farming cycle done (title=quanzhi-fashi, chapters=15, drop_clicked=True, drops_today=1/5).
+[2026-12-29 07:22:11] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:22:18] [INFO] [acc_1] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:22:50] [INFO] [acc_3] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2026-12-29 07:22:50] [INFO] [acc_2] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/4).
+[2026-12-29 07:22:51] [INFO] [acc_7] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2026-12-29 07:22:52] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 07:22:53] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 07:22:53] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 07:23:01] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:02] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:02] [INFO] [acc_6] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/5).
+[2026-12-29 07:23:02] [INFO] [acc_5] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/4).
+[2026-12-29 07:23:02] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:04] [INFO] [acc_4] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/4).
+[2026-12-29 07:23:04] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-29 07:23:05] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 07:23:06] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-29 07:23:07] [INFO] [acc_8] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2026-12-29 07:23:08] [INFO] [acc_3] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:10] [INFO] [acc_7] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:10] [INFO] [acc_2] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:10] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 07:23:13] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:13] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:15] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:16] [INFO] [acc_1] Quest done: rate=False, share=True on 10 titles.
+[2026-12-29 07:23:20] [INFO] [acc_6] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:20] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 10, 'subscribe_team': 1, 'add_bookmark': 1}
+[2026-12-29 07:23:20] [INFO] [acc_5] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:22] [INFO] [acc_4] Quest done: subscribe/unsubscribe unnamed_manga.
+[2026-12-29 07:23:27] [INFO] [acc_8] Quest done: subscribe/unsubscribe unnamed_manga.
