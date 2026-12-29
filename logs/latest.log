@@ -3159,3 +3159,4 @@ Call log:
 [2026-12-29 19:55:36] [INFO] === Deep Grind v3.9 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2026-12-29 19:56:40] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 20:15:13] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 20:16:14] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
