@@ -2954,3 +2954,19 @@ Call log:
 [2026-12-29 14:40:04] [INFO] [acc_4] Contest empty after 0 votes; will retry in 1h.
 [2026-12-29 14:40:10] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
 [2026-12-29 14:40:20] [INFO] [acc_4] (longer) Lv.1 | Coins: 2575 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0) | Shards: 1
+[2026-12-29 14:45:48] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-29 14:45:48] [INFO] [acc_3] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=3/5).
+[2026-12-29 14:45:50] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-29 14:45:50] [INFO] [acc_2] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=3/4).
+[2026-12-29 14:45:53] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-29 14:45:53] [INFO] [acc_7] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=3/5).
+[2026-12-29 14:45:56] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 3}
+[2026-12-29 14:45:59] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 6}
+[2026-12-29 14:46:00] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2554 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
+[2026-12-29 14:46:03] [INFO] [acc_3] Contest empty after 2 votes; will retry in 1h.
+[2026-12-29 14:46:03] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 4}
+[2026-12-29 14:46:13] [INFO] [acc_7] Contest empty after 3 votes; will retry in 1h.
+[2026-12-29 14:46:17] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2565 | Cards: 4 (S:0 A:0 B:1 C:1 D:2 F:0)
+[2026-12-29 14:46:27] [INFO] [acc_7] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 14:46:30] [INFO] [acc_7] Forged 3xD upgrade via GraphQL (left=3).
+[2026-12-29 14:46:31] [INFO] [acc_7] (macler) Lv.1 | Coins: 2565 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
