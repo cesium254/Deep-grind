@@ -2768,3 +2768,5 @@ Call log:
 [2026-12-29 11:24:47] [INFO] [acc_6] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/5).
 [2026-12-29 11:24:49] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-29 11:25:24] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
+[2026-12-29 11:25:44] [WARN] [acc_4] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 11:25:45] [WARN] [acc_5] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
