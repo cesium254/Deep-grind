@@ -2856,3 +2856,34 @@ Call log:
 [2026-12-29 12:25:12] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=24m ago.
 [2026-12-29 12:25:13] [INFO] [acc_7] Farming cycle done (title=spare-me-great-lord, chapters=4, drop_clicked=False, drops_today=2/5).
 [2026-12-29 12:25:14] [INFO] [acc_3] Farming cycle done (title=spare-me-great-lord, chapters=4, drop_clicked=False, drops_today=2/5).
+[2026-12-29 12:25:15] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:25:16] [INFO] [acc_2] Farming cycle done (title=spare-me-great-lord, chapters=4, drop_clicked=False, drops_today=2/4).
+[2026-12-29 12:25:17] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-29 12:25:19] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 12:25:19] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:25:19] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 8}
+[2026-12-29 12:25:20] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 12:25:22] [INFO] [acc_6] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:25:24] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 12:25:26] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'like_comments': 10, 'contest_votes': 7}
+[2026-12-29 12:25:26] [INFO] [acc_5] Quest done: liked 10 comments.
+[2026-12-29 12:25:26] [INFO] [acc_6] Forged 3xD upgrade via GraphQL (left=3).
+[2026-12-29 12:25:27] [INFO] [acc_4] Quest done: liked 10 comments.
+[2026-12-29 12:25:27] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2544 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0)
+[2026-12-29 12:25:27] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 12:25:30] [INFO] [acc_7] Quest done: liked 10 comments.
+[2026-12-29 12:25:31] [INFO] [acc_3] Quest done: liked 10 comments.
+[2026-12-29 12:25:32] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:25:34] [INFO] [acc_2] Forged 3xD upgrade via GraphQL (left=3).
+[2026-12-29 12:25:35] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2544 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0)
+[2026-12-29 12:25:46] [INFO] [acc_4] Quest done: voted 6 times in card contest.
+[2026-12-29 12:25:48] [INFO] [acc_7] Quest done: voted 6 times in card contest.
+[2026-12-29 12:25:49] [INFO] [acc_4] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:25:50] [INFO] [acc_7] (macler) Lv.1 | Coins: 2554 | Cards: 4 (S:0 A:0 B:0 C:0 D:2 F:2) | Shards: 1
+[2026-12-29 12:25:50] [INFO] [acc_5] Quest done: voted 8 times in card contest.
+[2026-12-29 12:25:50] [INFO] [acc_4] (longer) Lv.1 | Coins: 2554 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0) | Shards: 1
+[2026-12-29 12:25:52] [INFO] [acc_3] Quest done: voted 7 times in card contest.
+[2026-12-29 12:25:54] [INFO] [acc_5] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:25:55] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2554 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0) | Shards: 1
+[2026-12-29 12:25:56] [INFO] [acc_3] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:25:57] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2544 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0)
