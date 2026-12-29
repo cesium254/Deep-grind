@@ -2907,3 +2907,4 @@ Call log:
 [2026-12-29 14:14:13] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot[REDACTED]/getUpdates?offset=846946801&timeout=1 (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 [2026-12-29 14:15:19] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1']
 [2026-12-29 14:15:31] [INFO] [acc_1] (veter) Lv.0 | Coins: 1698 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
+[2026-12-29 14:26:35] [INFO] === Deep Grind v3.7 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
