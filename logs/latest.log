@@ -2646,3 +2646,9 @@ Call log:
 [2026-12-29 07:29:38] [INFO] [acc_8] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=2, drop_clicked=True, drops_today=1/5).
 [2026-12-29 07:29:42] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 07:29:45] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 07:33:41] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-29 07:33:41] [INFO] [acc_2] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=2, drop_clicked=True, drops_today=1/4).
+[2026-12-29 07:33:44] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-29 07:33:44] [INFO] [acc_3] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=2, drop_clicked=True, drops_today=1/5).
+[2026-12-29 07:33:44] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-29 07:33:44] [INFO] [acc_7] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=2, drop_clicked=True, drops_today=1/5).
