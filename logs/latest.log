@@ -3088,3 +3088,4 @@ Call log:
 [2026-12-29 16:06:14] [INFO] [acc_1] Contest empty after 0 votes; will retry with next 3h farm cycle.
 [2026-12-29 16:06:29] [INFO] [acc_1] (veter) Lv.0 | Coins: 1698 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
 [2026-12-29 16:07:02] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_6', 'acc_7']
+[2026-12-29 16:16:04] [INFO] [acc_7] Autoscroll ni-tian-xie-shen: 8/25 chapters...
