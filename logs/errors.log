@@ -717,3 +717,5 @@ Call log:
 [2026-12-29 11:04:11] [WARN] [acc_2] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 11:04:48] [WARN] [acc_5] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 11:04:59] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
+[2026-12-29 11:05:58] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 11:05:58] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.

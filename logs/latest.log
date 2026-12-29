@@ -2757,3 +2757,6 @@ Call log:
 [2026-12-29 11:04:57] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:2 F:2)
 [2026-12-29 11:04:59] [WARN] [acc_8] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 11:05:02] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 11:05:35] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_6', 'acc_8']
+[2026-12-29 11:05:58] [WARN] [acc_6] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
+[2026-12-29 11:05:58] [WARN] [acc_8] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
