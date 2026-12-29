@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "updated_at": "2026-12-29 09:27:23",
+  "updated_at": "2026-12-29 10:24:23",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -649,14 +649,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 07:24:04",
+          "ts": "2026-12-29 10:24:23",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
-            "coins": 1605,
+            "coins": 1677,
             "cards_total": 4,
             "cards": {
               "R": 0,

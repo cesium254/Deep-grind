@@ -2700,3 +2700,7 @@ Call log:
 [2026-12-29 09:27:22] [WARN] [acc_2] Forge GraphQL stopped: [{'message': 'Invalid value for argument "input.cards.0", unknown field "shard" of type "ForgeCardItemInput"', 'locations': [{'line': 3, 'column': 14}]}]
 [2026-12-29 09:27:23] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2544 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3)
 [2026-12-29 09:27:23] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1667 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 10:24:13] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1']
+[2026-12-29 10:24:14] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-29 10:24:23] [INFO] [acc_1] (veter) Lv.0 | Coins: 1677 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4)
+[2026-12-29 10:24:41] [WARN] [acc_1] Reader toolbar did not finish loading on xing-wu-shen-jue; skipping without blacklisting.
