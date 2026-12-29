@@ -3087,3 +3087,4 @@ Call log:
 [2026-12-29 16:06:12] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 4}
 [2026-12-29 16:06:14] [INFO] [acc_1] Contest empty after 0 votes; will retry with next 3h farm cycle.
 [2026-12-29 16:06:29] [INFO] [acc_1] (veter) Lv.0 | Coins: 1698 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0)
+[2026-12-29 16:07:02] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_6', 'acc_7']
