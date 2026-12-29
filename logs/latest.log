@@ -3098,3 +3098,9 @@ Call log:
 [2026-12-29 18:07:57] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3']
 [2026-12-29 18:08:03] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2565 | Cards: 4 (S:0 A:0 B:1 C:1 D:2 F:0)
 [2026-12-29 18:08:08] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2564 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 1
+[2026-12-29 18:08:43] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-29 18:08:43] [INFO] [acc_3] Farming cycle done (title=ni-tian-xie-shen, chapters=0, drop_clicked=True, drops_today=4/5).
+[2026-12-29 18:08:44] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2565 | Cards: 5 (S:0 A:0 B:1 C:2 D:2 F:0)
+[2026-12-29 18:08:48] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-29 18:08:48] [INFO] [acc_2] Farming cycle done (title=ni-tian-xie-shen, chapters=0, drop_clicked=True, drops_today=4/4).
+[2026-12-29 18:08:49] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2564 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1) | Shards: 1

@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 18:08:08",
+  "updated_at": "2026-12-29 18:08:50",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -234,21 +234,21 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:08:03",
+          "ts": "2026-12-29 18:08:44",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 2565,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 1,
-              "C": 1,
+              "C": 2,
               "D": 2,
               "F": 0
             },
@@ -371,9 +371,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:06:04",
+          "ts": "2026-12-29 18:08:43",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -392,14 +392,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:05:37",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
+          "ts": "2026-12-29 18:08:43",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 17,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -453,8 +453,8 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 2565,
-        "cards_total": 4,
-        "drops_today": 3,
+        "cards_total": 5,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.246.14",
         "session_ok": true
@@ -463,15 +463,15 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:08:08",
+          "ts": "2026-12-29 18:08:49",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
             "coins": 2564,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -479,7 +479,7 @@
               "B": 0,
               "C": 1,
               "D": 0,
-              "F": 0
+              "F": 1
             },
             "shards_total": 1,
             "shards": {
@@ -600,9 +600,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:06:00",
+          "ts": "2026-12-29 18:08:49",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -621,14 +621,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:05:47",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/5",
+          "ts": "2026-12-29 18:08:48",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 16,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -673,8 +673,8 @@
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
         "coins": 2564,
-        "cards_total": 1,
-        "drops_today": 3,
+        "cards_total": 2,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.210",
         "session_ok": true
