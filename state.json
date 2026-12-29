@@ -76,10 +76,10 @@
         "B": 0,
         "C": 1,
         "D": 2,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798552134.7687016,
-      "drops_today": 3,
+      "last_drop_ts": 1798565830.7654645,
+      "drops_today": 4,
       "drops_target": 4,
       "drops_date": "2026-12-29",
       "forge_used_today": 1,
@@ -88,10 +88,10 @@
       "contest_retry_ts": 1798575735.5156393,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798564829.0191019,
+      "last_active_ts": 1798565832.013423,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.25",
-      "last_sync_ts": 1798564829.0191007,
+      "last_sync_ts": 1798565832.0134215,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
