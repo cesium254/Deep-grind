@@ -737,3 +737,4 @@ Call log:
 [2026-12-29 14:12:01] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 14:14:13] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot[REDACTED]/getUpdates?offset=846946801&timeout=1 (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 [2026-12-29 14:37:06] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 15:47:12] [WARN] [acc_1] Reader toolbar did not finish loading on wo-meizou-suiji-yige-xinziye (1/3); skipping without blacklisting.
