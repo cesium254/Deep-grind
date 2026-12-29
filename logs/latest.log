@@ -2897,3 +2897,5 @@ Call log:
 [2026-12-29 13:08:50] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 13:16:04] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-29 13:20:11] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-29 13:46:00] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1']
+[2026-12-29 13:46:14] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
