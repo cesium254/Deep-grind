@@ -1,18 +1,18 @@
 {
-  "version": "3.6",
-  "updated_at": "2026-12-29 14:15:31",
+  "version": "3.8",
+  "updated_at": "2026-12-29 14:40:20",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:50",
+          "ts": "2026-12-29 14:40:20",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2554,
+            "coins": 2575,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -142,23 +142,22 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 12:25:49",
+          "ts": "2026-12-29 14:40:19",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 4
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 12:25:46",
+          "ts": "2026-12-29 14:40:18",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "active_executed": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ]
           }
@@ -175,20 +174,19 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 12:25:20",
+          "ts": "2026-12-29 14:39:59",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "share_titles",
-              "like_comments",
               "contest_votes"
             ],
             "plan_today": {
               "share_titles": 8,
               "rate_titles": 0,
-              "like_comments": 10,
-              "contest_votes": 6,
+              "like_comments": 0,
+              "contest_votes": 2,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -225,7 +223,7 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 2554,
+        "coins": 2575,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-29",
@@ -236,14 +234,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:57",
+          "ts": "2026-12-29 14:39:39",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2544,
+            "coins": 2565,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -467,14 +465,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:35",
+          "ts": "2026-12-29 14:39:38",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2544,
+            "coins": 2554,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -689,7 +687,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 14:15:31",
+          "ts": "2026-12-29 14:39:44",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -919,14 +917,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:55",
+          "ts": "2026-12-29 14:39:39",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2554,
+            "coins": 2575,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1150,14 +1148,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:27",
+          "ts": "2026-12-29 14:39:41",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2544,
+            "coins": 2554,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -1372,14 +1370,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:25:50",
+          "ts": "2026-12-29 14:39:44",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2554,
+            "coins": 2565,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1603,14 +1601,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:06:31",
+          "ts": "2026-12-29 14:39:49",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1677,
+            "coins": 1687,
             "cards_total": 2,
             "cards": {
               "R": 0,
