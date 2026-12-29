@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 16:06:29",
+  "updated_at": "2026-12-29 16:26:04",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1497,9 +1497,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 16:06:06",
+          "ts": "2026-12-29 16:26:04",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1518,11 +1518,11 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-29 16:05:38",
+          "ts": "2026-12-29 16:26:02",
           "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/9",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
+            "title": "ni-tian-xie-shen",
             "chapters": 17,
             "drop_clicked": false,
             "drops_today": 3
@@ -1564,11 +1564,11 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:05:38",
+        "ts": "2026-12-29 16:26:02",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/9",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
+          "title": "ni-tian-xie-shen",
           "chapters": 17,
           "drop_clicked": false,
           "drops_today": 3
