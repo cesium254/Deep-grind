@@ -1,13 +1,13 @@
 {
-  "version": "3.5",
-  "updated_at": "2026-12-29 12:00:42",
+  "version": "3.6",
+  "updated_at": "2026-12-29 12:07:07",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:00:41",
+          "ts": "2026-12-29 12:06:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594060190376321/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -22,6 +22,16 @@
               "C": 0,
               "D": 1,
               "F": 3
+            },
+            "shards_total": 1,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 1,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -221,9 +231,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:03:52",
+          "ts": "2026-12-29 12:06:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180107714683314/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -238,6 +248,16 @@
               "C": 1,
               "D": 1,
               "F": 3
+            },
+            "shards_total": 0,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -437,9 +457,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:04:12",
+          "ts": "2026-12-29 12:06:03",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -454,6 +474,16 @@
               "C": 0,
               "D": 2,
               "F": 3
+            },
+            "shards_total": 0,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -649,7 +679,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 10:43:04",
+          "ts": "2026-12-29 12:07:07",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -657,15 +687,25 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 0,
             "coins": 1677,
-            "cards_total": 5,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
+              "D": 1,
+              "F": 2
+            },
+            "shards_total": 0,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
               "D": 0,
-              "F": 5
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -775,26 +815,24 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 10:43:02",
+          "ts": "2026-12-29 12:07:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382407627137/pages/1",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 0
+            "forged": 1,
+            "used_today": 1,
+            "available": 4
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 07:23:56",
+          "ts": "2026-12-29 12:06:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/contests/pending-cards",
           "detail": {
             "active_executed": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ]
           }
         },
@@ -810,31 +848,38 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 07:22:11",
+          "ts": "2026-12-29 12:06:23",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "share_titles",
               "like_comments",
-              "contest_votes",
-              "subscribe_team",
-              "add_bookmark"
+              "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 10,
+              "share_titles": 9,
               "rate_titles": 0,
               "like_comments": 10,
-              "contest_votes": 10,
-              "subscribe_team": 1,
+              "contest_votes": 8,
+              "subscribe_team": 0,
               "forge_split": 0,
-              "add_bookmark": 1
+              "add_bookmark": 0
             },
             "counts": {
               "daily": 6,
               "weekly": 7,
               "monthly": 5
             }
+          }
+        },
+        "quest_like_comments": {
+          "ts": "2026-12-29 12:06:34",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/comments",
+          "detail": {
+            "liked": 10,
+            "target": 10
           }
         }
       },
@@ -854,7 +899,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 0,
         "coins": 1677,
-        "cards_total": 5,
+        "cards_total": 3,
         "drops_today": 2,
         "quests_checked_date": "2026-12-29",
         "last_ip": "77.111.244.37",
@@ -864,14 +909,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 12:00:42",
+          "ts": "2026-12-29 12:06:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594060190376321/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2544,
+            "coins": 2554,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -881,6 +926,16 @@
               "C": 0,
               "D": 1,
               "F": 3
+            },
+            "shards_total": 1,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 1,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -1080,9 +1135,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:50:36",
+          "ts": "2026-12-29 12:05:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594060190376321/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1097,6 +1152,16 @@
               "C": 0,
               "D": 2,
               "F": 3
+            },
+            "shards_total": 0,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -1292,9 +1357,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:03:59",
+          "ts": "2026-12-29 12:06:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180108687761842/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1309,6 +1374,16 @@
               "C": 0,
               "D": 2,
               "F": 2
+            },
+            "shards_total": 1,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 1,
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -1508,23 +1583,33 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 11:16:08",
+          "ts": "2026-12-29 12:06:31",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1667,
-            "cards_total": 4,
+            "coins": 1677,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
+              "D": 1,
+              "F": 1
+            },
+            "shards_total": 1,
+            "shards": {
+              "R": 0,
+              "S": 0,
+              "A": 0,
+              "B": 0,
+              "C": 1,
               "D": 0,
-              "F": 4
+              "F": 0
             },
             "viewer_errs": []
           }
@@ -1635,19 +1720,19 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-29 11:16:05",
+          "ts": "2026-12-29 12:06:27",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 0
+            "forged": 1,
+            "used_today": 1,
+            "available": 4
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 11:04:56",
+          "ts": "2026-12-29 12:06:22",
           "ok": true,
-          "url": "https://senkuro.com/contests/pending-cards",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active_executed": [
               "share_titles",
@@ -1668,7 +1753,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 11:04:54",
+          "ts": "2026-12-29 12:06:22",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -1709,11 +1794,11 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1667,
-        "cards_total": 4,
+        "coins": 1677,
+        "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     }

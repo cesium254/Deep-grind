@@ -11,39 +11,40 @@
     "order_by",
     "apotheosis",
     "the-devil-butler",
-    "wu-lian-dian-feng"
+    "wu-lian-dian-feng",
+    "xing-wu-shen-jue"
   ],
   "promo_queue": [],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
       "level": 0,
-      "coins": 1667,
+      "coins": 1677,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
-        "F": 4
+        "D": 1,
+        "F": 1
       },
       "last_drop_ts": 1798535761.68559,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-29",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798535768.085408,
+      "last_active_ts": 1798538791.4551167,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798535768.0854053,
+      "last_ip": "77.111.246.26",
+      "last_sync_ts": 1798538791.455115,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -51,12 +52,22 @@
         "like_comments": 20,
         "contest_votes": 25,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "F": 0
+      },
+      "forge_crafts_today": 1
     },
     "acc_5": {
       "slug": "sunni",
       "level": 1,
-      "coins": 2544,
+      "coins": 2554,
       "cards": {
         "R": 0,
         "S": 0,
@@ -66,7 +77,7 @@
         "D": 1,
         "F": 3
       },
-      "last_drop_ts": 1798538438.3127103,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-29",
@@ -78,10 +89,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798538442.500707,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-      "last_ip": "77.111.246.18",
-      "last_sync_ts": 1798538442.500706,
+      "last_ip": "77.111.246.14",
+      "last_sync_ts": 1798538760.2258706,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -89,7 +100,17 @@
         "like_comments": 10,
         "contest_votes": 10,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     },
     "acc_4": {
       "slug": "longer",
@@ -104,7 +125,7 @@
         "D": 1,
         "F": 3
       },
-      "last_drop_ts": 1798538437.363422,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-29",
@@ -116,10 +137,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798538441.802744,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-      "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798538441.8027427,
+      "last_ip": "77.111.246.126",
+      "last_sync_ts": 1798538760.8737202,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -127,7 +148,17 @@
         "like_comments": 10,
         "contest_votes": 10,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     },
     "acc_7": {
       "slug": "macler",
@@ -142,7 +173,7 @@
         "D": 2,
         "F": 2
       },
-      "last_drop_ts": 1798535038.5102658,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-29",
@@ -154,10 +185,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798535039.9365475,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-      "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798535039.9365454,
+      "last_ip": "77.111.246.24",
+      "last_sync_ts": 1798538760.945316,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -165,7 +196,17 @@
         "like_comments": 10,
         "contest_votes": 10,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     },
     "acc_3": {
       "slug": "vortex",
@@ -180,7 +221,7 @@
         "D": 1,
         "F": 3
       },
-      "last_drop_ts": 1798535027.9046628,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-29",
@@ -192,10 +233,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798535032.0385144,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-      "last_ip": "77.111.246.21",
-      "last_sync_ts": 1798535032.0385127,
+      "last_ip": "77.111.244.209",
+      "last_sync_ts": 1798538763.7277193,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -203,7 +244,17 @@
         "like_comments": 10,
         "contest_votes": 10,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     },
     "acc_1": {
       "slug": "veter",
@@ -215,33 +266,43 @@
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
-        "F": 5
+        "D": 1,
+        "F": 2
       },
       "last_drop_ts": 1798533779.2655852,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-29",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798533784.9565563,
+      "last_active_ts": 1798538827.1384923,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798533784.9565554,
+      "last_sync_ts": 1798538827.1384916,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
         "share_titles": 10,
-        "like_comments": 10,
-        "contest_votes": 10,
+        "like_comments": 20,
+        "contest_votes": 18,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "F": 0
+      },
+      "forge_crafts_today": 1
     },
     "acc_2": {
       "slug": "sadly",
@@ -256,7 +317,7 @@
         "D": 2,
         "F": 3
       },
-      "last_drop_ts": 1798535037.150691,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2026-12-29",
@@ -268,10 +329,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798535052.175688,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-      "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798535052.1756866,
+      "last_ip": "77.111.244.210",
+      "last_sync_ts": 1798538763.6615086,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -279,7 +340,17 @@
         "like_comments": 20,
         "contest_votes": 25,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     },
     "acc_6": {
       "slug": "forge99",
@@ -294,7 +365,7 @@
         "D": 2,
         "F": 3
       },
-      "last_drop_ts": 1798537831.329121,
+      "last_drop_ts": 0.0,
       "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2026-12-29",
@@ -306,10 +377,10 @@
       "title_cooldowns": {},
       "last_active_ts": 1798537836.4159389,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798537836.4159381,
+      "last_ip": "77.111.246.25",
+      "last_sync_ts": 1798538759.114734,
       "next_retry_ts": 0.0,
-      "needs_live_reconcile": true,
+      "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
         "subscribe_team": 1,
@@ -317,7 +388,17 @@
         "like_comments": 20,
         "contest_votes": 25,
         "add_bookmark": 1
-      }
+      },
+      "shards": {
+        "R": 0,
+        "S": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "F": 0
+      },
+      "toolbar_miss_counts": {}
     }
   },
   "daily_baseline": {

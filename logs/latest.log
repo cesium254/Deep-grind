@@ -2802,3 +2802,43 @@ Call log:
 [2026-12-29 12:03:56] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
 [2026-12-29 12:04:23] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.14
 [2026-12-29 12:04:50] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.25
+[2026-12-29 12:05:17] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.24
+[2026-12-29 12:05:45] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.26
+[2026-12-29 12:05:59] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2544 | Cards: 5 (S:0 A:0 B:0 C:0 D:2 F:3)
+[2026-12-29 12:06:00] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2554 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3) | Shards: 1
+[2026-12-29 12:06:00] [INFO] [acc_4] (longer) Lv.1 | Coins: 2554 | Cards: 4 (S:0 A:0 B:0 C:0 D:1 F:3) | Shards: 1
+[2026-12-29 12:06:00] [INFO] [acc_7] (macler) Lv.1 | Coins: 2554 | Cards: 4 (S:0 A:0 B:0 C:0 D:2 F:2) | Shards: 1
+[2026-12-29 12:06:02] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:02] [INFO] [acc_6] Live reconcile complete: live_cards=5, drops_today=2.
+[2026-12-29 12:06:03] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2544 | Cards: 5 (S:0 A:0 B:0 C:0 D:2 F:3)
+[2026-12-29 12:06:03] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2544 | Cards: 5 (S:0 A:0 B:0 C:1 D:1 F:3)
+[2026-12-29 12:06:04] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:04] [INFO] [acc_5] Live reconcile complete: live_cards=4, drops_today=2.
+[2026-12-29 12:06:04] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:04] [INFO] [acc_7] Live reconcile complete: live_cards=4, drops_today=2.
+[2026-12-29 12:06:04] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:04] [INFO] [acc_4] Live reconcile complete: live_cards=4, drops_today=2.
+[2026-12-29 12:06:07] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:07] [INFO] [acc_3] Live reconcile complete: live_cards=5, drops_today=2.
+[2026-12-29 12:06:07] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-29 12:06:07] [INFO] [acc_2] Live reconcile complete: live_cards=5, drops_today=2.
+[2026-12-29 12:06:08] [INFO] [acc_1] (veter) Lv.0 | Coins: 1677 | Cards: 5 (S:0 A:0 B:0 C:0 D:0 F:5)
+[2026-12-29 12:06:08] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1677 | Cards: 4 (S:0 A:0 B:0 C:0 D:0 F:4) | Shards: 1
+[2026-12-29 12:06:12] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=60m ago.
+[2026-12-29 12:06:12] [INFO] [acc_1] Live reconcile complete: live_cards=5, drops_today=2.
+[2026-12-29 12:06:12] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=50m ago.
+[2026-12-29 12:06:12] [INFO] [acc_8] Live reconcile complete: live_cards=4, drops_today=2.
+[2026-12-29 12:06:16] [INFO] [acc_6] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:17] [INFO] [acc_5] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:18] [INFO] [acc_4] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:20] [INFO] [acc_7] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:21] [INFO] [acc_3] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:22] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'like_comments': 10, 'contest_votes': 6}
+[2026-12-29 12:06:23] [INFO] [acc_2] Cleaned blacklisted bookmark from DB: xing-wu-shen-jue
+[2026-12-29 12:06:23] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'like_comments': 10, 'contest_votes': 8}
+[2026-12-29 12:06:27] [INFO] [acc_8] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:06:31] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1677 | Cards: 2 (S:0 A:0 B:0 C:0 D:1 F:1) | Shards: 1
+[2026-12-29 12:06:34] [INFO] [acc_1] Quest done: liked 10 comments.
+[2026-12-29 12:06:58] [INFO] [acc_1] Quest done: voted 8 times in card contest.
+[2026-12-29 12:07:03] [INFO] [acc_1] Forged 3xF upgrade via GraphQL (left=4).
+[2026-12-29 12:07:07] [INFO] [acc_1] (veter) Lv.0 | Coins: 1677 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2)
