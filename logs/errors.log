@@ -3228,3 +3228,5 @@ Call log:
 [2026-12-30 13:25:17] [WARN] [acc_6] Session invalid during work cycle; clearing for immediate Camoufox re-login.
 [2026-12-30 13:25:17] [WARN] [acc_5] Session invalid during work cycle; clearing for immediate Camoufox re-login.
 [2026-12-30 13:25:17] [WARN] [acc_3] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:34:59] [WARN] [acc_6] Camoufox login did not succeed: CAMOUFOX_WAIT|https://sso.senkuro.org/auth/login?return_to=https%3A%2F%2Fsso.senkuro.org%2Foauth%2Fauthorize%3Fresponse_type%3Dcode%26client_id%3D4026531840100%26redirect_uri%3Dhttps%253A%252F%252Fsenkuro.com%252Fauth%252Foauth%252Fcallback%26scope%3Didentify%2Bemail%26state%3Drr11rQxpsrKMquj3p7mhz%257EiRKX3V7xQOCb%257E0JYy15Ae%26code_challenge%3DTHDjbAOmU-O_rq3Fcpp2nbGpQBtJzU15lFcKrd1tz3o%26code_challenge_method%3DS256%26granted%3Dfalse|Войти в аккаунт Напиши почту, на которой создавал аккаунт Войти Нет аккаунта? Создай его! или войди через Восстановить пароль
+[2026-12-30 13:34:59] [WARN] [acc_6] Login attempt 1/4 failed; rotating to fresh unique Opera VPN IP...
