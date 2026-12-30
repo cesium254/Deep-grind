@@ -1,11 +1,11 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-30 13:12:44",
+  "updated_at": "2026-12-30 13:16:42",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:07",
+          "ts": "2026-12-30 13:16:37",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -504,7 +504,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:07",
+          "ts": "2026-12-30 13:16:37",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1003,7 +1003,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:07",
+          "ts": "2026-12-30 13:16:38",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1493,7 +1493,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:07",
+          "ts": "2026-12-30 13:16:39",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -2491,7 +2491,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:06",
+          "ts": "2026-12-30 13:16:37",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -2981,7 +2981,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:08",
+          "ts": "2026-12-30 13:16:38",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -3480,7 +3480,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:09:13",
+          "ts": "2026-12-30 13:16:42",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
