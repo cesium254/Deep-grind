@@ -4,20 +4,6 @@
   "verified_after_run": true,
   "daily": [
     {
-      "title": "Завершить 3 задания",
-      "done": 2,
-      "target": 3,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Прочитать 15 глав манги",
-      "done": 5,
-      "target": 15,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
       "title": "Получить 5 лайков на комментарии",
       "done": 0,
       "target": 5,
@@ -36,6 +22,20 @@
       "done": 0,
       "target": 1,
       "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Завершить 3 задания",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Прочитать 15 глав манги",
+      "done": 1,
+      "target": 1,
+      "completed": true,
       "action": "passive_or_other"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 199,
+      "done": 210,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
@@ -128,17 +128,17 @@
     },
     {
       "title": "Собрать 70 выпадения карт",
-      "done": 7,
+      "done": 8,
       "target": 70,
       "completed": false,
       "action": "passive_or_other"
     }
   ],
   "plan_today": {
-    "share_titles": 10,
+    "share_titles": 0,
     "rate_titles": 0,
     "like_comments": 0,
-    "contest_votes": 10,
+    "contest_votes": 6,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 0
@@ -154,6 +154,6 @@
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "updated_at": "2026-12-30 14:02:45",
+  "updated_at": "2026-12-30 17:05:57",
   "version": "3.11"
 }

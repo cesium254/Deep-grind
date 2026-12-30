@@ -3640,3 +3640,20 @@ Call log:
 [2026-12-30 14:44:18] [INFO] [acc_3] Collected card drop (2-stage verified)!
 [2026-12-30 14:44:18] [INFO] [acc_3] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=1/4).
 [2026-12-30 14:44:20] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2609 | Cards: 6 (S:0 A:0 B:1 C:2 D:2 F:1)
+[2026-12-30 17:05:16] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-30 17:05:28] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2632 | Cards: 6 (S:0 A:0 B:1 C:2 D:2 F:1)
+[2026-12-30 17:05:29] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2631 | Cards: 3 (S:0 A:0 B:0 C:1 D:0 F:2) | Shards: 1
+[2026-12-30 17:05:29] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 2 (S:0 A:0 B:1 C:1 D:0 F:0)
+[2026-12-30 17:05:31] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
+[2026-12-30 17:05:37] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 6}
+[2026-12-30 17:05:38] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 6}
+[2026-12-30 17:05:39] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 6, 'contest_votes': 6}
+[2026-12-30 17:05:40] [INFO] [acc_3] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 17:05:40] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 6, 'contest_votes': 6}
+[2026-12-30 17:05:42] [INFO] [acc_1] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 17:05:42] [INFO] [acc_6] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 17:05:43] [INFO] [acc_7] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 17:05:54] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2632 | Cards: 6 (S:0 A:0 B:1 C:2 D:2 F:1)
+[2026-12-30 17:05:57] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2631 | Cards: 3 (S:0 A:0 B:0 C:1 D:0 F:2) | Shards: 1
+[2026-12-30 17:05:57] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 2 (S:0 A:0 B:1 C:1 D:0 F:0)
+[2026-12-30 17:05:58] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
