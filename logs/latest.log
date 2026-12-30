@@ -3572,3 +3572,28 @@ Call log:
 [2026-12-30 14:00:56] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
 [2026-12-30 14:00:57] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
 [2026-12-30 14:00:58] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:01:04] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:01:57] [INFO] [acc_2] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:02] [INFO] [acc_4] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:04] [INFO] [acc_5] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:05] [INFO] [acc_6] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:06] [INFO] [acc_3] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:06] [INFO] [acc_1] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:08] [INFO] [acc_7] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:16] [INFO] [acc_8] Quest done: rate=False, share=True on 10 titles.
+[2026-12-30 14:02:19] [INFO] [acc_6] Contest empty after 5 votes; will retry with next 3h farm cycle.
+[2026-12-30 14:02:23] [INFO] [acc_3] Contest empty after 6 votes; will retry with next 3h farm cycle.
+[2026-12-30 14:02:24] [INFO] [acc_2] Quest done: voted 10 times in card contest.
+[2026-12-30 14:02:28] [INFO] [acc_4] Quest done: voted 10 times in card contest.
+[2026-12-30 14:02:31] [INFO] [acc_1] Contest empty after 9 votes; will retry with next 3h farm cycle.
+[2026-12-30 14:02:32] [INFO] [acc_7] Contest empty after 8 votes; will retry with next 3h farm cycle.
+[2026-12-30 14:02:33] [INFO] [acc_5] Quest done: voted 10 times in card contest.
+[2026-12-30 14:02:35] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2589 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1) | Shards: 1
+[2026-12-30 14:02:38] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2589 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1) | Shards: 1
+[2026-12-30 14:02:40] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2590 | Cards: 5 (S:0 A:0 B:1 C:2 D:2 F:0)
+[2026-12-30 14:02:42] [INFO] [acc_8] Quest done: voted 10 times in card contest.
+[2026-12-30 14:02:43] [INFO] [acc_4] (longer) Lv.1 | Coins: 2600 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 2
+[2026-12-30 14:02:46] [INFO] [acc_1] (veter) Lv.1 | Coins: 2600 | Cards: 3 (S:0 A:0 B:1 C:0 D:2 F:0)
+[2026-12-30 14:02:47] [INFO] [acc_7] (macler) Lv.1 | Coins: 2600 | Cards: 2 (S:0 A:0 B:0 C:1 D:0 F:1) | Shards: 1
+[2026-12-30 14:02:49] [INFO] [acc_5] (sunni) Lv.1 | Coins: 2600 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 1
+[2026-12-30 14:02:56] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1712 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2) | Shards: 2

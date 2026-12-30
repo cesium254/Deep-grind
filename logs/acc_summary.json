@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 14:00:58",
+  "updated_at": "2026-12-30 14:02:56",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:36",
+          "ts": "2026-12-30 14:02:43",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2586,
+            "coins": 2600,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -151,7 +151,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:02",
+          "ts": "2026-12-30 14:02:42",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -161,7 +161,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 19:12:55",
+          "ts": "2026-12-30 14:02:41",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -343,20 +343,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "longer",
+        "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
+        "level": 1,
+        "coins": 2600,
+        "cards_total": 3,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.10",
+        "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:37",
+          "ts": "2026-12-30 14:02:40",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2576,
+            "coins": 2590,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -495,7 +503,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:01",
+          "ts": "2026-12-30 14:02:39",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -505,7 +513,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 19:21:35",
+          "ts": "2026-12-30 14:02:38",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -687,20 +695,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "vortex",
+        "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
+        "level": 1,
+        "coins": 2590,
+        "cards_total": 5,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.126",
+        "session_ok": true
       }
     },
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:32",
+          "ts": "2026-12-30 14:02:38",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2575,
+            "coins": 2589,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -839,7 +855,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:04",
+          "ts": "2026-12-30 14:02:38",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -849,7 +865,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 16:05:59",
+          "ts": "2026-12-30 14:02:36",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -1022,20 +1038,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "sadly",
+        "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
+        "level": 1,
+        "coins": 2589,
+        "cards_total": 2,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.244.210",
+        "session_ok": true
       }
     },
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:35",
+          "ts": "2026-12-30 14:02:46",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 2586,
+            "coins": 2600,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1174,7 +1198,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:02",
+          "ts": "2026-12-30 14:02:45",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1184,7 +1208,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 19:21:38",
+          "ts": "2026-12-30 14:02:44",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1366,20 +1390,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "veter",
+        "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
+        "level": 1,
+        "coins": 2600,
+        "cards_total": 3,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.244.37",
+        "session_ok": true
       }
     },
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:34",
+          "ts": "2026-12-30 14:02:49",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2586,
+            "coins": 2600,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1518,7 +1550,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:12:44",
+          "ts": "2026-12-30 14:02:48",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1528,7 +1560,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 19:20:27",
+          "ts": "2026-12-30 14:02:47",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -1710,20 +1742,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "sunni",
+        "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
+        "level": 1,
+        "coins": 2600,
+        "cards_total": 4,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.14",
+        "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:37",
+          "ts": "2026-12-30 14:02:35",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2575,
+            "coins": 2589,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1862,7 +1902,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:00",
+          "ts": "2026-12-30 14:02:34",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1872,7 +1912,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 16:05:49",
+          "ts": "2026-12-30 14:02:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2045,20 +2085,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "forge99",
+        "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
+        "level": 1,
+        "coins": 2589,
+        "cards_total": 2,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.17",
+        "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:38",
+          "ts": "2026-12-30 14:02:47",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2586,
+            "coins": 2600,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -2197,17 +2245,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:05:59",
+          "ts": "2026-12-30 14:02:46",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "used_today": 2,
+            "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 19:21:35",
+          "ts": "2026-12-30 14:02:45",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2389,20 +2437,28 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "macler",
+        "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
+        "level": 1,
+        "coins": 2600,
+        "cards_total": 2,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.21",
+        "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:41:47",
+          "ts": "2026-12-30 14:02:56",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1698,
+            "coins": 1712,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -2541,7 +2597,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 13:06:01",
+          "ts": "2026-12-30 14:02:53",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2551,7 +2607,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-29 15:46:58",
+          "ts": "2026-12-30 14:02:52",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2573,7 +2629,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 15:46:58",
+          "ts": "2026-12-30 14:01:04",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2582,10 +2638,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -2724,7 +2780,15 @@
         }
       },
       "meta": {
-        "session_ok": false
+        "slug": "natervibe",
+        "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
+        "level": 0,
+        "coins": 1712,
+        "cards_total": 3,
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-30",
+        "last_ip": "77.111.246.26",
+        "session_ok": true
       }
     }
   }
