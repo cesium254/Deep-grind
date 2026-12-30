@@ -1,6 +1,6 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-30 12:53:37",
+  "updated_at": "2026-12-30 13:00:12",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2024,7 +2024,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-30 12:48:01",
+          "ts": "2026-12-30 13:00:03",
           "ok": false,
           "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
@@ -2033,7 +2033,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-30 12:48:14",
+          "ts": "2026-12-30 13:00:11",
           "ok": false,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -2138,7 +2138,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 12:48:15",
+          "ts": "2026-12-30 13:00:12",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -2159,7 +2159,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 12:48:03",
+          "ts": "2026-12-30 13:00:05",
           "ok": false,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -2265,7 +2265,7 @@
           }
         },
         "bookmarks_exc": {
-          "ts": "2026-12-30 12:46:57",
+          "ts": "2026-12-30 12:58:59",
           "ok": false,
           "url": "https://senkuro.com/manga/quanzhi-fashi",
           "detail": {
@@ -2372,7 +2372,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 12:48:14",
+        "ts": "2026-12-30 13:00:11",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/sunni",
         "detail": {
