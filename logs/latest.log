@@ -3664,3 +3664,4 @@ Call log:
 [2026-12-30 17:37:33] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0)
 [2026-12-30 17:37:52] [INFO] [acc_7] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=1/5).
 [2026-12-30 17:37:54] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 17:38:26] [INFO] === Deep Grind v3.11 session ended cleanly ===
