@@ -19,7 +19,7 @@
     "acc_8": {
       "slug": "natervibe",
       "level": 0,
-      "coins": 1687,
+      "coins": 0,
       "cards": {
         "R": 0,
         "S": 0,
@@ -30,20 +30,20 @@
         "F": 2
       },
       "last_drop_ts": 1798563626.461944,
-      "drops_today": 4,
-      "drops_target": 5,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 1,
+      "drops_today": 0,
+      "drops_target": 4,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798563629.280606,
+      "last_active_ts": 1798607118.0845537,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798563629.2806036,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.246.17",
+      "last_sync_ts": 1798607001.9107773,
+      "next_retry_ts": 1798607717.5460703,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -62,7 +62,7 @@
         "D": 1,
         "F": 0
       },
-      "forge_crafts_today": 1,
+      "forge_crafts_today": 0,
       "toolbar_miss_counts": {}
     },
     "acc_5": {
@@ -79,20 +79,20 @@
         "F": 1
       },
       "last_drop_ts": 1798565830.7654645,
-      "drops_today": 4,
-      "drops_target": 4,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 1,
+      "drops_today": 0,
+      "drops_target": 5,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 1798575735.5156393,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798565832.013423,
+      "last_active_ts": 1798607115.7436328,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-      "last_ip": "77.111.246.25",
-      "last_sync_ts": 1798565832.0134215,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.246.10",
+      "last_sync_ts": 1798606996.7146807,
+      "next_retry_ts": 1798607715.104352,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -112,7 +112,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 1
+      "forge_crafts_today": 0
     },
     "acc_4": {
       "slug": "longer",
@@ -128,20 +128,20 @@
         "F": 1
       },
       "last_drop_ts": 1798564352.092055,
-      "drops_today": 4,
+      "drops_today": 0,
       "drops_target": 4,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 1,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 1798575282.090888,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798564376.605471,
+      "last_active_ts": 1798607113.4764845,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-      "last_ip": "77.111.246.27",
-      "last_sync_ts": 1798564376.6054697,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.246.126",
+      "last_sync_ts": 1798606995.4105482,
+      "next_retry_ts": 1798607712.6572533,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -161,7 +161,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 1
+      "forge_crafts_today": 0
     },
     "acc_7": {
       "slug": "macler",
@@ -177,20 +177,20 @@
         "F": 1
       },
       "last_drop_ts": 1798562617.275291,
-      "drops_today": 4,
+      "drops_today": 0,
       "drops_target": 5,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 2,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 1798575804.1476445,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798564897.2001345,
+      "last_active_ts": 1798607114.310225,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-      "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798564897.2001328,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.246.18",
+      "last_sync_ts": 1798606995.8063588,
+      "next_retry_ts": 1798607713.5386884,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -210,7 +210,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 2
+      "forge_crafts_today": 0
     },
     "acc_3": {
       "slug": "vortex",
@@ -226,20 +226,20 @@
         "F": 0
       },
       "last_drop_ts": 1798560523.4438052,
-      "drops_today": 4,
-      "drops_target": 5,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 1,
+      "drops_today": 0,
+      "drops_target": 4,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 1798575803.563475,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798564896.806266,
+      "last_active_ts": 1798607116.2911112,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-      "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798564896.8062644,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.244.209",
+      "last_sync_ts": 1798606997.43269,
+      "next_retry_ts": 1798607715.4317825,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -259,7 +259,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 1
+      "forge_crafts_today": 0
     },
     "acc_1": {
       "slug": "veter",
@@ -275,20 +275,20 @@
         "F": 0
       },
       "last_drop_ts": 1798560588.7480428,
-      "drops_today": 4,
-      "drops_target": 5,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 2,
+      "drops_today": 0,
+      "drops_target": 4,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 1798575805.0724745,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798564899.6861556,
+      "last_active_ts": 1798607117.025631,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798564899.6861546,
-      "next_retry_ts": 0.0,
+      "last_sync_ts": 1798606996.5413187,
+      "next_retry_ts": 1798607716.1814518,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -307,7 +307,7 @@
         "D": 0,
         "F": 0
       },
-      "forge_crafts_today": 2,
+      "forge_crafts_today": 0,
       "toolbar_miss_counts": {}
     },
     "acc_2": {
@@ -324,20 +324,20 @@
         "F": 1
       },
       "last_drop_ts": 1798560528.1979058,
-      "drops_today": 4,
+      "drops_today": 0,
       "drops_target": 4,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 2,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798560529.9238422,
+      "last_active_ts": 1798607114.1119254,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798560529.923841,
-      "next_retry_ts": 0.0,
+      "last_sync_ts": 1798606997.2562854,
+      "next_retry_ts": 1798607713.1142013,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -357,7 +357,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 2
+      "forge_crafts_today": 0
     },
     "acc_6": {
       "slug": "forge99",
@@ -373,20 +373,20 @@
         "F": 1
       },
       "last_drop_ts": 1798563291.9307947,
-      "drops_today": 4,
-      "drops_target": 5,
-      "drops_date": "2026-12-29",
-      "forge_used_today": 2,
+      "drops_today": 0,
+      "drops_target": 4,
+      "drops_date": "2026-12-30",
+      "forge_used_today": 0,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-29",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798563293.5882568,
+      "last_active_ts": 1798607115.153553,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798563293.5882556,
-      "next_retry_ts": 0.0,
+      "last_ip": "77.111.246.14",
+      "last_sync_ts": 1798606996.6244106,
+      "next_retry_ts": 1798607714.363508,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -406,7 +406,7 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 2
+      "forge_crafts_today": 0
     }
   },
   "daily_baseline": {
