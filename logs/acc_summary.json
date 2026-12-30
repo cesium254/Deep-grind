@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 13:28:50",
+  "updated_at": "2026-12-30 13:30:09",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -873,6 +873,14 @@
               ],
               "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
             }
+          }
+        },
+        "login_camoufox": {
+          "ts": "2026-12-30 13:30:09",
+          "ok": true,
+          "url": "https://senkuro.com/",
+          "detail": {
+            "ip": "77.111.246.126"
           }
         }
       },
