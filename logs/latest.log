@@ -3482,3 +3482,9 @@ Call log:
 [2026-12-30 13:25:17] [WARN] [acc_3] Session invalid during work cycle; clearing for immediate Camoufox re-login.
 [2026-12-30 13:26:52] [INFO] === Deep Grind v3.11 started (event=push) | Accounts: 8 | Saved sessions: 0 | Parallel workers: 8 ===
 [2026-12-30 13:26:52] [INFO] Version upgrade 3.10 -> 3.11: queued live reconciliation (cards, cooldown, quests) on all accounts.
+[2026-12-30 13:26:56] [INFO] Phase 1 (Bootstrap login): 8 account(s) need login in order 1->8: ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-30 13:27:03] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-30 13:27:04] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-30 13:27:04] [INFO] [acc_1] Starting Camoufox anti-detect Firefox login v2.3 (proxy=http://127.0.0.1:18082)...
+[2026-12-30 13:27:45] [INFO] [acc_1] Camoufox login SUCCEEDED! (token len=400)
+[2026-12-30 13:27:53] [INFO] [acc_1] Session verified on senkuro.com and saved to sessions.enc.
