@@ -3220,3 +3220,11 @@ Call log:
      - retrying click action
        - waiting 500ms
 
+[2026-12-30 13:25:15] [WARN] [acc_1] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:15] [WARN] [acc_4] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:16] [WARN] [acc_2] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:16] [WARN] [acc_7] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:16] [WARN] [acc_8] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:17] [WARN] [acc_6] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:17] [WARN] [acc_5] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:25:17] [WARN] [acc_3] Session invalid during work cycle; clearing for immediate Camoufox re-login.

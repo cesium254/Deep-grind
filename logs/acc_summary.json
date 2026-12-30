@@ -1,6 +1,6 @@
 {
-  "version": "3.9",
-  "updated_at": "2026-12-30 13:17:21",
+  "version": "3.10",
+  "updated_at": "2026-12-30 13:25:17",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -491,15 +491,7 @@
         }
       },
       "meta": {
-        "slug": "longer",
-        "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-        "level": 1,
-        "coins": 2575,
-        "cards_total": 3,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.25",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_3": {
@@ -991,15 +983,7 @@
         }
       },
       "meta": {
-        "slug": "vortex",
-        "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-        "level": 1,
-        "coins": 2565,
-        "cards_total": 5,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.126",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_2": {
@@ -1482,15 +1466,7 @@
         }
       },
       "meta": {
-        "slug": "sadly",
-        "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-        "level": 1,
-        "coins": 2564,
-        "cards_total": 2,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.244.210",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_1": {
@@ -1982,15 +1958,7 @@
         }
       },
       "meta": {
-        "slug": "veter",
-        "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
-        "level": 1,
-        "coins": 2575,
-        "cards_total": 3,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.244.37",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_5": {
@@ -2481,15 +2449,7 @@
         }
       },
       "meta": {
-        "slug": "sunni",
-        "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-        "level": 1,
-        "coins": 2575,
-        "cards_total": 4,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.244.209",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_6": {
@@ -2972,15 +2932,7 @@
         }
       },
       "meta": {
-        "slug": "forge99",
-        "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-        "level": 1,
-        "coins": 2554,
-        "cards_total": 2,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.10",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_7": {
@@ -3472,15 +3424,7 @@
         }
       },
       "meta": {
-        "slug": "macler",
-        "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-        "level": 1,
-        "coins": 2575,
-        "cards_total": 2,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.14",
-        "session_ok": true
+        "session_ok": false
       }
     },
     "acc_8": {
@@ -3963,15 +3907,7 @@
         }
       },
       "meta": {
-        "slug": "natervibe",
-        "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-        "level": 0,
-        "coins": 0,
-        "cards_total": 3,
-        "drops_today": 0,
-        "quests_checked_date": "2026-12-29",
-        "last_ip": "77.111.246.28",
-        "session_ok": true
+        "session_ok": false
       }
     }
   }
