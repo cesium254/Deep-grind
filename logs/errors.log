@@ -2020,3 +2020,19 @@ Call log:
      - retrying click action
        - waiting 500ms
 
+[2026-12-30 08:38:33] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:33] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:34] [WARN] [acc_2] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:36] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:36] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:36] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:36] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:37] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 08:38:41] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:43] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:43] [WARN] [acc_6] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:43] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:44] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:45] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:45] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:38:45] [WARN] [acc_2] Could not open profile menu for quests; skipping quests this pass.
