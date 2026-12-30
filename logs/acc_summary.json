@@ -1,13 +1,13 @@
 {
   "version": "3.9",
-  "updated_at": "2026-12-29 19:37:12",
+  "updated_at": "2026-12-30 07:04:02",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:12:56",
+          "ts": "2026-12-30 07:03:15",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -206,17 +206,218 @@
             "liked": 10,
             "target": 10
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:57",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 131,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 248,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 582,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 679,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 788,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1267,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1307,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1296,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1264,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 18:42:41",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+        "ts": "2026-12-30 07:03:57",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 2,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 131,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 248,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 582,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 679,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 788,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1267,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1307,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1296,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1264,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -234,9 +435,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:21:36",
+          "ts": "2026-12-30 07:03:17",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -435,17 +636,218 @@
             "liked": 10,
             "target": 10
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:59",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 83,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 200,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 534,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 631,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 740,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1219,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1259,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1248,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1216,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:05:37",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/4",
+        "ts": "2026-12-30 07:03:59",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 17,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 83,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 200,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 534,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 631,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 740,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1219,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1259,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1248,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1216,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -463,9 +865,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:08:49",
+          "ts": "2026-12-30 07:03:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/13",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -655,17 +1057,218 @@
               "monthly": 5
             }
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:58",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 46,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 163,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 497,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 594,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 703,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1182,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1222,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1211,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1179,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:05:47",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/5",
+        "ts": "2026-12-30 07:03:58",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 16,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 46,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 163,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 497,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 594,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 703,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1182,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1222,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1211,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1179,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -683,9 +1286,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:21:39",
+          "ts": "2026-12-30 07:03:16",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -883,17 +1486,218 @@
             "liked": 10,
             "target": 10
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:57",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 20,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 137,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 454,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 551,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 660,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1122,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1162,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1150,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1118,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:06:03",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/3",
+        "ts": "2026-12-30 07:03:57",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "quanzhi-fashi",
-          "chapters": 17,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 20,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 137,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 454,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 551,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 660,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1122,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1162,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1150,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1118,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -911,9 +1715,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:37:12",
+          "ts": "2026-12-30 07:03:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183371738833330/pages/11",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
@@ -1112,17 +1916,218 @@
             "liked": 10,
             "target": 10
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:59",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 163,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 280,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 614,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 711,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 820,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1299,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1339,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1328,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1296,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 19:20:04",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+        "ts": "2026-12-30 07:03:59",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 2,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 163,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 280,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 614,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 711,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 820,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1299,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1339,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1328,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1296,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -1140,9 +2145,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 18:54:53",
+          "ts": "2026-12-30 07:03:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180111019794866/pages/11",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1332,17 +2337,218 @@
               "monthly": 5
             }
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:58",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 43,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 160,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 494,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 591,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 700,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1179,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1219,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1208,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1176,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:26:09",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+        "ts": "2026-12-30 07:03:58",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 2,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 43,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 160,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 494,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 591,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 700,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1179,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1219,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1208,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1176,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -1360,9 +2566,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:21:37",
+          "ts": "2026-12-30 07:03:15",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -1561,17 +2767,218 @@
             "liked": 10,
             "target": 10
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:03:57",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 20,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 137,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 454,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 551,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 660,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1122,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1162,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1150,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1118,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 16:26:02",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/9",
+        "ts": "2026-12-30 07:03:57",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 17,
-          "drop_clicked": false,
-          "drops_today": 3
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 20,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 137,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 454,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 551,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 660,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1122,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1162,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1150,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1118,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
@@ -1589,14 +2996,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-29 19:00:29",
+          "ts": "2026-12-30 07:03:21",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1687,
+            "coins": 0,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1781,17 +3188,218 @@
               "monthly": 5
             }
           }
+        },
+        "bookmarks_exc": {
+          "ts": "2026-12-30 07:04:02",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "detail": {
+            "slug": "quanzhi-fashi",
+            "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+            "dom": {
+              "title": "Читать Маг на полную ставку",
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Смена темы",
+                "Войти",
+                "Читать",
+                "Добавить в список",
+                "Поделиться",
+                "0+",
+                "ещё 16",
+                "Оценить",
+                "copy"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 83,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 200,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 534,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 631,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 740,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Смена темы",
+                  "x": 1219,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Войти",
+                  "x": 1259,
+                  "y": 10,
+                  "w": 83,
+                  "h": 36
+                },
+                {
+                  "t": "more info",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Оценить",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1248,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
+                },
+                {
+                  "t": "Все создатели",
+                  "x": 1216,
+                  "y": 1043,
+                  "w": 127,
+                  "h": 24
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+            }
+          }
         }
       },
       "last_error": {
-        "ts": "2026-12-29 15:18:46",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000409428380/pages/2",
+        "ts": "2026-12-30 07:04:02",
+        "step": "bookmarks_exc",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 4,
-          "drop_clicked": false,
-          "drops_today": 2
+          "slug": "quanzhi-fashi",
+          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
+          "dom": {
+            "title": "Читать Маг на полную ставку",
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Смена темы",
+              "Войти",
+              "Читать",
+              "Добавить в список",
+              "Поделиться",
+              "0+",
+              "ещё 16",
+              "Оценить",
+              "copy"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 83,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 200,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 534,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 631,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 740,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Смена темы",
+                "x": 1219,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Войти",
+                "x": 1259,
+                "y": 10,
+                "w": 83,
+                "h": 36
+              },
+              {
+                "t": "more info",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Оценить",
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1248,
+                "y": 752,
+                "w": 95,
+                "h": 24
+              },
+              {
+                "t": "Все создатели",
+                "x": 1216,
+                "y": 1043,
+                "w": 127,
+                "h": 24
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
+          }
         }
       },
       "meta": {
