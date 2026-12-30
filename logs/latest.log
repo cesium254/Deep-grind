@@ -3622,3 +3622,4 @@ Call log:
 [2026-12-30 14:22:56] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 14:22:56] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 14:22:57] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:33:46] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6']
