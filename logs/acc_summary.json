@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 14:16:38",
+  "updated_at": "2026-12-30 14:20:19",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2451,23 +2451,23 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:02:56",
+          "ts": "2026-12-30 14:20:19",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 1712,
-            "cards_total": 3,
+            "coins": 1731,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
-              "F": 2
+              "D": 2,
+              "F": 0
             },
             "shards_total": 2,
             "shards": {
@@ -2597,13 +2597,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:02:53",
+          "ts": "2026-12-30 14:20:16",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382827057537/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "forged": 1,
+            "used_today": 1,
+            "available": 4
           }
         },
         "quests_done": {
@@ -2618,14 +2618,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:00:50",
-          "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+          "ts": "2026-12-30 14:20:12",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382407627137/pages/12",
           "detail": {
-            "title": "kaiju-yizuo-shan",
-            "chapters": 2,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 13,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2783,9 +2783,9 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1712,
-        "cards_total": 3,
-        "drops_today": 0,
+        "coins": 1731,
+        "cards_total": 2,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.26",
         "session_ok": true

@@ -19,30 +19,30 @@
     "acc_8": {
       "slug": "natervibe",
       "level": 0,
-      "coins": 1712,
+      "coins": 1731,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 1,
-        "F": 2
+        "D": 2,
+        "F": 0
       },
-      "last_drop_ts": 0.0,
-      "drops_today": 0,
+      "last_drop_ts": 1798633212.087198,
+      "drops_today": 1,
       "drops_target": 4,
       "drops_date": "2026-12-30",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2026-12-30",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798632176.3191712,
+      "last_active_ts": 1798633219.319532,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798632176.31917,
+      "last_sync_ts": 1798633219.3195305,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -59,7 +59,7 @@
         "D": 1,
         "F": 0
       },
-      "forge_crafts_today": 0,
+      "forge_crafts_today": 1,
       "toolbar_miss_counts": {}
     },
     "acc_5": {
