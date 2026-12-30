@@ -3461,3 +3461,13 @@ Call log:
 [2026-12-30 13:19:36] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.210
 [2026-12-30 13:20:02] [INFO] [acc_3] Opera VPN ready (AM #1) on :18084 -> IP 77.111.246.126
 [2026-12-30 13:20:28] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.17
+[2026-12-30 13:22:27] [INFO] === Deep Grind v3.10 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-30 13:22:28] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-30 13:22:28] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-30 13:22:29] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-30 13:22:30] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.210
+[2026-12-30 13:22:54] [INFO] [acc_3] Opera VPN ready (AM #1) on :18084 -> IP 77.111.246.10
+[2026-12-30 13:23:09] [INFO] [acc_4] Opera VPN ready (EU #2) on :18085 -> IP 77.111.244.209
+[2026-12-30 13:23:33] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.126
+[2026-12-30 13:23:58] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.14
+[2026-12-30 13:24:22] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.17
