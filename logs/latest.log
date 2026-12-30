@@ -3453,3 +3453,5 @@ Call log:
      - retrying click action
        - waiting 500ms
 
+[2026-12-30 13:19:31] [INFO] === Deep Grind v3.10 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-30 13:19:31] [INFO] Version upgrade 3.9 -> 3.10: queued live reconciliation (cards, cooldown, quests) on all accounts.
