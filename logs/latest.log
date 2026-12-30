@@ -3710,3 +3710,6 @@ Call log:
 [2026-12-30 18:29:42] [INFO] [acc_8] Farming cycle done (title=martial-god-asura, chapters=7, drop_clicked=True, drops_today=2/4).
 [2026-12-30 18:29:45] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1798 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 2
 [2026-12-30 18:32:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3', 'acc_7']
+[2026-12-30 18:36:54] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-30 18:36:54] [INFO] [acc_7] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=2/5).
+[2026-12-30 18:36:56] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
