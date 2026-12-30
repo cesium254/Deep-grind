@@ -23,20 +23,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 270
     steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
       - name: Notify Telegram on new version push
         if: github.event_name == 'push'
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
         run: |
+          BOT_VER=$(python3 -c "import re; m = re.search(r'BOT_VERSION\s*=\s*"([^"]+)"', open('config.py').read()); print(m.group(1) if m else '3.10')" 2>/dev/null || echo "3.10")
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
-              --data-urlencode "text=🔄 Получена новая версия Deep Grind v3.9 — устанавливаю окружение (2-3 мин)..." >/dev/null || true
+              --data-urlencode "text=🔄 Получена новая версия Deep Grind v${BOT_VER} — устанавливаю окружение (2-3 мин)..." >/dev/null || true
           fi
-
-      - name: Checkout main
-        uses: actions/checkout@v4
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -95,7 +96,7 @@ jobs:
             git push -u origin db
           fi
 
-      - name: Run Deep Grind v3.9
+      - name: Run Deep Grind
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
