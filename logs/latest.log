@@ -3658,3 +3658,4 @@ Call log:
 [2026-12-30 17:05:57] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 2 (S:0 A:0 B:1 C:1 D:0 F:0)
 [2026-12-30 17:05:58] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
 [2026-12-30 17:18:49] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_7']
+[2026-12-30 17:28:16] [INFO] [acc_1] Autoscroll trong-sinh-do-thi-tu-tien: 8/25 chapters...
