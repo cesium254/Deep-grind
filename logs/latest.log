@@ -3601,3 +3601,10 @@ Call log:
 [2026-12-30 14:13:14] [INFO] [acc_7] Autoscroll quanzhi-fashi: 8/25 chapters...
 [2026-12-30 14:13:14] [INFO] [acc_1] Autoscroll martial-god-asura: 8/25 chapters...
 [2026-12-30 14:13:22] [INFO] [acc_8] Autoscroll trong-sinh-do-thi-tu-tien: 8/25 chapters...
+[2026-12-30 14:16:10] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-30 14:16:10] [INFO] [acc_1] Farming cycle done (title=martial-god-asura, chapters=10, drop_clicked=True, drops_today=1/4).
+[2026-12-30 14:16:14] [INFO] [acc_1] Forged 3xD upgrade via GraphQL (left=4).
+[2026-12-30 14:16:15] [INFO] [acc_1] (veter) Lv.1 | Coins: 2600 | Cards: 2 (S:0 A:0 B:1 C:1 D:0 F:0)
+[2026-12-30 14:16:36] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-30 14:16:36] [INFO] [acc_7] Farming cycle done (title=quanzhi-fashi, chapters=10, drop_clicked=True, drops_today=1/5).
+[2026-12-30 14:16:38] [INFO] [acc_7] (macler) Lv.1 | Coins: 2600 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
