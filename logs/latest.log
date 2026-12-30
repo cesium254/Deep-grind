@@ -3367,3 +3367,4 @@ Call log:
 [2026-12-30 07:05:15] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 07:05:16] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 07:05:17] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:16:04] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
