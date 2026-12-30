@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 17:05:58",
+  "updated_at": "2026-12-30 17:37:55",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1052,22 +1052,22 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 17:05:57",
+          "ts": "2026-12-30 17:37:33",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/13",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 2686,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 1,
               "C": 1,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "shards_total": 0,
@@ -1198,9 +1198,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:05:56",
+          "ts": "2026-12-30 17:37:32",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/13",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1219,14 +1219,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:16:10",
+          "ts": "2026-12-30 17:37:30",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331149924746754/pages/4",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/13",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 10,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1394,8 +1394,8 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 2686,
-        "cards_total": 2,
-        "drops_today": 1,
+        "cards_total": 3,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.244.37",
         "session_ok": true
@@ -2245,9 +2245,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:05:58",
+          "ts": "2026-12-30 17:37:55",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2266,13 +2266,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:16:36",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183371252294066/pages/10",
+          "ts": "2026-12-30 17:37:52",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 10,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -2426,14 +2426,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:00:44",
+        "ts": "2026-12-30 17:37:52",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {

@@ -3659,3 +3659,8 @@ Call log:
 [2026-12-30 17:05:58] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
 [2026-12-30 17:18:49] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_7']
 [2026-12-30 17:28:16] [INFO] [acc_1] Autoscroll trong-sinh-do-thi-tu-tien: 8/25 chapters...
+[2026-12-30 17:37:30] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-30 17:37:30] [INFO] [acc_1] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=2/4).
+[2026-12-30 17:37:33] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0)
+[2026-12-30 17:37:52] [INFO] [acc_7] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=1/5).
+[2026-12-30 17:37:54] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
