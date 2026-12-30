@@ -3830,3 +3830,4 @@ Call log:
 [2026-12-30 09:41:13] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
 [2026-12-30 09:41:14] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=unparsed.
 [2026-12-30 09:41:18] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 09:41:52] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_6', 'acc_7', 'acc_8']
