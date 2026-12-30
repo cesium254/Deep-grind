@@ -3549,3 +3549,26 @@ Call log:
 [2026-12-30 13:41:47] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1698 | Cards: 3 (S:0 A:0 B:0 C:0 D:1 F:2) | Shards: 2
 [2026-12-30 13:41:51] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 13:41:51] [INFO] [acc_8] Live reconcile complete: live_cards=3, drops_today=0.
+[2026-12-30 14:00:39] [INFO] [acc_2] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:40] [INFO] [acc_5] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=0/5).
+[2026-12-30 14:00:41] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:42] [INFO] [acc_6] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:42] [INFO] [acc_4] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:42] [INFO] [acc_1] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:43] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:43] [INFO] [acc_3] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:44] [INFO] [acc_7] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/5).
+[2026-12-30 14:00:45] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:45] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 14:00:46] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:47] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:47] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:50] [INFO] [acc_8] Farming cycle done (title=kaiju-yizuo-shan, chapters=2, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:00:51] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:53] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:53] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:00:55] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:55] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:56] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:57] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}
+[2026-12-30 14:00:58] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10, 'contest_votes': 10}

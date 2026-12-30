@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 13:41:47",
+  "updated_at": "2026-12-30 14:00:58",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -172,79 +172,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:54",
+          "ts": "2026-12-30 14:00:42",
           "ok": false,
-          "url": "https://senkuro.com/users/longer/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 131,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 248,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 582,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 679,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 788,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1267,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1307,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 19:12:39",
+          "ts": "2026-12-30 14:00:55",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -253,10 +192,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 2,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -393,109 +332,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:16",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:42",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 131,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 248,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 582,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 679,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 788,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1267,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1307,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1296,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1264,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "spare-me-great-lord",
+          "chapters": 3,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -672,79 +516,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:53",
+          "ts": "2026-12-30 14:00:43",
           "ok": false,
-          "url": "https://senkuro.com/users/vortex/bookmarks",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 83,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 200,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 534,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 631,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 740,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1219,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1259,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 19:21:20",
+          "ts": "2026-12-30 14:00:58",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -753,10 +536,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 9,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 2,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -893,109 +676,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:16",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:43",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 83,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 200,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 534,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 631,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 740,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1219,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1259,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1248,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1216,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -1172,79 +860,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:53",
+          "ts": "2026-12-30 14:00:39",
           "ok": false,
-          "url": "https://senkuro.com/users/sadly/bookmarks",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 46,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 163,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 497,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 594,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 703,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1182,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1222,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 16:05:59",
+          "ts": "2026-12-30 14:00:51",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
@@ -1256,7 +883,7 @@
               "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1384,109 +1011,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:18",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:39",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 46,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 163,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 497,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 594,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 703,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1182,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1222,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1211,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1179,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -1663,79 +1195,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:52",
+          "ts": "2026-12-30 14:00:42",
           "ok": false,
-          "url": "https://senkuro.com/users/veter/bookmarks",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 20,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 137,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 454,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 551,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 660,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1122,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1162,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 19:21:21",
+          "ts": "2026-12-30 14:00:55",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1744,10 +1215,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 9,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 4,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1884,109 +1355,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:19",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:42",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 20,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 137,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 454,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 551,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 660,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1122,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1162,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1150,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1118,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -2163,79 +1539,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:12:35",
+          "ts": "2026-12-30 14:00:40",
           "ok": false,
-          "url": "https://senkuro.com/users/sunni/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 163,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 280,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 614,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 711,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 820,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1299,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1339,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 19:20:13",
+          "ts": "2026-12-30 14:00:53",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
@@ -2244,10 +1559,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 3,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -2384,108 +1699,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:12:42",
-        "step": "open_profile_menu",
-        "url": "https://senkuro.com/users/sunni",
+        "ts": "2026-12-30 14:00:40",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "title": "Под солнцем",
-          "buttons": [
-            "Смена сайта",
-            "Поиск",
-            "Экосистема",
-            "Смена темы",
-            "Войти",
-            "more options",
-            "copy"
-          ],
-          "header": [
-            {
-              "t": "nav-logo__link",
-              "x": 163,
-              "y": 16,
-              "w": 117,
-              "h": 24
-            },
-            {
-              "t": "Смена сайта",
-              "x": 280,
-              "y": 10,
-              "w": 36,
-              "h": 36
-            },
-            {
-              "t": "Поиск",
-              "x": 614,
-              "y": 10,
-              "w": 85,
-              "h": 36
-            },
-            {
-              "t": "Каталог",
-              "x": 711,
-              "y": 10,
-              "w": 97,
-              "h": 36
-            },
-            {
-              "t": "Экосистема",
-              "x": 820,
-              "y": 10,
-              "w": 150,
-              "h": 36
-            },
-            {
-              "t": "Смена темы",
-              "x": 1299,
-              "y": 10,
-              "w": 36,
-              "h": 36
-            },
-            {
-              "t": "Войти",
-              "x": 1339,
-              "y": 10,
-              "w": 83,
-              "h": 36
-            },
-            {
-              "t": "Все карточки",
-              "x": 969,
-              "y": 538,
-              "w": 135,
-              "h": 36
-            },
-            {
-              "t": "Все достижения",
-              "x": 948,
-              "y": 890,
-              "w": 156,
-              "h": 36
-            },
-            {
-              "t": "Вся манга",
-              "x": 991,
-              "y": 1060,
-              "w": 112,
-              "h": 36
-            },
-            {
-              "t": "История действий",
-              "x": 1162,
-              "y": 538,
-              "w": 244,
-              "h": 36
-            },
-            {
-              "t": "button button--secondary button--icon bu",
-              "x": 1370,
-              "y": 538,
-              "w": 36,
-              "h": 36
-            }
-          ],
-          "body_snippet": "Поиск Каталог Экосистема Войти Под солнцем 1 Уровень Коллекционные карточки Все карточки Достижения 13 Все достижения Библиотека манги 8 Вся манга Читаю 8 Маньхуа Маг на полную ставку Маньхуа Величайший бандит в истории Маньхуа У меня каждую неделю новая профе",
-          "popovers": []
+          "title": "spare-me-great-lord",
+          "chapters": 3,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -2662,79 +1883,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:53",
+          "ts": "2026-12-30 14:00:42",
           "ok": false,
-          "url": "https://senkuro.com/users/forge99/bookmarks",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 43,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 160,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 494,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 591,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 700,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1179,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1219,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 16:05:48",
+          "ts": "2026-12-30 14:00:56",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2743,10 +1903,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -2874,109 +2034,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:16",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:42",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 43,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 160,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 494,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 591,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 700,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1179,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1219,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1208,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1176,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "spare-me-great-lord",
+          "chapters": 3,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -3153,79 +2218,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:53",
+          "ts": "2026-12-30 14:00:44",
           "ok": false,
-          "url": "https://senkuro.com/users/macler/bookmarks",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 20,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 137,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 454,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 551,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 660,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1122,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1162,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-29 19:21:21",
+          "ts": "2026-12-30 14:00:57",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3234,10 +2238,10 @@
               "contest_votes"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 2,
+              "contest_votes": 10,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -3374,109 +2378,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:17",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:44",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 20,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 137,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 454,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 551,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 660,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1122,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1162,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1150,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1118,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
@@ -3653,75 +2562,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 13:05:54",
+          "ts": "2026-12-30 14:00:50",
           "ok": false,
-          "url": "https://senkuro.com/users/natervibe/bookmarks",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Смена темы",
-                "Войти",
-                "Войти"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 83,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 200,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 534,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 631,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 740,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Смена темы",
-                  "x": 1219,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Войти",
-                  "x": 1259,
-                  "y": 10,
-                  "w": 83,
-                  "h": 36
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 401 Нужно войти в аккаунт Займёт не более 2-ух минут, а возможностей — море! Версия приложения 301226 На главную Войти Техническая информация"
-            }
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
@@ -3865,109 +2713,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 13:17:21",
-        "step": "bookmarks_exc",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "ts": "2026-12-30 14:00:50",
+        "step": "farm_drop",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "slug": "quanzhi-fashi",
-          "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]\").first\n    - locato",
-          "dom": {
-            "title": "Читать Маг на полную ставку",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "0+",
-              "ещё 16",
-              "Оценить",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 83,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 200,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 534,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 631,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 740,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1219,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1259,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1248,
-                "y": 752,
-                "w": 95,
-                "h": 24
-              },
-              {
-                "t": "Все создатели",
-                "x": 1216,
-                "y": 1043,
-                "w": 127,
-                "h": 24
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Читать Добавить в список Поделиться Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikipedia Shikimori Ещё Ма"
-          }
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
+          "drop_clicked": false,
+          "drops_today": 0
         }
       },
       "meta": {
