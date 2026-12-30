@@ -1,27 +1,27 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 18:02:47",
+  "updated_at": "2026-12-30 18:21:49",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:02:47",
+          "ts": "2026-12-30 18:20:57",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/2",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
             "coins": 2642,
-            "cards_total": 4,
+            "cards_total": 1,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 2,
-              "F": 2
+              "C": 1,
+              "D": 0,
+              "F": 0
             },
             "shards_total": 2,
             "shards": {
@@ -151,13 +151,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:39:50",
+          "ts": "2026-12-30 18:20:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "forged": 2,
+            "used_today": 2,
+            "available": 3
           }
         },
         "quests_done": {
@@ -172,14 +172,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:39:49",
+          "ts": "2026-12-30 18:20:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
+            "title": "martial-god-asura",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -346,11 +346,11 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 2600,
-        "cards_total": 4,
-        "drops_today": 1,
+        "coins": 2642,
+        "cards_total": 1,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.10",
+        "last_ip": "77.111.244.37",
         "session_ok": true
       }
     },
@@ -503,9 +503,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:05:54",
+          "ts": "2026-12-30 18:21:42",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -524,13 +524,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:44:18",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183369071255986/pages/11",
+          "ts": "2026-12-30 18:21:40",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 8,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -684,14 +684,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:22:54",
+        "ts": "2026-12-30 18:21:40",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -855,9 +855,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:43:22",
+          "ts": "2026-12-30 18:21:49",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180111019794866/pages/11",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -876,13 +876,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:43:20",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55180111019794866/pages/11",
+          "ts": "2026-12-30 18:21:46",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 8,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1027,21 +1027,21 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:22:54",
+        "ts": "2026-12-30 18:21:46",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463999939666332/pages/1",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "spare-me-great-lord",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 2589,
+        "coins": 2631,
         "cards_total": 3,
         "drops_today": 1,
         "quests_checked_date": "2026-12-30",
@@ -1404,23 +1404,23 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:02:43",
+          "ts": "2026-12-30 18:20:51",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
             "coins": 2642,
-            "cards_total": 5,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "C": 2,
+              "D": 0,
+              "F": 0
             },
             "shards_total": 1,
             "shards": {
@@ -1550,13 +1550,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:39:49",
+          "ts": "2026-12-30 18:20:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "forged": 2,
+            "used_today": 2,
+            "available": 3
           }
         },
         "quests_done": {
@@ -1571,14 +1571,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:39:48",
+          "ts": "2026-12-30 18:20:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
+            "title": "martial-god-asura",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1745,9 +1745,9 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2600,
-        "cards_total": 5,
-        "drops_today": 1,
+        "coins": 2642,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.14",
         "session_ok": true
@@ -1756,23 +1756,23 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 17:05:57",
+          "ts": "2026-12-30 18:20:49",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 2631,
-            "cards_total": 3,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 1,
-              "D": 0,
-              "F": 2
+              "D": 1,
+              "F": 0
             },
             "shards_total": 1,
             "shards": {
@@ -1902,13 +1902,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:05:56",
+          "ts": "2026-12-30 18:20:48",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "forged": 1,
+            "used_today": 1,
+            "available": 4
           }
         },
         "quests_done": {
@@ -1923,14 +1923,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:39:49",
+          "ts": "2026-12-30 18:20:44",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 4,
+            "title": "martial-god-asura",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2089,10 +2089,10 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 2631,
-        "cards_total": 3,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.17",
+        "last_ip": "77.111.246.24",
         "session_ok": true
       }
     },
@@ -2245,7 +2245,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:37:55",
+          "ts": "2026-12-30 18:21:43",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -2266,12 +2266,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 17:37:52",
+          "ts": "2026-12-30 18:21:41",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 3,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
             "drops_today": 1
           }
@@ -2426,12 +2426,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 17:37:52",
+        "ts": "2026-12-30 18:21:41",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808698159517/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 3,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
           "drops_today": 1
         }
@@ -2444,7 +2444,7 @@
         "cards_total": 3,
         "drops_today": 1,
         "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.21",
+        "last_ip": "77.111.246.17",
         "session_ok": true
       }
     },
