@@ -3743,3 +3743,4 @@ Call log:
 [2026-12-30 20:59:05] [INFO] [acc_1] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=2/4).
 [2026-12-30 20:59:07] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 21:50:55] [INFO] === Deep Grind v3.11 session ended cleanly ===
+[2026-12-31 01:41:35] [INFO] === Deep Grind v3.11 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
