@@ -32,7 +32,8 @@ jobs:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
         run: |
-          BOT_VER=$(python3 -c "import re; m = re.search(r'BOT_VERSION\s*=\s*"([^"]+)"', open('config.py').read()); print(m.group(1) if m else '3.10')" 2>/dev/null || echo "3.10")
+          BOT_VER=$(grep -m1 'BOT_VERSION' config.py | cut -d'"' -f2)
+          BOT_VER="${BOT_VER:-3.11}"
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
