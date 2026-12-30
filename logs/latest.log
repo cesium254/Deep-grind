@@ -3633,3 +3633,10 @@ Call log:
 [2026-12-30 14:39:51] [INFO] [acc_4] (longer) Lv.1 | Coins: 2600 | Cards: 4 (S:0 A:0 B:0 C:0 D:2 F:2) | Shards: 2
 [2026-12-30 14:39:51] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2589 | Cards: 3 (S:0 A:0 B:0 C:1 D:0 F:2) | Shards: 1
 [2026-12-30 14:42:15] [INFO] [acc_2] Autoscroll quanzhi-fashi: 8/25 chapters...
+[2026-12-30 14:43:11] [INFO] [acc_3] Autoscroll quanzhi-fashi: 8/25 chapters...
+[2026-12-30 14:43:20] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-30 14:43:20] [INFO] [acc_2] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=1/4).
+[2026-12-30 14:43:22] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2589 | Cards: 3 (S:0 A:0 B:0 C:1 D:0 F:2) | Shards: 1
+[2026-12-30 14:44:18] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-30 14:44:18] [INFO] [acc_3] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=1/4).
+[2026-12-30 14:44:20] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2609 | Cards: 6 (S:0 A:0 B:1 C:2 D:2 F:1)
