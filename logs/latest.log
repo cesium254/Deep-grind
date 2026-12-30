@@ -3612,3 +3612,13 @@ Call log:
 [2026-12-30 14:20:12] [INFO] [acc_8] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=13, drop_clicked=True, drops_today=1/4).
 [2026-12-30 14:20:15] [INFO] [acc_8] Forged 3xF upgrade via GraphQL (left=4).
 [2026-12-30 14:20:19] [INFO] [acc_8] (natervibe) Lv.0 | Coins: 1731 | Cards: 2 (S:0 A:0 B:0 C:0 D:2 F:0) | Shards: 2
+[2026-12-30 14:22:52] [INFO] [acc_4] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:22:52] [INFO] [acc_5] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=0/5).
+[2026-12-30 14:22:52] [INFO] [acc_6] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:22:54] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:22:54] [INFO] [acc_3] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:22:54] [INFO] [acc_2] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=0/4).
+[2026-12-30 14:22:54] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:22:56] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:22:56] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 14:22:57] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
