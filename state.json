@@ -14,15 +14,7 @@
     "wu-lian-dian-feng",
     "xing-wu-shen-jue"
   ],
-  "promo_queue": [
-    {
-      "code": "RANOBEISCOMING",
-      "added_ts": 1798615423.440813,
-      "activated_by": [
-        "acc_5"
-      ]
-    }
-  ],
+  "promo_queue": [],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
@@ -47,11 +39,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615141.2582612,
+      "last_active_ts": 1798615896.9117916,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.26",
       "last_sync_ts": 1798614280.3481896,
-      "next_retry_ts": 1798615740.0027666,
+      "next_retry_ts": 1798616495.8301625,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -145,11 +137,11 @@
       "contest_retry_ts": 1798575282.090888,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615140.5742645,
+      "last_active_ts": 1798615902.9591951,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.244.209",
       "last_sync_ts": 1798614273.131197,
-      "next_retry_ts": 1798615739.0902293,
+      "next_retry_ts": 1798616501.5247512,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -194,11 +186,11 @@
       "contest_retry_ts": 1798575804.1476445,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615145.5214086,
+      "last_active_ts": 1798615902.711195,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.25",
       "last_sync_ts": 1798614272.7504544,
-      "next_retry_ts": 1798615744.4049978,
+      "next_retry_ts": 1798616501.583457,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -243,11 +235,11 @@
       "contest_retry_ts": 1798575803.563475,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615141.1751432,
+      "last_active_ts": 1798615895.5907922,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.246.10",
       "last_sync_ts": 1798614273.246516,
-      "next_retry_ts": 1798615740.0358057,
+      "next_retry_ts": 1798616494.4193141,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -292,11 +284,11 @@
       "contest_retry_ts": 1798575805.0724745,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615140.3227966,
+      "last_active_ts": 1798615901.5825284,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
       "last_sync_ts": 1798614273.7806726,
-      "next_retry_ts": 1798615738.951969,
+      "next_retry_ts": 1798616500.248024,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -341,11 +333,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615141.6860094,
+      "last_active_ts": 1798615902.939297,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
       "last_sync_ts": 1798614270.6313372,
-      "next_retry_ts": 1798615738.951353,
+      "next_retry_ts": 1798616501.5240405,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -390,11 +382,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798615137.1382115,
+      "last_active_ts": 1798615893.9009593,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.14",
       "last_sync_ts": 1798614273.998005,
-      "next_retry_ts": 1798615735.9661343,
+      "next_retry_ts": 1798616492.7383347,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-29",
@@ -439,7 +431,23 @@
     }
   },
   "force_farm_date": "2026-12-27",
-  "promo_history": [],
+  "promo_history": [
+    {
+      "code": "RANOBEISCOMING",
+      "added_ts": 1798615423.440813,
+      "completed_ts": 1798615903.340114,
+      "activated_by": [
+        "acc_5",
+        "acc_6",
+        "acc_3",
+        "acc_8",
+        "acc_4",
+        "acc_1",
+        "acc_7",
+        "acc_2"
+      ]
+    }
+  ],
   "weekly_baseline": {
     "week": "2026-W52",
     "monday_date": "28.12.2026",
