@@ -3172,3 +3172,4 @@ Call log:
 [2026-12-30 00:07:39] [INFO] === Deep Grind v3.9 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2026-12-30 03:16:12] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
 [2026-12-30 04:18:38] [INFO] === Deep Grind v3.9 session ended cleanly ===
+[2026-12-30 04:20:09] [INFO] === Deep Grind v3.9 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
