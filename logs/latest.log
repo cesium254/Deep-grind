@@ -3498,3 +3498,5 @@ Call log:
 [2026-12-30 13:30:09] [INFO] [acc_3] Session verified on senkuro.com and saved to sessions.enc.
 [2026-12-30 13:30:41] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.10
 [2026-12-30 13:30:41] [INFO] [acc_4] Starting Camoufox anti-detect Firefox login v2.3 (proxy=http://127.0.0.1:18085)...
+[2026-12-30 13:31:18] [INFO] [acc_4] Camoufox login SUCCEEDED! (token len=400)
+[2026-12-30 13:31:22] [INFO] [acc_4] Session verified on senkuro.com and saved to sessions.enc.
