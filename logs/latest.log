@@ -3699,3 +3699,27 @@ Call log:
      - retrying click action
        - waiting 500ms
 
+[2026-12-30 07:31:05] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:05] [WARN] [acc_2] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:05] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:06] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:07] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:08] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:08] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:09] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:10] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:10] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:10] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:11] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:11] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:12] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 07:31:12] [WARN] [acc_2] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:12] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:12] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:13] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:14] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-30 07:31:14] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:15] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:16] [WARN] [acc_6] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:17] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 07:31:18] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
