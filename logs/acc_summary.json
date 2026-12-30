@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 17:59:52",
+  "updated_at": "2026-12-30 18:02:47",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:39:51",
+          "ts": "2026-12-30 18:02:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2600,
+            "coins": 2642,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -709,14 +709,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:43:22",
+          "ts": "2026-12-30 18:02:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183369071255986/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2589,
+            "coins": 2631,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1404,14 +1404,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:39:50",
+          "ts": "2026-12-30 18:02:43",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2600,
+            "coins": 2642,
             "cards_total": 5,
             "cards": {
               "R": 0,
