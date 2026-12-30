@@ -3254,3 +3254,4 @@ Call log:
 [2026-12-30 08:51:53] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 08:51:54] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 08:51:55] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:54:36] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
