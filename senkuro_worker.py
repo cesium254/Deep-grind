@@ -21,15 +21,17 @@ from config import (
     HARDCORE_PACK_COST,
     HARDCORE_PACK_SLUG,
     KYIV_TZ,
+    MAIN_USER,
     RANK_ORDER,
     RANK_PRIORITY,
     TITLE_FINISHED_COOLDOWN_SECONDS,
+    TRADE_MIN_LEVEL,
     URLS,
 )
 import traceback
 from crypto_db import log, save_acc_quests, save_sessions, save_state, trace_event, update_acc_summary_meta
 from native_auth import convert_cdp_cookies_to_playwright, login_via_camoufox
-from tg_bot import send_photo_bytes
+from tg_bot import send_message, send_photo_bytes
 
 
 class SenkuroSiteError(Exception):
@@ -605,26 +607,45 @@ def _dismiss_age_gate(page: Page):
 
 
 def _is_logged_in(page: Page) -> bool:
+    """
+    Strictly verifies active Senkuro session before every task:
+    1. If header 'Войти' button is visible -> definitely logged out (even if expired access_token cookie remains).
+    2. Verifies live GraphQL fetchViewer returns an authenticated viewer.user.id.
+    """
     try:
-        has_token = page.evaluate(
-            """() => {
-                const ls = window.localStorage;
-                for (let i = 0; i < ls.length; i++) {
-                    const k = ls.key(i) || '';
-                    if (k.toLowerCase().includes('token') || k.toLowerCase().includes('auth')) {
-                        const v = ls.getItem(k);
-                        if (v && v.length > 20) return true;
-                    }
-                }
-                return document.cookie.includes('access_token') || document.cookie.includes('accessToken');
-            }"""
-        )
-        if has_token:
-            return True
         login_btn = page.locator("header a:has-text('Войти'), header button:has-text('Войти')").first
-        return not login_btn.is_visible(timeout=2000)
+        if login_btn.is_visible(timeout=1800):
+            return False
+    except Exception:
+        pass
+    try:
+        v_res = gql_call(page, GQL_FETCH_VIEWER, {}, "fetchViewer")
+        v_user = ((v_res.get("data") or {}).get("viewer") or {}).get("user")
+        if isinstance(v_user, dict) and v_user.get("id"):
+            return True
+        return False
     except Exception:
         return False
+
+
+def _try_quick_relogin_click(page: Page, acc_key: str) -> bool:
+    """
+    Clicks header 'Войти' once in case Senkuro SSO auto-restores the session without password entry.
+    Polls up to ~10 seconds (every ~2s) so slow proxy/SSO redirects finish cleanly while fast logins proceed right away.
+    """
+    try:
+        login_btn = page.locator("header a:has-text('Войти'), header button:has-text('Войти')").first
+        if login_btn.is_visible(timeout=2000):
+            login_btn.click()
+            deadline = time.time() + 10.0
+            while time.time() < deadline:
+                time.sleep(2.0)
+                if _is_logged_in(page):
+                    log(f"[{acc_key}] Session restored automatically via header 'Войти' click.")
+                    return True
+    except Exception:
+        pass
+    return False
 
 
 def _open_profile_menu(page: Page, acc_key: str) -> bool:
@@ -1929,10 +1950,15 @@ def run_account_cycle(
 
         _human_pause(1.2, 2.0)
         if not _is_logged_in(page):
-            log(f"[{acc_key}] Session invalid during work cycle; clearing for re-login on next pass.", "WARN")
-            sessions.pop(acc_key, None)
-            save_sessions(sessions)
-            return
+            if _try_quick_relogin_click(page, acc_key):
+                sessions[acc_key] = ctx.storage_state()
+                save_sessions(sessions)
+            else:
+                log(f"[{acc_key}] Session invalid during work cycle; clearing for immediate Camoufox re-login.", "WARN")
+                sessions.pop(acc_key, None)
+                save_sessions(sessions)
+                update_acc_summary_meta(acc_key, {"session_ok": False})
+                return
 
         # Sync profile/cards on version upgrade (live reconcile) or when needed (>2h since last sync)
         force_reconcile = bool(rec.get("needs_live_reconcile"))
@@ -2018,3 +2044,245 @@ def run_account_cycle(
             ctx.close()
         except Exception:
             pass
+
+
+# ==============================================================================
+# SUNDAY S-CARD TRADES (Lv.5+, strictly 1 S <-> 1 A to MAIN_USER, once/Sunday)
+# ==============================================================================
+
+def _extract_tradeable_cards(nodes: list[dict], target_rank: str) -> list[dict]:
+    """
+    Expands unlocked, non-shard cards of the exact target_rank into individual tradeable units.
+    Never includes locked cards or shards.
+    """
+    units: list[dict] = []
+    target_rank = target_rank.upper()
+    for n in nodes:
+        if n.get("locked") or n.get("shard"):
+            continue
+        card = n.get("card") or {}
+        rank = str(card.get("rank") or "").upper()
+        if rank != target_rank:
+            continue
+        card_id = str(n.get("cardId") or card.get("id") or "")
+        if not card_id:
+            continue
+        qty = max(1, int(n.get("quantity") or 1))
+        titles = card.get("titles") or []
+        title = str(titles[0].get("content") or "") if titles and isinstance(titles[0], dict) else ""
+        for _ in range(qty):
+            units.append({
+                "cardId": card_id,
+                "slug": str(card.get("slug") or ""),
+                "modifier": int(n.get("modifier") or 0),
+                "rank": rank,
+                "title": title,
+            })
+    return units
+
+
+def _execute_card_trade_offer(
+    page: Page,
+    acc_key: str,
+    main_user_id: str,
+    farm_s_units: list[dict],
+    reserved_a_units: list[dict],
+) -> bool:
+    """
+    Opens MAIN_USER's profile trade UI and submits a single bundled trade offer:
+    len(farm_s_units) S-cards from farm <-> len(reserved_a_units) unlocked A-cards from MAIN_USER.
+    """
+    n = min(len(farm_s_units), len(reserved_a_units))
+    if n <= 0:
+        return False
+    farm_s_units = farm_s_units[:n]
+    reserved_a_units = reserved_a_units[:n]
+
+    try:
+        page.goto(URLS["main_profile"], wait_until="domcontentloaded", timeout=30_000)
+        _human_pause(1.5, 2.5)
+        _dismiss_age_gate(page)
+
+        # Open trade dialog / page from MAIN_USER's profile
+        trade_btn = page.locator(
+            "button:has-text('Обмен'), a:has-text('Обмен'), "
+            "button:has-text('Предложить обмен'), a:has-text('Предложить обмен')"
+        ).first
+        if not trade_btn.is_visible(timeout=5000):
+            trace_event(acc_key, "sunday_trade_open", False, page.url, {"reason": "trade_btn_not_found"})
+            return False
+        trade_btn.click()
+        _human_pause(1.5, 2.5)
+
+        # Helper to select specific cardIds in a trade picker panel
+        def _pick_cards_in_panel(units: list[dict], side_label: str) -> int:
+            picked = 0
+            for u in units:
+                cid = u["cardId"]
+                slug = u.get("slug", "")
+                selectors = [
+                    f"[data-card-id='{cid}']",
+                    f"img[src*='{cid}']",
+                ]
+                if slug:
+                    selectors.append(f"img[src*='{slug}']")
+                clicked = False
+                for sel in selectors:
+                    try:
+                        el = page.locator(sel).first
+                        if el.is_visible(timeout=1500):
+                            el.click()
+                            _human_pause(0.4, 0.8)
+                            picked += 1
+                            clicked = True
+                            break
+                    except Exception:
+                        continue
+                if not clicked:
+                    log(f"[{acc_key}] Trade picker ({side_label}): card {cid} not matched via direct selector.", "WARN")
+            return picked
+
+        picked_farm = _pick_cards_in_panel(farm_s_units, "farm_S")
+        picked_main = _pick_cards_in_panel(reserved_a_units, "main_A")
+        if picked_farm < n or picked_main < n:
+            trace_event(acc_key, "sunday_trade_pick", False, page.url, {
+                "needed": n, "picked_farm": picked_farm, "picked_main": picked_main,
+            })
+            return False
+
+        submit_btn = page.locator(
+            "button:has-text('Предложить обмен'), button:has-text('Отправить обмен'), button:has-text('Отправить')"
+        ).first
+        if not submit_btn.is_visible(timeout=4000):
+            trace_event(acc_key, "sunday_trade_submit", False, page.url, {"reason": "submit_btn_not_found"})
+            return False
+        submit_btn.click()
+        _human_pause(2.0, 3.0)
+        log(f"[{acc_key}] Sunday trade submitted to {MAIN_USER}: {n} S <-> {n} A.")
+        trace_event(acc_key, "sunday_trade_submit", True, page.url, {
+            "count": n,
+            "farm_s_ids": [u["cardId"] for u in farm_s_units],
+            "main_a_ids": [u["cardId"] for u in reserved_a_units],
+        })
+        return True
+    except Exception as e:
+        log(f"[{acc_key}] Sunday trade error: {e}", "WARN")
+        trace_event(acc_key, "sunday_trade_submit", False, page.url, {"error": str(e)[:200]})
+        return False
+
+
+def run_sunday_s_trades(
+    accounts: list[dict],
+    proxy_pool,
+    state: dict,
+    sessions: dict,
+    browser_launcher,
+):
+    """
+    Phase 3 (Sunday ONLY, strictly once per Sunday after packs & Forge):
+    - Only Lv.5+ farm accounts (re-verified live) with >= 1 unlocked S-card participate.
+    - Strictly 1 S <-> 1 A (bundles multiple S-cards per account into 1 trade when A-cards allow).
+    - Inspects MAIN_USER's unlocked non-shard A-cards once into a shared reservation pool (zero collisions).
+    - Never touches locked cards or S-cards on MAIN_USER.
+    - Telegram summary:
+        * >= 1 trade sent -> aggregated count only (no account names, no skip text).
+        * 0 trades sent & eligible Lv.5+ S-cards exist & 0 free A-cards on MAIN_USER -> reminder to split S.
+        * No eligible Lv.5+ S-cards yet -> completely silent (does not visit MAIN_USER).
+    """
+    today_str = datetime.now(KYIV_TZ).strftime("%Y-%m-%d")
+    if state.get("last_sunday_trade_date") == today_str:
+        return
+
+    candidates = []
+    for acc in accounts:
+        ak = acc["key"]
+        if not sessions.get(ak):
+            continue
+        rec = state.get("accounts", {}).get(ak) or {}
+        if int(rec.get("level", 0)) >= TRADE_MIN_LEVEL and int((rec.get("cards") or {}).get("S", 0)) > 0:
+            candidates.append(acc)
+
+    if not candidates:
+        state["last_sunday_trade_date"] = today_str
+        save_state(state)
+        log("Sunday S-trades: no Lv.5+ accounts with S-cards yet; skipping silently.")
+        return
+
+    from playwright.sync_api import sync_playwright
+
+    main_user_id = ""
+    main_a_pool: list[dict] = []
+    trades_sent = 0
+    confirmed_eligible_accounts = 0
+
+    log(f"Phase 3 (Sunday S->A trades): {len(candidates)} candidate account(s) to check live.")
+    with sync_playwright() as p:
+        browser = browser_launcher(p)
+        try:
+            for acc in candidates:
+                ak = acc["key"]
+                proxy_url = proxy_pool.ensure_proxy(ak, acc["index"])
+                ctx = _create_context(browser, proxy_url, sessions.get(ak), acc.get("index", 1))
+                page = ctx.new_page()
+                try:
+                    page.goto(URLS["home"], wait_until="domcontentloaded", timeout=35_000)
+                    _human_pause(1.2, 2.0)
+                    if not _is_logged_in(page) and not _try_quick_relogin_click(page, ak):
+                        log(f"[{ak}] Skipping Sunday trade: session not logged in.", "WARN")
+                        continue
+
+                    # Live re-verify Lv.5+ and own unlocked S-cards
+                    v_res = gql_call(page, GQL_FETCH_VIEWER, {}, "fetchViewer")
+                    v_user = ((v_res.get("data") or {}).get("viewer") or {}).get("user") or {}
+                    live_level = int(v_user.get("level") or 0)
+                    live_uid = str(v_user.get("id") or "")
+                    if live_level < TRADE_MIN_LEVEL or not live_uid:
+                        log(f"[{ak}] Live level is {live_level} (< {TRADE_MIN_LEVEL}); skipping Sunday trade.")
+                        continue
+
+                    farm_nodes = _fetch_user_cards_gql(page, live_uid)
+                    farm_s_units = _extract_tradeable_cards(farm_nodes, "S")
+                    if not farm_s_units:
+                        continue
+                    confirmed_eligible_accounts += 1
+
+                    # Fetch MAIN_USER's unlocked A-cards ONCE into shared reservation pool
+                    if not main_user_id:
+                        u_res = gql_call(page, GQL_FETCH_USER_BY_SLUG, {"slug": MAIN_USER}, "fetchUserBySlug")
+                        main_user_id = str(((u_res.get("data") or {}).get("user") or {}).get("id") or "")
+                        if main_user_id:
+                            main_nodes = _fetch_user_cards_gql(page, main_user_id)
+                            main_a_pool = _extract_tradeable_cards(main_nodes, "A")
+                            log(f"Sunday S-trades: {MAIN_USER} has {len(main_a_pool)} free unlocked A-card(s).")
+
+                    if not main_a_pool:
+                        break
+
+                    n = min(len(farm_s_units), len(main_a_pool))
+                    reserved_a = main_a_pool[:n]
+                    main_a_pool = main_a_pool[n:]
+
+                    ok = _execute_card_trade_offer(page, ak, main_user_id, farm_s_units[:n], reserved_a)
+                    if ok:
+                        trades_sent += 1
+                    else:
+                        # Return reserved A-cards to pool if offer failed to submit
+                        main_a_pool = reserved_a + main_a_pool
+                finally:
+                    try:
+                        ctx.close()
+                    except Exception:
+                        pass
+        finally:
+            try:
+                browser.close()
+            except Exception:
+                pass
+
+    state["last_sunday_trade_date"] = today_str
+    save_state(state)
+
+    if trades_sent >= 1:
+        send_message(f"🤝 Воскресные обмены: отправлено трейдов на основу — {trades_sent}.")
+    elif confirmed_eligible_accounts > 0 and len(main_a_pool) == 0:
+        send_message("⚠️ Воскресные обмены пропущены: на основе нет свободных карт ранга A (пора расколоть S).")

@@ -1,7 +1,7 @@
 import os
 from zoneinfo import ZoneInfo
 
-BOT_VERSION = "3.9"
+BOT_VERSION = "3.10"
 KYIV_TZ = ZoneInfo("Europe/Kyiv")
 
 BASE_URL = "https://senkuro.com"
@@ -62,7 +62,7 @@ HARDCORE_PACK_COST = 480
 
 # Trading rules
 TRADE_MIN_LEVEL = 5
-TRADE_MAX_ACCOUNTS_PER_SUNDAY = 2
+TRADE_MAX_ACCOUNTS_PER_SUNDAY = 8
 
 # Ranks ordered highest to lowest
 RANK_ORDER = ["R", "S", "A", "B", "C", "D", "F"]

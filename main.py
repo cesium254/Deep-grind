@@ -31,7 +31,7 @@ from crypto_db import (
 )
 from outage_monitor import check_senkuro_outage
 from proxy_manager import OperaProxyPool
-from senkuro_worker import SenkuroSiteError, ensure_account_session, run_account_cycle
+from senkuro_worker import SenkuroSiteError, ensure_account_session, run_account_cycle, run_sunday_s_trades
 from tg_bot import (
     aggregate_cards,
     aggregate_shards,
@@ -369,8 +369,24 @@ def main():
             state["promo_history"] = history[-30:]
             state["promo_queue"] = remaining_promos
             save_state(state)
-            git_sync_db("after-parallel-wave")
-            time.sleep(30)
+
+            # Phase 3 (Sunday ONLY, once per Sunday after all accounts finish packs & Forge)
+            today_str = now.strftime("%Y-%m-%d")
+            accs_state = state.get("accounts", {})
+            all_packed = len(accs_state) >= len(accounts) and all(
+                a.get("sunday_pack_date") == today_str for a in accs_state.values()
+            )
+            if is_sunday and state.get("last_sunday_trade_date") != today_str and (all_packed or now.hour >= 19):
+                run_sunday_s_trades(accounts, proxy_pool, state, sessions, _launch_browser)
+                git_sync_db("after-sunday-trades")
+            else:
+                git_sync_db("after-parallel-wave")
+
+            # If any session was invalidated during Phase 2, immediately loop back to Phase 1 relogin
+            if any(not sessions.get(a["key"]) for a in accounts):
+                time.sleep(3)
+            else:
+                time.sleep(30)
     finally:
         proxy_pool.stop_all()
         sync_thread.stop()

@@ -166,9 +166,22 @@ def format_rank_lines(counts: dict[str, int], skip_zero: bool = True, prefix_plu
     return "  ·  ".join(parts) if parts else "без изменений"
 
 
-def format_rank_grid(counts: dict[str, int]) -> str:
-    row1 = "  |  ".join(f"{RANK_EMOJI[r]} {int(counts.get(r, 0))}" for r in ("S", "A", "B"))
-    row2 = "  |  ".join(f"{RANK_EMOJI[r]} {int(counts.get(r, 0))}" for r in ("C", "D", "F"))
+def _fmt_grid_cell(rank: str, total: int, delta: int) -> str:
+    base = f"{RANK_EMOJI[rank]} {total}"
+    return f"{base} (+{delta})" if delta > 0 else base
+
+
+def format_rank_grid(counts: dict[str, int], deltas: dict[str, int] | None = None) -> str:
+    deltas = deltas or {}
+    row1 = "  |  ".join(_fmt_grid_cell(r, int(counts.get(r, 0)), int(deltas.get(r, 0))) for r in ("S", "A", "B"))
+    row2 = "  |  ".join(_fmt_grid_cell(r, int(counts.get(r, 0)), int(deltas.get(r, 0))) for r in ("C", "D", "F"))
+    return f"{row1}\n{row2}"
+
+
+def format_shards_grid(counts: dict[str, int], deltas: dict[str, int] | None = None) -> str:
+    deltas = deltas or {}
+    row1 = "  |  ".join(_fmt_grid_cell(r, int(counts.get(r, 0)), int(deltas.get(r, 0))) for r in ("S", "A", "B"))
+    row2 = "  |  ".join(_fmt_grid_cell(r, int(counts.get(r, 0)), int(deltas.get(r, 0))) for r in ("C", "D"))
     return f"{row1}\n{row2}"
 
 
@@ -184,20 +197,14 @@ def send_daily_report(state: dict):
     crafts_today = sum(int(acc.get("forge_crafts_today", 0)) for acc in state.get("accounts", {}).values())
 
     lines = [
-        f"🃏 Итоги дня · {date_label}",
+        f"📊 Итоги дня · {date_label}",
         "",
-        "За сегодня (после переплавок):",
-        format_rank_lines(added, skip_zero=True, prefix_plus=True),
+        "🃏 Карточки (8 аккаунтов):",
+        format_rank_grid(totals, added),
+        "",
+        "💎 Осколки (S–D):",
+        format_shards_grid(shards, added_shards),
     ]
-    if sum(added_shards.values()) > 0:
-        lines.append(f"💎 +{format_rank_lines(added_shards, skip_zero=True)}")
-    lines.extend([
-        "",
-        "На ферме сейчас (8 аккаунтов):",
-        format_rank_grid(totals),
-    ])
-    if sum(shards.values()) > 0:
-        lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
     if crafts_today > 0:
         lines.extend(["", f"⚒ Переплавок сегодня: {crafts_today}"])
     send_message("\n".join(lines))
@@ -217,18 +224,12 @@ def send_weekly_report(state: dict):
     added_shards = {r: max(0, shards[r] - int(shards_bl.get(r, 0))) for r in RANK_ORDER}
 
     lines = [
-        f"🃏 Итоги недели · {mon_short}–{sun_label}",
+        f"📊 Итоги недели · {mon_short}–{sun_label}",
         "",
-        "За неделю (после паков и переплавок):",
-        format_rank_lines(added, skip_zero=True, prefix_plus=True),
+        "🃏 Карточки (после паков и переплавок):",
+        format_rank_grid(totals, added),
+        "",
+        "💎 Осколки (S–D):",
+        format_shards_grid(shards, added_shards),
     ]
-    if sum(added_shards.values()) > 0:
-        lines.append(f"💎 +{format_rank_lines(added_shards, skip_zero=True)}")
-    lines.extend([
-        "",
-        "На ферме сейчас (8 аккаунтов):",
-        format_rank_grid(totals),
-    ])
-    if sum(shards.values()) > 0:
-        lines.extend(["", f"💎 Осколки: {format_rank_lines(shards, skip_zero=True)}"])
     send_message("\n".join(lines))
