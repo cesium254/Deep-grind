@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 13:41:08",
+  "updated_at": "2026-12-30 13:41:47",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:37",
+          "ts": "2026-12-30 13:41:36",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2575,
+            "coins": 2586,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -505,14 +505,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:37",
+          "ts": "2026-12-30 13:41:37",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2565,
+            "coins": 2576,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -1005,14 +1005,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:38",
+          "ts": "2026-12-30 13:41:32",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2564,
+            "coins": 2575,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1496,14 +1496,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:39",
+          "ts": "2026-12-30 13:41:35",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 2575,
+            "coins": 2586,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1996,14 +1996,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 11:18:56",
+          "ts": "2026-12-30 13:41:34",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2575,
+            "coins": 2586,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -2495,14 +2495,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:37",
+          "ts": "2026-12-30 13:41:37",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2554,
+            "coins": 2575,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -2986,14 +2986,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:38",
+          "ts": "2026-12-30 13:41:38",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2575,
+            "coins": 2586,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -3486,14 +3486,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 13:16:42",
+          "ts": "2026-12-30 13:41:47",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
-            "coins": 0,
+            "coins": 1698,
             "cards_total": 3,
             "cards": {
               "R": 0,
