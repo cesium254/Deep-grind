@@ -3724,3 +3724,13 @@ Call log:
 [2026-12-30 19:06:52] [INFO] [acc_2] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=2/4).
 [2026-12-30 19:06:53] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2632 | Cards: 7 (S:0 A:0 B:1 C:2 D:2 F:2)
 [2026-12-30 19:06:54] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2631 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 1
+[2026-12-30 20:07:49] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-30 20:08:15] [INFO] [acc_1] Opera VPN ready (AM #1) on :18082 -> IP 77.111.246.28
+[2026-12-30 20:08:23] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0)
+[2026-12-30 20:08:31] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 8, 'contest_votes': 6}
+[2026-12-30 20:08:31] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 6, 'contest_votes': 6}
+[2026-12-30 20:08:32] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 6, 'contest_votes': 6}
+[2026-12-30 20:08:32] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 9, 'contest_votes': 6}
+[2026-12-30 20:08:34] [INFO] [acc_3] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 20:08:34] [INFO] [acc_6] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2026-12-30 20:08:34] [INFO] [acc_7] Contest empty after 0 votes; will retry with next 3h farm cycle.

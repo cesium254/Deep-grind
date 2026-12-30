@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 19:06:54",
+  "updated_at": "2026-12-30 20:08:32",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -535,7 +535,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 17:05:37",
+          "ts": "2026-12-30 20:08:31",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1052,9 +1052,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 17:37:33",
+          "ts": "2026-12-30 20:08:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74596507415765377/pages/13",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -1230,7 +1230,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 17:05:38",
+          "ts": "2026-12-30 20:08:32",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1934,7 +1934,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 17:05:39",
+          "ts": "2026-12-30 20:08:31",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2277,7 +2277,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 17:05:40",
+          "ts": "2026-12-30 20:08:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
