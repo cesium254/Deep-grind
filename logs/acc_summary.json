@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 18:21:49",
+  "updated_at": "2026-12-30 18:29:45",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2451,7 +2451,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 17:40:52",
+          "ts": "2026-12-30 18:29:45",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2459,7 +2459,7 @@
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 0,
             "coins": 1798,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2467,7 +2467,7 @@
               "B": 0,
               "C": 0,
               "D": 2,
-              "F": 0
+              "F": 1
             },
             "shards_total": 2,
             "shards": {
@@ -2597,9 +2597,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 17:59:52",
+          "ts": "2026-12-30 18:29:43",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331207806141954/pages/4",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -2618,14 +2618,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 17:59:48",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 18:29:42",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331207806141954/pages/4",
           "detail": {
-            "title": "god-of-martial-arts",
+            "title": "martial-god-asura",
             "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2784,8 +2784,8 @@
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
         "coins": 1798,
-        "cards_total": 2,
-        "drops_today": 1,
+        "cards_total": 3,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.244.209",
         "session_ok": true
