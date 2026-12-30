@@ -5963,3 +5963,5 @@ Call log:
 [2026-12-30 12:00:46] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 12:00:46] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 12:00:47] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 12:08:32] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_5']
+[2026-12-30 12:08:38] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
