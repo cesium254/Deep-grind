@@ -6502,3 +6502,8 @@ Call log:
 [2026-12-30 12:38:03] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 12:38:05] [WARN] [acc_2] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 12:42:44] [INFO] === Deep Grind v3.9 session ended cleanly ===
+[2026-12-30 12:44:44] [INFO] === Deep Grind v3.9 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-30 12:45:47] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_5']
+[2026-12-30 12:45:47] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-30 12:46:00] [INFO] [acc_5] Opera VPN ready (EU #1) on :18086 -> IP 77.111.244.209
+[2026-12-30 12:46:23] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
