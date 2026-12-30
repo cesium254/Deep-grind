@@ -1301,3 +1301,23 @@ Call log:
 [2026-12-30 10:46:07] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 10:46:09] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 10:46:13] [WARN] [acc_4] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 10:54:40] [WARN] [acc_5] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    56 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 10:55:46] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 10:55:51] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
