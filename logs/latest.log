@@ -3717,3 +3717,4 @@ Call log:
 [2026-12-30 18:51:27] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 18:51:29] [INFO] [acc_2] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/4).
 [2026-12-30 18:51:31] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 19:02:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3']
