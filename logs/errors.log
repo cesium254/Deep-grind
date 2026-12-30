@@ -1713,3 +1713,148 @@ Call log:
 [2026-12-30 08:10:22] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 08:10:24] [WARN] [acc_8] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-30 08:10:28] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-30 08:22:09] [WARN] [acc_1] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:11] [WARN] [acc_2] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:11] [WARN] [acc_4] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    51 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+[2026-12-30 08:22:12] [WARN] [acc_3] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:13] [WARN] [acc_5] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:13] [WARN] [acc_6] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:14] [WARN] [acc_8] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+[2026-12-30 08:22:14] [WARN] [acc_7] Bookmark click error on quanzhi-fashi: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('Добавить в закладки'), button:has-text('Добавить в список'), button:has-text('В закладки'), button:has-text('В список'), button.bookmark-collection__ellipsis, button[class*='bookmark' i]").first
+    - locator resolved to <button disabled type="button" class="bookmark-collection__ellipsis button button--secondary button--fluid button-size--md button--disabled bookmark-collection__ellipsis">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
