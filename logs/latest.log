@@ -3713,3 +3713,7 @@ Call log:
 [2026-12-30 18:36:54] [INFO] [acc_7] Collected card drop (2-stage verified)!
 [2026-12-30 18:36:54] [INFO] [acc_7] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=2/5).
 [2026-12-30 18:36:56] [INFO] [acc_7] (macler) Lv.1 | Coins: 2642 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
+[2026-12-30 18:51:25] [INFO] [acc_3] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/4).
+[2026-12-30 18:51:27] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 18:51:29] [INFO] [acc_2] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/4).
+[2026-12-30 18:51:31] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
