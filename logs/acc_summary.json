@@ -1,19 +1,19 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 14:22:58",
+  "updated_at": "2026-12-30 14:39:51",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:02:43",
+          "ts": "2026-12-30 14:39:51",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
             "coins": 2600,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -21,7 +21,7 @@
               "B": 0,
               "C": 0,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -151,9 +151,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:22:55",
+          "ts": "2026-12-30 14:39:50",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -172,14 +172,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:22:52",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 14:39:49",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -347,8 +347,8 @@
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
         "coins": 2600,
-        "cards_total": 3,
-        "drops_today": 0,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.10",
         "session_ok": true
@@ -1404,15 +1404,15 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:02:49",
+          "ts": "2026-12-30 14:39:50",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
             "coins": 2600,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1420,7 +1420,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 1,
             "shards": {
@@ -1550,9 +1550,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:22:56",
+          "ts": "2026-12-30 14:39:49",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1571,14 +1571,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:22:52",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 14:39:48",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1746,8 +1746,8 @@
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
         "coins": 2600,
-        "cards_total": 4,
-        "drops_today": 0,
+        "cards_total": 5,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.14",
         "session_ok": true
@@ -1756,15 +1756,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 14:02:35",
+          "ts": "2026-12-30 14:39:51",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 2589,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1772,7 +1772,7 @@
               "B": 0,
               "C": 1,
               "D": 0,
-              "F": 1
+              "F": 2
             },
             "shards_total": 1,
             "shards": {
@@ -1902,9 +1902,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:22:57",
+          "ts": "2026-12-30 14:39:50",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1923,14 +1923,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:22:52",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 14:39:49",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594796190065025/pages/12",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2089,8 +2089,8 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 2589,
-        "cards_total": 2,
-        "drops_today": 0,
+        "cards_total": 3,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.17",
         "session_ok": true
