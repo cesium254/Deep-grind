@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 18:51:32",
+  "updated_at": "2026-12-30 19:06:54",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -357,15 +357,15 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 17:05:54",
+          "ts": "2026-12-30 19:06:53",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 2632,
-            "cards_total": 6,
+            "cards_total": 7,
             "cards": {
               "R": 0,
               "S": 0,
@@ -373,7 +373,7 @@
               "B": 1,
               "C": 2,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 0,
             "shards": {
@@ -503,9 +503,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 18:51:27",
+          "ts": "2026-12-30 19:06:52",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -524,14 +524,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:51:25",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 19:06:51",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "martial-god-asura",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -699,8 +699,8 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 2632,
-        "cards_total": 6,
-        "drops_today": 1,
+        "cards_total": 7,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.246.126",
         "session_ok": true
@@ -709,22 +709,22 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:02:47",
+          "ts": "2026-12-30 19:06:54",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
             "coins": 2631,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 1,
-              "D": 0,
+              "D": 1,
               "F": 2
             },
             "shards_total": 1,
@@ -855,9 +855,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 18:51:32",
+          "ts": "2026-12-30 19:06:53",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -876,14 +876,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:51:29",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+          "ts": "2026-12-30 19:06:52",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "martial-god-asura",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1042,8 +1042,8 @@
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
         "coins": 2631,
-        "cards_total": 3,
-        "drops_today": 1,
+        "cards_total": 4,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-30",
         "last_ip": "77.111.244.210",
         "session_ok": true

@@ -3718,3 +3718,9 @@ Call log:
 [2026-12-30 18:51:29] [INFO] [acc_2] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/4).
 [2026-12-30 18:51:31] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 19:02:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3']
+[2026-12-30 19:06:51] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-30 19:06:51] [INFO] [acc_3] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=2/4).
+[2026-12-30 19:06:52] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-30 19:06:52] [INFO] [acc_2] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=2/4).
+[2026-12-30 19:06:53] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2632 | Cards: 7 (S:0 A:0 B:1 C:2 D:2 F:2)
+[2026-12-30 19:06:54] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2631 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 1
