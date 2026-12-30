@@ -2447,3 +2447,5 @@ Call log:
      - retrying click action
        - waiting 500ms
 
+[2026-12-30 12:22:46] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-30 12:22:50] [WARN] [acc_5] Could not open profile menu for quests; skipping quests this pass.
