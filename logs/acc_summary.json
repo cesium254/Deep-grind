@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 17:40:52",
+  "updated_at": "2026-12-30 17:59:52",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2597,11 +2597,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 14:20:16",
+          "ts": "2026-12-30 17:59:52",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382827057537/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 4
           }
@@ -2618,13 +2618,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 14:20:12",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382407627137/pages/12",
+          "ts": "2026-12-30 17:59:48",
+          "ok": false,
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 13,
-            "drop_clicked": true,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -2769,25 +2769,25 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:00:50",
+        "ts": "2026-12-30 17:59:48",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 2,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 0,
-        "coins": 1731,
+        "coins": 1798,
         "cards_total": 2,
         "drops_today": 1,
         "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.26",
+        "last_ip": "77.111.244.209",
         "session_ok": true
       }
     }
