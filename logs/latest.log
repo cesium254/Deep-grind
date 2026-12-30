@@ -3480,3 +3480,5 @@ Call log:
 [2026-12-30 13:25:17] [WARN] [acc_6] Session invalid during work cycle; clearing for immediate Camoufox re-login.
 [2026-12-30 13:25:17] [WARN] [acc_5] Session invalid during work cycle; clearing for immediate Camoufox re-login.
 [2026-12-30 13:25:17] [WARN] [acc_3] Session invalid during work cycle; clearing for immediate Camoufox re-login.
+[2026-12-30 13:26:52] [INFO] === Deep Grind v3.11 started (event=push) | Accounts: 8 | Saved sessions: 0 | Parallel workers: 8 ===
+[2026-12-30 13:26:52] [INFO] Version upgrade 3.10 -> 3.11: queued live reconciliation (cards, cooldown, quests) on all accounts.
