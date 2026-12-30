@@ -2,7 +2,7 @@
   "version": "3.9",
   "paused": false,
   "pause_reason": "",
-  "tg_last_update_id": 846946800,
+  "tg_last_update_id": 846946801,
   "last_daily_report_date": "2026-12-29",
   "last_weekly_report_week": "2026-W51",
   "level5_notified": false,
@@ -14,7 +14,13 @@
     "wu-lian-dian-feng",
     "xing-wu-shen-jue"
   ],
-  "promo_queue": [],
+  "promo_queue": [
+    {
+      "code": "RANOBEISCOMING",
+      "added_ts": 1798615423.440813,
+      "activated_by": []
+    }
+  ],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
