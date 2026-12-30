@@ -3740,3 +3740,5 @@ Call log:
 [2026-12-30 20:08:49] [INFO] [acc_1] (veter) Lv.1 | Coins: 2686 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0)
 [2026-12-30 20:08:50] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2675 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 1
 [2026-12-30 20:40:05] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1']
+[2026-12-30 20:59:05] [INFO] [acc_1] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=2/4).
+[2026-12-30 20:59:07] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
