@@ -3705,3 +3705,4 @@ Call log:
 [2026-12-30 18:21:42] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 18:21:46] [INFO] [acc_2] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=1/4).
 [2026-12-30 18:21:48] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-30 18:22:22] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_8']
