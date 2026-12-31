@@ -5263,3 +5263,13 @@ Call log:
 [2026-12-31 11:01:54] [INFO] [acc_2] Farming cycle done (title=ni-tian-xie-shen, chapters=15, drop_clicked=True, drops_today=2/4).
 [2026-12-31 11:01:57] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=9).
 [2026-12-31 11:01:58] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2765 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2026-12-31 11:02:43] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-31 11:02:43] [INFO] [acc_1] Farming cycle done (title=quanzhi-fashi, chapters=15, drop_clicked=True, drops_today=2/4).
+[2026-12-31 11:02:50] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 11:02:51] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 4 (S:0 A:0 B:1 C:1 D:1 F:1) | Shards: 1
+[2026-12-31 11:03:22] [INFO] [acc_6] Farming cycle done (title=kaiju-yizuo-shan, chapters=3, drop_clicked=False, drops_today=1/5).
+[2026-12-31 11:03:23] [INFO] [acc_4] Farming cycle done (title=kaiju-yizuo-shan, chapters=3, drop_clicked=False, drops_today=1/5).
+[2026-12-31 11:03:24] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 11:03:25] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 11:03:31] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 11:03:33] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
