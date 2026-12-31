@@ -174,10 +174,10 @@
       "contest_retry_ts": 1798665034.7170491,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798694578.3300674,
+      "last_active_ts": 1798694698.4820771,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798694578.3300655,
+      "last_sync_ts": 1798694698.4820755,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -199,7 +199,7 @@
     "acc_3": {
       "slug": "vortex",
       "level": 1,
-      "coins": 2752,
+      "coins": 2810,
       "cards": {
         "R": 0,
         "S": 0,
@@ -219,10 +219,10 @@
       "contest_retry_ts": 1798665034.4389544,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798694593.3988905,
+      "last_active_ts": 1798694698.1903107,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798694593.398889,
+      "last_sync_ts": 1798694698.1903093,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -334,7 +334,7 @@
     "acc_6": {
       "slug": "forge99",
       "level": 1,
-      "coins": 2795,
+      "coins": 2809,
       "cards": {
         "R": 0,
         "S": 0,
@@ -354,10 +354,10 @@
       "contest_retry_ts": 1798665034.6483717,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798694536.6873682,
+      "last_active_ts": 1798694695.894379,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798694536.6873653,
+      "last_sync_ts": 1798694695.8943772,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
