@@ -3521,3 +3521,15 @@ Call log:
 [2026-12-31 14:57:24] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
 [2026-12-31 14:57:25] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1
 [2026-12-31 15:02:50] [INFO] [acc_6] Autoscroll god-of-martial-arts: 8/25 chapters...
+[2026-12-31 15:04:12] [INFO] [acc_3] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=4, drop_clicked=False, drops_today=2/5).
+[2026-12-31 15:04:14] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 15:04:14] [INFO] [acc_6] Farming cycle done (title=god-of-martial-arts, chapters=8, drop_clicked=False, drops_today=2/5).
+[2026-12-31 15:04:15] [INFO] [acc_4] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=2/5).
+[2026-12-31 15:04:16] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 15:04:16] [INFO] [acc_8] Farming cycle done (title=kaiju-yizuo-shan, chapters=3, drop_clicked=False, drops_today=2/4).
+[2026-12-31 15:04:17] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 15:04:19] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 15:04:22] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 15:04:23] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 15:04:23] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2)
+[2026-12-31 15:04:25] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
