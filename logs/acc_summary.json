@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 11:41:51",
+  "updated_at": "2026-12-31 11:50:17",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1396,15 +1396,15 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 10:23:38",
+          "ts": "2026-12-31 11:50:17",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
             "coins": 2820,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1412,7 +1412,7 @@
               "B": 0,
               "C": 2,
               "D": 1,
-              "F": 0
+              "F": 1
             },
             "shards_total": 1,
             "shards": {
@@ -1542,9 +1542,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 11:23:18",
+          "ts": "2026-12-31 11:50:16",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1562,14 +1562,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:23:16",
-          "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
+          "ts": "2026-12-31 11:50:15",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
           "detail": {
-            "title": "kaiju-yizuo-shan",
-            "chapters": 3,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "quanzhi-fashi",
+            "chapters": 7,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1736,8 +1736,8 @@
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
         "coins": 2820,
-        "cards_total": 3,
-        "drops_today": 1,
+        "cards_total": 4,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
         "session_ok": true
