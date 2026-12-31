@@ -4660,3 +4660,12 @@ Call log:
 [2026-12-31 20:03:00] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
 [2026-12-31 20:03:11] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2026-12-31 20:03:14] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:04:06] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-31 20:04:45] [INFO] [acc_6] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:04:45] [INFO] [acc_1] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:04:45] [INFO] [acc_3] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:04:45] [INFO] [acc_7] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:05:17] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:05:17] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:05:17] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:05:17] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
