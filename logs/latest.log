@@ -4609,3 +4609,14 @@ Call log:
 [2026-12-31 19:05:22] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
 [2026-12-31 19:20:08] [INFO] [acc_2] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=3/4).
 [2026-12-31 19:20:10] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 19:20:44] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-31 19:20:55] [INFO] [acc_8] Opera VPN ready (EU #1) on :18089 -> IP 77.111.244.210
+[2026-12-31 19:21:10] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 5395 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2026-12-31 19:21:16] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 19:21:16] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 19:21:17] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 19:21:17] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2026-12-31 19:21:17] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2026-12-31 19:21:18] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 19:21:18] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2026-12-31 19:21:19] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
