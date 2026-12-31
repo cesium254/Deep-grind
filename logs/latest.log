@@ -5101,3 +5101,4 @@ Call log:
 [2026-12-31 10:09:31] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0) | Shards: 1
 [2026-12-31 10:09:31] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 10:09:32] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
+[2026-12-31 10:10:05] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
