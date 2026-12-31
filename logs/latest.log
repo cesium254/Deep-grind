@@ -4549,3 +4549,8 @@ Call log:
 [2026-12-31 17:58:52] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 17:58:53] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1
 [2026-12-31 17:58:54] [INFO] [acc_6] (forge99) Lv.1 | Coins: 4941 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 18:16:15] [INFO] [acc_7] Autoscroll god-of-martial-arts: 8/25 chapters...
+[2026-12-31 18:17:38] [INFO] [acc_7] Farming cycle done (title=god-of-martial-arts, chapters=8, drop_clicked=False, drops_today=3/4).
+[2026-12-31 18:17:40] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 18:17:47] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 18:17:48] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
