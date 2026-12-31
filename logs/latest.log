@@ -3516,3 +3516,7 @@ Call log:
 [2026-12-31 14:45:26] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 14:45:28] [INFO] [acc_7] (macler) Lv.1 | Coins: 2947 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
 [2026-12-31 14:52:43] [INFO] [acc_1] Autoscroll martial-god-asura: 8/25 chapters...
+[2026-12-31 14:57:16] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-31 14:57:16] [INFO] [acc_1] Farming cycle done (title=martial-god-asura, chapters=11, drop_clicked=True, drops_today=3/4).
+[2026-12-31 14:57:24] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 14:57:25] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1

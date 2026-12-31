@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:45:28",
+  "updated_at": "2026-12-31 14:57:25",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:43:34",
+          "ts": "2026-12-31 14:57:25",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1054,7 +1054,7 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 2830,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1062,7 +1062,7 @@
               "B": 1,
               "C": 1,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 1,
             "shards": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:43:34",
+          "ts": "2026-12-31 14:57:25",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:43:33",
+          "ts": "2026-12-31 14:57:24",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1212,18 +1212,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 14:43:23",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
+          "ts": "2026-12-31 14:57:16",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331295987123714/pages/5",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 2
+            "title": "martial-god-asura",
+            "chapters": 11,
+            "drop_clicked": true,
+            "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:43:33",
+          "ts": "2026-12-31 14:57:24",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1386,8 +1386,8 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 2830,
-        "cards_total": 4,
-        "drops_today": 2,
+        "cards_total": 5,
+        "drops_today": 3,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
         "session_ok": true
