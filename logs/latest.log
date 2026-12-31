@@ -5068,3 +5068,18 @@ Call log:
 [2026-12-31 10:04:06] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
 [2026-12-31 10:04:06] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0) | Shards: 1
 [2026-12-31 10:04:38] [INFO] === Deep Grind v3.11 session ended cleanly ===
+[2026-12-31 10:06:06] [INFO] === Deep Grind v3.11 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-31 10:06:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-31 10:06:07] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2026-12-31 10:06:09] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2026-12-31 10:06:31] [INFO] [acc_3] Opera VPN ready (EU #3) on :18084 -> IP 77.111.244.210
+[2026-12-31 10:06:43] [INFO] [acc_6] Opera VPN ready (EU #1) on :18087 -> IP 77.111.244.209
+[2026-12-31 10:07:09] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.10
+[2026-12-31 10:07:39] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 10:07:39] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 10:07:39] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 10:07:40] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 10:07:40] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
+[2026-12-31 10:07:41] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0) | Shards: 1
+[2026-12-31 10:07:41] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 10:07:41] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 4 (S:0 A:0 B:2 C:0 D:0 F:2)
