@@ -4764,3 +4764,17 @@ Call log:
 [2026-12-31 20:22:11] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
 [2026-12-31 20:22:11] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2026-12-31 20:22:11] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2026-12-31 20:22:45] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_6', 'acc_7']
+[2026-12-31 20:23:18] [INFO] [acc_2] Growing MANHUA bookmarks (0 -> 5)...
+[2026-12-31 20:23:25] [INFO] [acc_7] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:23:26] [INFO] [acc_1] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:23:28] [INFO] [acc_4] Growing MANHUA bookmarks (0 -> 5)...
+[2026-12-31 20:23:33] [INFO] [acc_6] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:23:35] [INFO] [acc_3] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:23:48] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:23:48] [WARN] [acc_2] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:23:49] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:23:50] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:24:05] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:24:05] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:24:05] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)

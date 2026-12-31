@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:22:12",
+  "updated_at": "2026-12-31 20:24:06",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -37,16 +37,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:12:38",
-          "ok": true,
-          "url": "https://senkuro.com/manga/a-big-shot-actually",
+          "ts": "2026-12-31 20:23:46",
+          "ok": false,
+          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 3,
-            "slugs": [
-              "dragon-prince-yuan",
-              "i-have-a-dragon-in-my-body",
-              "spare-me-great-lord"
-            ]
+            "count": 0,
+            "slugs": []
           }
         },
         "open_profile_menu": {
@@ -155,7 +151,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:12:53",
+          "ts": "2026-12-31 20:24:05",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -175,7 +171,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:12:40",
+          "ts": "2026-12-31 20:23:48",
           "ok": false,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -185,7 +181,7 @@
               "title": "Платформа манги, ранобэ и комиксов - Senkuro",
               "buttons": [],
               "header": [],
-              "body_snippet": "Лиса заботливо носит ваш контент через волшебный портал... Загрузка"
+              "body_snippet": "Приготовьтесь к приключению! Загрузка"
             }
           }
         },
@@ -338,7 +334,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:12:40",
+        "ts": "2026-12-31 20:23:48",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/longer/bookmarks",
         "detail": {
@@ -348,7 +344,7 @@
             "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [],
             "header": [],
-            "body_snippet": "Лиса заботливо носит ваш контент через волшебный портал... Загрузка"
+            "body_snippet": "Приготовьтесь к приключению! Загрузка"
           }
         }
       },
@@ -477,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:21:51",
+          "ts": "2026-12-31 20:23:55",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -487,7 +483,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:18:12",
+          "ts": "2026-12-31 20:23:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -506,7 +502,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:18:12",
+          "ts": "2026-12-31 20:23:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -767,7 +763,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:11:51",
+          "ts": "2026-12-31 20:23:36",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -881,7 +877,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:12:11",
+          "ts": "2026-12-31 20:24:06",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -901,7 +897,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:11:53",
+          "ts": "2026-12-31 20:23:48",
           "ok": false,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -909,9 +905,78 @@
             "slugs": [],
             "dom": {
               "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-              "buttons": [],
-              "header": [],
-              "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+              "buttons": [
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Обновить страницу"
+              ],
+              "header": [
+                {
+                  "t": "nav-logo__link",
+                  "x": 46,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 163,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 497,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 594,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 703,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Закладки",
+                  "x": 1136,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Уведомление",
+                  "x": 1176,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Сообщения",
+                  "x": 1216,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "nav-avatar",
+                  "x": 1264,
+                  "y": 7,
+                  "w": 42,
+                  "h": 42
+                }
+              ],
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
             }
           }
         },
@@ -1055,7 +1120,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:11:53",
+        "ts": "2026-12-31 20:23:48",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/sadly/bookmarks",
         "detail": {
@@ -1063,9 +1128,78 @@
           "slugs": [],
           "dom": {
             "title": "Платформа манги, ранобэ и комиксов - Senkuro",
-            "buttons": [],
-            "header": [],
-            "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+            "buttons": [
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Обновить страницу"
+            ],
+            "header": [
+              {
+                "t": "nav-logo__link",
+                "x": 46,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 163,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 497,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 594,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 703,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Закладки",
+                "x": 1136,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Уведомление",
+                "x": 1176,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Сообщения",
+                "x": 1216,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "nav-avatar",
+                "x": 1264,
+                "y": 7,
+                "w": 42,
+                "h": 42
+              }
+            ],
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
           }
         }
       },
@@ -1084,7 +1218,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:22:11",
+          "ts": "2026-12-31 20:24:05",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1092,24 +1226,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 6,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
-            "shards_total": 1,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 0,
               "F": 0
             },
             "viewer_errs": []
@@ -1194,7 +1328,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:21:51",
+          "ts": "2026-12-31 20:23:45",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1204,7 +1338,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:23:26",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1357,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:23:26",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1442,7 +1576,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 6,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -1810,7 +1944,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:22:11",
+          "ts": "2026-12-31 20:24:05",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1818,24 +1952,24 @@
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5007,
-            "cards_total": 3,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 2,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 1,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
             "viewer_errs": []
@@ -1920,7 +2054,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:21:51",
+          "ts": "2026-12-31 20:23:45",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1930,7 +2064,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:19:55",
+          "ts": "2026-12-31 20:23:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1949,7 +2083,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:19:55",
+          "ts": "2026-12-31 20:23:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2159,7 +2293,7 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5007,
-        "cards_total": 3,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.209",
@@ -2169,7 +2303,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:22:01",
+          "ts": "2026-12-31 20:24:05",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2177,31 +2311,27 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 4974,
-            "cards_total": 3,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 2,
-              "D": 1,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 2,
+              "D": 0,
               "F": 0
             },
-            "viewer_errs": [
-              {
-                "message": "SyntaxError: Unexpected end of JSON input"
-              }
-            ]
+            "viewer_errs": []
           }
         },
         "bookmarks": {
@@ -2283,7 +2413,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:21:51",
+          "ts": "2026-12-31 20:23:45",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2293,7 +2423,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:19:56",
+          "ts": "2026-12-31 20:23:25",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2312,7 +2442,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:19:56",
+          "ts": "2026-12-31 20:23:25",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2531,7 +2661,7 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 4974,
-        "cards_total": 3,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
