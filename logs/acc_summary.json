@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 07:54:29",
+  "updated_at": "2026-12-31 08:03:48",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2437,15 +2437,15 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:23:56",
+          "ts": "2026-12-31 08:03:48",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183370195329458/pages/12",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 1,
             "coins": 2032,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2453,7 +2453,7 @@
               "B": 0,
               "C": 0,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -2583,9 +2583,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:43:45",
+          "ts": "2026-12-31 08:03:47",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183370195329458/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -2603,14 +2603,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 07:43:43",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464001348952476/pages/3",
+          "ts": "2026-12-31 08:03:46",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183370195329458/pages/12",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 8,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2768,8 +2768,8 @@
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 1,
         "coins": 2032,
-        "cards_total": 3,
-        "drops_today": 0,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.24",
         "session_ok": true
