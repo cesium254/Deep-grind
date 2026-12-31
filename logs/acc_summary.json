@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 10:23:49",
+  "updated_at": "2026-12-31 10:40:00",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 10:22:27",
+          "ts": "2026-12-31 10:40:00",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2095,14 +2095,14 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 2776,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 1,
-              "D": 1,
+              "D": 2,
               "F": 2
             },
             "shards_total": 2,
@@ -2233,7 +2233,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 10:22:26",
+          "ts": "2026-12-31 10:40:00",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2243,7 +2243,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 10:22:26",
+          "ts": "2026-12-31 10:39:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2253,18 +2253,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 07:21:39",
+          "ts": "2026-12-31 10:39:52",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74597107016688001/pages/10",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874730774651311/pages/12",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
+            "title": "ni-tian-xie-shen",
             "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 1
+            "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 10:22:26",
+          "ts": "2026-12-31 10:39:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2427,8 +2427,8 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 2776,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.10",
         "session_ok": true
