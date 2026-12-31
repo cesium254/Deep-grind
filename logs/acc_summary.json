@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:36:38",
+  "updated_at": "2026-12-31 14:43:34",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:02:10",
+          "ts": "2026-12-31 14:43:31",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:02:09",
+          "ts": "2026-12-31 14:43:30",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:02:08",
+          "ts": "2026-12-31 14:43:29",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -521,18 +521,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:00:57",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874154309509551/pages/12",
+          "ts": "2026-12-31 14:43:20",
+          "ok": false,
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "kaiju-yizuo-shan",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:02:08",
+          "ts": "2026-12-31 14:43:29",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -680,14 +680,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 18:51:25",
+        "ts": "2026-12-31 14:43:20",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "kaiju-yizuo-shan",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -698,7 +698,7 @@
         "cards_total": 5,
         "drops_today": 2,
         "quests_checked_date": "2026-12-31",
-        "last_ip": "77.111.244.210",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
@@ -851,11 +851,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 11:01:58",
+          "ts": "2026-12-31 14:43:26",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
@@ -871,13 +871,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:01:54",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874186538475951/pages/11",
+          "ts": "2026-12-31 14:43:23",
+          "ok": false,
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "kaiju-yizuo-shan",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1021,32 +1021,32 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 18:51:29",
+        "ts": "2026-12-31 14:43:23",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "kaiju-yizuo-shan",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 2765,
+        "coins": 2831,
         "cards_total": 3,
         "drops_today": 2,
         "quests_checked_date": "2026-12-31",
-        "last_ip": "77.111.246.14",
+        "last_ip": "77.111.244.210",
         "session_ok": true
       }
     },
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:02:09",
+          "ts": "2026-12-31 14:43:34",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,17 +1192,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:02:08",
+          "ts": "2026-12-31 14:43:34",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
-            "used_today": 1,
-            "available": 9
+            "used_today": 0,
+            "available": 10
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:02:07",
+          "ts": "2026-12-31 14:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1212,18 +1212,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:02:43",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183383549993394/pages/11",
+          "ts": "2026-12-31 14:43:23",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:02:07",
+          "ts": "2026-12-31 14:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1371,14 +1371,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 07:22:29",
+        "ts": "2026-12-31 14:43:23",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160914571576876/pages/8",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:02:10",
+          "ts": "2026-12-31 14:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:02:09",
+          "ts": "2026-12-31 14:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:02:09",
+          "ts": "2026-12-31 14:43:32",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1912,18 +1912,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:14:53",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/11",
+          "ts": "2026-12-31 14:43:22",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 8,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:02:09",
+          "ts": "2026-12-31 14:43:32",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2062,14 +2062,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 11:03:22",
+        "ts": "2026-12-31 14:43:22",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
         "detail": {
-          "title": "kaiju-yizuo-shan",
+          "title": "spare-me-great-lord",
           "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
