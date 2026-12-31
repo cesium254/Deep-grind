@@ -3744,3 +3744,4 @@ Call log:
 [2026-12-30 20:59:07] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-30 21:50:55] [INFO] === Deep Grind v3.11 session ended cleanly ===
 [2026-12-31 01:41:35] [INFO] === Deep Grind v3.11 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2026-12-31 03:15:47] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
