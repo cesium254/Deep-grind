@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:18:45",
+  "updated_at": "2026-12-31 20:19:56",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -408,7 +408,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:16:25",
+          "ts": "2026-12-31 20:19:52",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -652,7 +652,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:16:25",
+        "ts": "2026-12-31 20:19:52",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -1125,7 +1125,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:16:25",
+          "ts": "2026-12-31 20:19:51",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1369,7 +1369,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:16:25",
+        "ts": "2026-12-31 20:19:51",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1930,7 +1930,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:19:55",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1949,7 +1949,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:19:55",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2293,7 +2293,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:19:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2312,7 +2312,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:18:13",
+          "ts": "2026-12-31 20:19:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
