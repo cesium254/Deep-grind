@@ -4713,3 +4713,4 @@ Call log:
 [2026-12-31 20:12:36] [INFO] [acc_4] Added MANHUA bookmark: i-have-a-dragon-in-my-body
 [2026-12-31 20:12:40] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
 [2026-12-31 20:12:42] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:13:26] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
