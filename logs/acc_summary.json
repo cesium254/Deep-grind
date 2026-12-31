@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:50:17",
+  "updated_at": "2026-12-31 20:52:10",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:50:16",
+          "ts": "2026-12-31 20:52:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -404,7 +404,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:49:42",
+          "ts": "2026-12-31 20:51:24",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -473,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:49:56",
+          "ts": "2026-12-31 20:51:39",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -648,7 +648,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:49:42",
+        "ts": "2026-12-31 20:51:24",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -1080,7 +1080,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:50:16",
+          "ts": "2026-12-31 20:52:00",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1088,24 +1088,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 0,
+            "cards_total": 6,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
-              "C": 0,
-              "D": 0,
-              "F": 0
+              "B": 1,
+              "C": 1,
+              "D": 2,
+              "F": 2
             },
-            "shards_total": 0,
+            "shards_total": 1,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "viewer_errs": []
@@ -1121,7 +1121,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:49:41",
+          "ts": "2026-12-31 20:51:24",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1190,7 +1190,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:49:56",
+          "ts": "2026-12-31 20:51:39",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1365,7 +1365,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:49:41",
+        "ts": "2026-12-31 20:51:24",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1438,7 +1438,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 0,
+        "cards_total": 6,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -1806,7 +1806,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:50:06",
+          "ts": "2026-12-31 20:52:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1836,7 +1836,7 @@
             },
             "viewer_errs": [
               {
-                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+                "message": "SyntaxError: Unexpected end of JSON input"
               }
             ]
           }
@@ -1920,7 +1920,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:49:56",
+          "ts": "2026-12-31 20:51:49",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1930,7 +1930,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:47:53",
+          "ts": "2026-12-31 20:51:30",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1949,7 +1949,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:47:53",
+          "ts": "2026-12-31 20:51:30",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2169,7 +2169,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:50:15",
+          "ts": "2026-12-31 20:52:10",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2210,7 +2210,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:49:41",
+          "ts": "2026-12-31 20:51:33",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2279,7 +2279,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:49:56",
+          "ts": "2026-12-31 20:51:49",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2454,7 +2454,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:49:41",
+        "ts": "2026-12-31 20:51:33",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/macler",
         "detail": {
@@ -2569,7 +2569,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:38:54",
+          "ts": "2026-12-31 20:51:49",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2703,7 +2703,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:39:07",
+          "ts": "2026-12-31 20:52:01",
           "ok": false,
           "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
@@ -2715,8 +2715,6 @@
                 "Смена сайта",
                 "Поиск",
                 "Экосистема",
-                "Смена темы",
-                "Войти",
                 "Обновить страницу"
               ],
               "header": [
@@ -2756,21 +2754,35 @@
                   "h": 36
                 },
                 {
-                  "t": "Смена темы",
-                  "x": 1219,
+                  "t": "Закладки",
+                  "x": 1173,
                   "y": 10,
                   "w": 36,
                   "h": 36
                 },
                 {
-                  "t": "Войти",
-                  "x": 1259,
+                  "t": "Уведомление",
+                  "x": 1213,
                   "y": 10,
-                  "w": 83,
+                  "w": 36,
                   "h": 36
+                },
+                {
+                  "t": "Сообщения",
+                  "x": 1253,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "nav-avatar",
+                  "x": 1301,
+                  "y": 7,
+                  "w": 42,
+                  "h": 42
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема Войти 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
             }
           }
         },
@@ -2914,7 +2926,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:39:07",
+        "ts": "2026-12-31 20:52:01",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/natervibe/bookmarks",
         "detail": {
@@ -2926,8 +2938,6 @@
               "Смена сайта",
               "Поиск",
               "Экосистема",
-              "Смена темы",
-              "Войти",
               "Обновить страницу"
             ],
             "header": [
@@ -2967,21 +2977,35 @@
                 "h": 36
               },
               {
-                "t": "Смена темы",
-                "x": 1219,
+                "t": "Закладки",
+                "x": 1173,
                 "y": 10,
                 "w": 36,
                 "h": 36
               },
               {
-                "t": "Войти",
-                "x": 1259,
+                "t": "Уведомление",
+                "x": 1213,
                 "y": 10,
-                "w": 83,
+                "w": 36,
                 "h": 36
+              },
+              {
+                "t": "Сообщения",
+                "x": 1253,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "nav-avatar",
+                "x": 1301,
+                "y": 7,
+                "w": 42,
+                "h": 42
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема Войти 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
           }
         }
       },

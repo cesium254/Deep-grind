@@ -3057,3 +3057,15 @@ Call log:
 [2026-12-31 20:50:15] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2026-12-31 20:50:16] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-31 20:50:16] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:50:50] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-31 20:51:24] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:51:24] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:51:30] [INFO] [acc_6] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:51:31] [INFO] [acc_8] Growing MANHUA bookmarks (0 -> 5)...
+[2026-12-31 20:51:33] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:52:00] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:52:00] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2026-12-31 20:52:00] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2026-12-31 20:52:01] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:52:10] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2026-12-31 20:52:18] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=unparsed.
