@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:26:09",
+  "updated_at": "2026-12-31 20:28:03",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:25:59",
+          "ts": "2026-12-31 20:28:03",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -371,15 +371,15 @@
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 4942,
-            "cards_total": 5,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 2,
+              "B": 0,
               "C": 0,
-              "D": 2,
-              "F": 1
+              "D": 0,
+              "F": 0
             },
             "shards_total": 0,
             "shards": {
@@ -404,7 +404,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:25:23",
+          "ts": "2026-12-31 20:27:25",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -473,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:25:38",
+          "ts": "2026-12-31 20:27:42",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -648,7 +648,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:25:23",
+        "ts": "2026-12-31 20:27:25",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -721,7 +721,7 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 4942,
-        "cards_total": 5,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.10",
@@ -1218,7 +1218,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:26:09",
+          "ts": "2026-12-31 20:28:03",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1226,24 +1226,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 6,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
-            "shards_total": 1,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 0,
               "F": 0
             },
             "viewer_errs": []
@@ -1328,7 +1328,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:25:49",
+          "ts": "2026-12-31 20:27:42",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1338,7 +1338,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:25:28",
+          "ts": "2026-12-31 20:27:22",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1357,7 +1357,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:25:28",
+          "ts": "2026-12-31 20:27:22",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1576,7 +1576,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 6,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -1944,7 +1944,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:25:59",
+          "ts": "2026-12-31 20:27:52",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1952,24 +1952,24 @@
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5007,
-            "cards_total": 0,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 2,
               "F": 0
             },
-            "shards_total": 0,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 1,
               "F": 0
             },
             "viewer_errs": []
@@ -2054,7 +2054,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:25:38",
+          "ts": "2026-12-31 20:27:32",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2064,7 +2064,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:23:33",
+          "ts": "2026-12-31 20:27:21",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2083,7 +2083,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:23:33",
+          "ts": "2026-12-31 20:27:21",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2293,7 +2293,7 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5007,
-        "cards_total": 0,
+        "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.209",
@@ -2303,7 +2303,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:25:59",
+          "ts": "2026-12-31 20:27:52",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2311,24 +2311,24 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 4974,
-            "cards_total": 0,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 2,
+              "D": 1,
               "F": 0
             },
-            "shards_total": 0,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 2,
               "F": 0
             },
             "viewer_errs": []
@@ -2413,7 +2413,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:25:38",
+          "ts": "2026-12-31 20:27:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2423,7 +2423,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:25:28",
+          "ts": "2026-12-31 20:27:20",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2442,7 +2442,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:25:28",
+          "ts": "2026-12-31 20:27:20",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2661,7 +2661,7 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 4974,
-        "cards_total": 0,
+        "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
@@ -2703,7 +2703,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:14:29",
+          "ts": "2026-12-31 20:27:34",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2837,27 +2837,86 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:14:47",
+          "ts": "2026-12-31 20:27:46",
           "ok": false,
           "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [],
             "dom": {
-              "title": "senkuro.com | 504: Gateway time-out",
+              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
               "buttons": [
-                "Click to reveal"
+                "Смена сайта",
+                "Поиск",
+                "Экосистема",
+                "Обновить страницу"
               ],
               "header": [
                 {
-                  "t": "cloudflare.com",
-                  "x": 279,
-                  "y": 118,
-                  "w": 119,
-                  "h": 19
+                  "t": "nav-logo__link",
+                  "x": 83,
+                  "y": 16,
+                  "w": 117,
+                  "h": 24
+                },
+                {
+                  "t": "Смена сайта",
+                  "x": 200,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Поиск",
+                  "x": 534,
+                  "y": 10,
+                  "w": 85,
+                  "h": 36
+                },
+                {
+                  "t": "Каталог",
+                  "x": 631,
+                  "y": 10,
+                  "w": 97,
+                  "h": 36
+                },
+                {
+                  "t": "Экосистема",
+                  "x": 740,
+                  "y": 10,
+                  "w": 150,
+                  "h": 36
+                },
+                {
+                  "t": "Закладки",
+                  "x": 1173,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Уведомление",
+                  "x": 1213,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "Сообщения",
+                  "x": 1253,
+                  "y": 10,
+                  "w": 36,
+                  "h": 36
+                },
+                {
+                  "t": "nav-avatar",
+                  "x": 1301,
+                  "y": 7,
+                  "w": 42,
+                  "h": 42
                 }
               ],
-              "body_snippet": "Gateway time-out Error code 504 Visit cloudflare.com for more information. 2026-12-31 18:14:44 UTC You Browser Working Amsterdam Cloudflare Working senkuro.com Host Error What happened? The web server reported a gateway time-out error. What can I do? Please tr"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
             }
           }
         },
@@ -3001,27 +3060,86 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:14:47",
+        "ts": "2026-12-31 20:27:46",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/natervibe/bookmarks",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [],
           "dom": {
-            "title": "senkuro.com | 504: Gateway time-out",
+            "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [
-              "Click to reveal"
+              "Смена сайта",
+              "Поиск",
+              "Экосистема",
+              "Обновить страницу"
             ],
             "header": [
               {
-                "t": "cloudflare.com",
-                "x": 279,
-                "y": 118,
-                "w": 119,
-                "h": 19
+                "t": "nav-logo__link",
+                "x": 83,
+                "y": 16,
+                "w": 117,
+                "h": 24
+              },
+              {
+                "t": "Смена сайта",
+                "x": 200,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Поиск",
+                "x": 534,
+                "y": 10,
+                "w": 85,
+                "h": 36
+              },
+              {
+                "t": "Каталог",
+                "x": 631,
+                "y": 10,
+                "w": 97,
+                "h": 36
+              },
+              {
+                "t": "Экосистема",
+                "x": 740,
+                "y": 10,
+                "w": 150,
+                "h": 36
+              },
+              {
+                "t": "Закладки",
+                "x": 1173,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Уведомление",
+                "x": 1213,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "Сообщения",
+                "x": 1253,
+                "y": 10,
+                "w": 36,
+                "h": 36
+              },
+              {
+                "t": "nav-avatar",
+                "x": 1301,
+                "y": 7,
+                "w": 42,
+                "h": 42
               }
             ],
-            "body_snippet": "Gateway time-out Error code 504 Visit cloudflare.com for more information. 2026-12-31 18:14:44 UTC You Browser Working Amsterdam Cloudflare Working senkuro.com Host Error What happened? The web server reported a gateway time-out error. What can I do? Please tr"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация"
           }
         }
       },
