@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 18:59:56",
+  "updated_at": "2026-12-31 19:01:23",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -705,14 +705,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 15:45:41",
+          "ts": "2026-12-31 19:01:07",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/11",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2831,
+            "coins": 4963,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:40:59",
+          "ts": "2026-12-31 19:01:19",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:40:58",
+          "ts": "2026-12-31 19:01:18",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:40:57",
+          "ts": "2026-12-31 19:01:18",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:40:57",
+          "ts": "2026-12-31 19:01:18",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:41:01",
+          "ts": "2026-12-31 19:01:20",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:41:01",
+          "ts": "2026-12-31 19:01:20",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:41:00",
+          "ts": "2026-12-31 19:01:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:41:00",
+          "ts": "2026-12-31 19:01:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:40:59",
+          "ts": "2026-12-31 19:01:23",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2140,7 +2140,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:40:58",
+          "ts": "2026-12-31 19:01:22",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2150,7 +2150,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:40:58",
+          "ts": "2026-12-31 19:01:22",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2171,7 +2171,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:40:58",
+          "ts": "2026-12-31 19:01:22",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
