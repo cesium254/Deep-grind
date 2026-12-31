@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:21:06",
+  "updated_at": "2026-12-31 14:24:25",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -705,14 +705,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 11:01:58",
+          "ts": "2026-12-31 14:24:25",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874221418308015/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2765,
+            "coins": 2831,
             "cards_total": 3,
             "cards": {
               "R": 0,
