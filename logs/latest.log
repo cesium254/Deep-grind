@@ -4679,3 +4679,11 @@ Call log:
 [2026-12-31 20:07:01] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
 [2026-12-31 20:07:01] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2026-12-31 20:07:34] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-31 20:08:08] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:08:08] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:08:08] [WARN] [acc_6] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:08:12] [INFO] [acc_1] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:08:34] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2026-12-31 20:08:34] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2026-12-31 20:08:34] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2026-12-31 20:08:44] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
