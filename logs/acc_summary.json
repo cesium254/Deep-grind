@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:30:07",
+  "updated_at": "2026-12-31 20:30:17",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1218,7 +1218,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:28:03",
+          "ts": "2026-12-31 20:30:17",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1226,24 +1226,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 0,
+            "cards_total": 6,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
-              "C": 0,
-              "D": 0,
-              "F": 0
+              "B": 1,
+              "C": 1,
+              "D": 2,
+              "F": 2
             },
-            "shards_total": 0,
+            "shards_total": 1,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "viewer_errs": []
@@ -1576,7 +1576,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 0,
+        "cards_total": 6,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
