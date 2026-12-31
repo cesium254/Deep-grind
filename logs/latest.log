@@ -4555,3 +4555,8 @@ Call log:
 [2026-12-31 18:17:47] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 18:17:48] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
 [2026-12-31 18:18:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-31 18:22:37] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2026-12-31 18:22:37] [INFO] [acc_7] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=4/4).
+[2026-12-31 18:22:45] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 18:22:48] [INFO] [acc_7] Forged 3xF upgrade via GraphQL (left=8).
+[2026-12-31 18:22:49] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
