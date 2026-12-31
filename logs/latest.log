@@ -5137,3 +5137,4 @@ Call log:
 [2026-12-31 10:13:20] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0) | Shards: 1
 [2026-12-31 10:13:21] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 4 (S:0 A:0 B:2 C:0 D:0 F:2)
 [2026-12-31 10:13:21] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 10:13:54] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
