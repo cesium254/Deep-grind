@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:44:46",
+  "updated_at": "2026-12-31 20:46:19",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -408,7 +408,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:42:26",
+          "ts": "2026-12-31 20:45:54",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -477,7 +477,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:44:25",
+          "ts": "2026-12-31 20:46:08",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -652,7 +652,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:42:26",
+        "ts": "2026-12-31 20:45:54",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -767,7 +767,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:35:07",
+          "ts": "2026-12-31 20:46:09",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -901,7 +901,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:35:10",
+          "ts": "2026-12-31 20:46:11",
           "ok": false,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -911,7 +911,7 @@
               "title": "Платформа манги, ранобэ и комиксов - Senkuro",
               "buttons": [],
               "header": [],
-              "body_snippet": "Волшебство лисы проникает в каждый пиксель... Загрузка"
+              "body_snippet": "Лиса занимается загрузкой вашего контента. Осторожно, магия в действии! Загрузка"
             }
           }
         },
@@ -1055,7 +1055,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:35:10",
+        "ts": "2026-12-31 20:46:11",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/sadly/bookmarks",
         "detail": {
@@ -1065,7 +1065,7 @@
             "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [],
             "header": [],
-            "body_snippet": "Волшебство лисы проникает в каждый пиксель... Загрузка"
+            "body_snippet": "Лиса занимается загрузкой вашего контента. Осторожно, магия в действии! Загрузка"
           }
         }
       },
@@ -1129,7 +1129,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:44:10",
+          "ts": "2026-12-31 20:45:54",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1198,7 +1198,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:44:25",
+          "ts": "2026-12-31 20:46:08",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1373,7 +1373,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:44:10",
+        "ts": "2026-12-31 20:45:54",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1814,7 +1814,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:44:46",
+          "ts": "2026-12-31 20:46:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1822,31 +1822,27 @@
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5007,
-            "cards_total": 0,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 2,
               "F": 0
             },
-            "shards_total": 0,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 1,
               "F": 0
             },
-            "viewer_errs": [
-              {
-                "message": "SyntaxError: Unexpected end of JSON input"
-              }
-            ]
+            "viewer_errs": []
           }
         },
         "bookmarks": {
@@ -1859,7 +1855,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:38:39",
+          "ts": "2026-12-31 20:45:54",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1928,7 +1924,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:44:25",
+          "ts": "2026-12-31 20:46:08",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2094,7 +2090,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:38:39",
+        "ts": "2026-12-31 20:45:54",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -2167,7 +2163,7 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5007,
-        "cards_total": 0,
+        "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.209",
@@ -2291,7 +2287,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:44:25",
+          "ts": "2026-12-31 20:46:19",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2301,7 +2297,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:44:13",
+          "ts": "2026-12-31 20:45:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2320,7 +2316,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:44:13",
+          "ts": "2026-12-31 20:45:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
