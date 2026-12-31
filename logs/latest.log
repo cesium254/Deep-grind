@@ -5303,3 +5303,8 @@ Call log:
 [2026-12-31 11:38:53] [INFO] [acc_4] Collected card drop (2-stage verified)!
 [2026-12-31 11:38:53] [INFO] [acc_4] Farming cycle done (title=quanzhi-fashi, chapters=12, drop_clicked=True, drops_today=2/5).
 [2026-12-31 11:38:54] [INFO] [acc_4] (longer) Lv.1 | Coins: 2820 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
+[2026-12-31 11:40:46] [INFO] [acc_8] Collected card drop (2-stage verified)!
+[2026-12-31 11:40:46] [INFO] [acc_8] Farming cycle done (title=ni-tian-xie-shen, chapters=15, drop_clicked=True, drops_today=2/4).
+[2026-12-31 11:40:49] [INFO] [acc_8] Forged 3xF upgrade via GraphQL (left=8).
+[2026-12-31 11:40:52] [INFO] [acc_8] Forged 3xD upgrade via GraphQL (left=7).
+[2026-12-31 11:40:53] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 2032 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 2
