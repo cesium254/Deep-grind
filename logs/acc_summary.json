@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-30 20:59:08",
+  "updated_at": "2026-12-31 07:03:34",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:20:57",
+          "ts": "2026-12-31 07:03:28",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/2",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2642,
+            "coins": 2686,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -357,9 +357,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 20:08:47",
+          "ts": "2026-12-31 07:03:29",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -709,9 +709,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 19:06:54",
+          "ts": "2026-12-31 07:03:29",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -1052,9 +1052,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 20:08:49",
+          "ts": "2026-12-31 07:03:29",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -1404,14 +1404,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:20:51",
+          "ts": "2026-12-31 07:03:28",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2642,
+            "coins": 2686,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1756,9 +1756,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 20:08:50",
+          "ts": "2026-12-31 07:03:28",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -2099,9 +2099,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 20:08:47",
+          "ts": "2026-12-31 07:03:29",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -2451,7 +2451,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-30 18:29:45",
+          "ts": "2026-12-31 07:03:34",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
