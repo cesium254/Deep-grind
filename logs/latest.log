@@ -4647,3 +4647,5 @@ Call log:
 [2026-12-31 20:01:00] [INFO] [acc_5] Farming cycle done (title=martial-god-asura, chapters=16, drop_clicked=False, drops_today=3/4).
 [2026-12-31 20:01:00] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=unparsed.
 [2026-12-31 20:01:02] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:01:51] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-31 20:01:51] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7', 'acc_8']
