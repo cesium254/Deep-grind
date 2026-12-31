@@ -4607,3 +4607,5 @@ Call log:
 [2026-12-31 19:05:13] [INFO] [acc_3] Farming cycle done (title=martial-god-asura, chapters=4, drop_clicked=True, drops_today=4/5).
 [2026-12-31 19:05:21] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
 [2026-12-31 19:05:22] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2026-12-31 19:20:08] [INFO] [acc_2] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=3/4).
+[2026-12-31 19:20:10] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
