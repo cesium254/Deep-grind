@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:10:28",
+  "updated_at": "2026-12-31 20:11:53",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -475,11 +475,13 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:09:55",
+          "ts": "2026-12-31 20:11:42",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "active_executed": []
+            "active_executed": [
+              "share_titles"
+            ]
           }
         },
         "farm_drop": {
@@ -494,13 +496,15 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:09:55",
+          "ts": "2026-12-31 20:11:42",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "active": [],
+            "active": [
+              "share_titles"
+            ],
             "plan_today": {
-              "share_titles": 0,
+              "share_titles": 5,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -509,9 +513,9 @@
               "add_bookmark": 0
             },
             "counts": {
-              "daily": 0,
-              "weekly": 0,
-              "monthly": 0
+              "daily": 6,
+              "weekly": 7,
+              "monthly": 5
             }
           }
         },
@@ -755,9 +759,9 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-30 13:05:50",
+          "ts": "2026-12-31 20:11:51",
           "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
             "count": 0,
             "slugs": []
@@ -889,14 +893,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:00:57",
+          "ts": "2026-12-31 20:11:53",
           "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
+          "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 8,
-            "drop_clicked": false,
-            "drops_today": 3
+            "reason": "no_autoscroll_bookmark",
+            "slugs": [],
+            "dom": {
+              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
+              "buttons": [],
+              "header": [],
+              "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+            }
           }
         },
         "quests_modal": {
@@ -1039,14 +1047,18 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:00:57",
+        "ts": "2026-12-31 20:11:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
+        "url": "https://senkuro.com/users/sadly/bookmarks",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 8,
-          "drop_clicked": false,
-          "drops_today": 3
+          "reason": "no_autoscroll_bookmark",
+          "slugs": [],
+          "dom": {
+            "title": "Платформа манги, ранобэ и комиксов - Senkuro",
+            "buttons": [],
+            "header": [],
+            "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+          }
         }
       },
       "meta": {
@@ -1105,19 +1117,18 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-30 13:06:00",
+          "ts": "2026-12-31 20:11:37",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
-            "title": "Veter",
+            "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [
               "Смена сайта",
               "Поиск",
               "Экосистема",
               "Смена темы",
               "Войти",
-              "more options",
-              "copy"
+              "Обновить страницу"
             ],
             "header": [
               {
@@ -1168,49 +1179,14 @@
                 "y": 10,
                 "w": 83,
                 "h": 36
-              },
-              {
-                "t": "Все карточки",
-                "x": 791,
-                "y": 538,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 770,
-                "y": 890,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 814,
-                "y": 1060,
-                "w": 112,
-                "h": 36
-              },
-              {
-                "t": "История действий",
-                "x": 984,
-                "y": 538,
-                "w": 244,
-                "h": 36
-              },
-              {
-                "t": "button button--secondary button--icon bu",
-                "x": 1192,
-                "y": 538,
-                "w": 36,
-                "h": 36
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Veter 1 Уровень Коллекционные карточки Все карточки Достижения 12 Все достижения Библиотека манги 7 Вся манга Читаю 7 Маньхуа Маг на полную ставку Маньхуа Восставший против неба Маньхуа Бог боевых искусств Маньхуа Пощади меня, Ве",
+            "body_snippet": "Поиск Каталог Экосистема Войти 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация",
             "popovers": []
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:10:07",
+          "ts": "2026-12-31 20:11:51",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1385,14 +1361,72 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 14:43:23",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
+        "ts": "2026-12-31 20:11:37",
+        "step": "open_profile_menu",
+        "url": "https://senkuro.com/users/veter",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 4,
-          "drop_clicked": false,
-          "drops_today": 2
+          "title": "Платформа манги, ранобэ и комиксов - Senkuro",
+          "buttons": [
+            "Смена сайта",
+            "Поиск",
+            "Экосистема",
+            "Смена темы",
+            "Войти",
+            "Обновить страницу"
+          ],
+          "header": [
+            {
+              "t": "nav-logo__link",
+              "x": 20,
+              "y": 16,
+              "w": 117,
+              "h": 24
+            },
+            {
+              "t": "Смена сайта",
+              "x": 137,
+              "y": 10,
+              "w": 36,
+              "h": 36
+            },
+            {
+              "t": "Поиск",
+              "x": 454,
+              "y": 10,
+              "w": 85,
+              "h": 36
+            },
+            {
+              "t": "Каталог",
+              "x": 551,
+              "y": 10,
+              "w": 97,
+              "h": 36
+            },
+            {
+              "t": "Экосистема",
+              "x": 660,
+              "y": 10,
+              "w": 150,
+              "h": 36
+            },
+            {
+              "t": "Смена темы",
+              "x": 1122,
+              "y": 10,
+              "w": 36,
+              "h": 36
+            },
+            {
+              "t": "Войти",
+              "x": 1162,
+              "y": 10,
+              "w": 83,
+              "h": 36
+            }
+          ],
+          "body_snippet": "Поиск Каталог Экосистема Войти 700 Загружаюсь... но без интернета не выходит Проверь, есть ли интернет, и попробуй обновить страницу Версия приложения 311226 Обновить страницу На главную Техническая информация",
+          "popovers": []
         }
       },
       "meta": {
@@ -1801,7 +1835,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:08:08",
+          "ts": "2026-12-31 20:11:37",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1870,7 +1904,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:10:07",
+          "ts": "2026-12-31 20:11:51",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2036,7 +2070,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:08:08",
+        "ts": "2026-12-31 20:11:37",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -2239,7 +2273,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:06:29",
+          "ts": "2026-12-31 20:11:41",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2258,7 +2292,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:06:29",
+          "ts": "2026-12-31 20:11:41",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
