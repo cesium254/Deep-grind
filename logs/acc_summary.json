@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:24:25",
+  "updated_at": "2026-12-31 14:36:38",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2087,22 +2087,22 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:21:06",
+          "ts": "2026-12-31 14:36:38",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2776,
-            "cards_total": 5,
+            "coins": 2881,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 2,
+              "C": 2,
+              "D": 0,
               "F": 2
             },
             "shards_total": 2,
@@ -2233,17 +2233,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:21:05",
+          "ts": "2026-12-31 14:36:37",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 1,
+            "used_today": 1,
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:21:04",
+          "ts": "2026-12-31 14:36:34",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2253,18 +2253,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 14:20:55",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
+          "ts": "2026-12-31 14:36:26",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183376235127218/pages/12",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 2
+            "title": "quanzhi-fashi",
+            "chapters": 9,
+            "drop_clicked": true,
+            "drops_today": 3
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:21:04",
+          "ts": "2026-12-31 14:36:34",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2426,11 +2426,11 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2776,
-        "cards_total": 5,
-        "drops_today": 2,
+        "coins": 2881,
+        "cards_total": 4,
+        "drops_today": 3,
         "quests_checked_date": "2026-12-31",
-        "last_ip": "77.111.246.10",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
