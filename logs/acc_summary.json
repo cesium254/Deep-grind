@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 15:16:27",
+  "updated_at": "2026-12-31 15:24:42",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -851,7 +851,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:43:26",
+          "ts": "2026-12-31 15:24:42",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -871,12 +871,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 14:43:23",
+          "ts": "2026-12-31 15:24:39",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
           "detail": {
-            "title": "kaiju-yizuo-shan",
-            "chapters": 3,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
             "drop_clicked": false,
             "drops_today": 2
           }
@@ -1021,12 +1021,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 14:43:23",
+        "ts": "2026-12-31 15:24:39",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 3,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
           "drops_today": 2
         }
@@ -1542,9 +1542,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 11:50:16",
+          "ts": "2026-12-31 15:24:42",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -1562,13 +1562,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 11:50:15",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
+          "ts": "2026-12-31 15:24:40",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 7,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1721,14 +1721,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 11:23:16",
+        "ts": "2026-12-31 15:24:40",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56475038341161372/pages/3",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
         "detail": {
-          "title": "kaiju-yizuo-shan",
+          "title": "spare-me-great-lord",
           "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1739,7 +1739,7 @@
         "cards_total": 4,
         "drops_today": 2,
         "quests_checked_date": "2026-12-31",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     },
