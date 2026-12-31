@@ -3508,3 +3508,6 @@ Call log:
 [2026-12-31 14:43:33] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
 [2026-12-31 14:43:33] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
 [2026-12-31 14:43:34] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 4 (S:0 A:0 B:1 C:1 D:1 F:1) | Shards: 1
+[2026-12-31 14:44:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_6', 'acc_7', 'acc_8']
+[2026-12-31 14:44:34] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
+[2026-12-31 14:45:01] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.17
