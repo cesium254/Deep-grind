@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 15:46:47",
+  "updated_at": "2026-12-31 16:01:35",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2619,14 +2619,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 15:25:35",
-          "ok": false,
-          "url": "https://senkuro.com/users/natervibe/bookmarks",
+          "ts": "2026-12-31 16:01:35",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
           "detail": {
-            "error": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://senkuro.com/users/natervibe/bookmarks\nCall log:\n  - navigating to \"https://senkuro.com/users/natervibe/bookmarks\", waiting until \"domcontentloaded\"\n",
-            "dom": {
-              "snapshot_err": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
-            }
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 12,
+            "drop_clicked": true,
+            "drops_today": 3
           }
         },
         "quests_modal": {
