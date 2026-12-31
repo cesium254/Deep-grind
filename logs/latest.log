@@ -4405,3 +4405,12 @@ Call log:
 [2026-12-31 17:24:59] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
 [2026-12-31 17:25:00] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
 [2026-12-31 17:25:00] [INFO] [acc_6] (forge99) Lv.1 | Coins: 4941 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 17:25:33] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2026-12-31 17:25:53] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 17:25:54] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1
+[2026-12-31 17:25:54] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 17:25:54] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 17:25:56] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
+[2026-12-31 17:25:56] [INFO] [acc_6] (forge99) Lv.1 | Coins: 4941 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 17:25:56] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 17:25:57] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
