@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 13:42:19",
+  "updated_at": "2026-12-31 14:01:04",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2253,13 +2253,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 10:39:52",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874730774651311/pages/12",
+          "ts": "2026-12-31 14:01:04",
+          "ok": false,
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "kaiju-yizuo-shan",
+            "chapters": 2,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -2412,14 +2412,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 18:21:41",
+        "ts": "2026-12-31 14:01:04",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "kaiju-yizuo-shan",
+          "chapters": 2,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
