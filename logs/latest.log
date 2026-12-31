@@ -3582,3 +3582,4 @@ Call log:
 [2026-12-31 15:26:45] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 15:26:46] [INFO] [acc_1] (veter) Lv.1 | Coins: 2935 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1
 [2026-12-31 15:26:47] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2914 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 15:27:20] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
