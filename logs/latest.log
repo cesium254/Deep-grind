@@ -3474,3 +3474,7 @@ Call log:
 [2026-12-31 14:02:09] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 14:02:10] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2)
 [2026-12-31 14:02:10] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
+[2026-12-31 14:20:55] [INFO] [acc_7] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=4, drop_clicked=False, drops_today=2/4).
+[2026-12-31 14:20:57] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 14:21:04] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 14:21:06] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 5 (S:0 A:0 B:0 C:1 D:2 F:2) | Shards: 2

@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:02:10",
+  "updated_at": "2026-12-31 14:21:06",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:01:15",
+          "ts": "2026-12-31 14:21:06",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2233,7 +2233,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:01:14",
+          "ts": "2026-12-31 14:21:05",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2243,7 +2243,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:01:14",
+          "ts": "2026-12-31 14:21:04",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2253,18 +2253,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 14:01:04",
+          "ts": "2026-12-31 14:20:55",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
           "detail": {
-            "title": "kaiju-yizuo-shan",
-            "chapters": 2,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
             "drop_clicked": false,
             "drops_today": 2
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:01:14",
+          "ts": "2026-12-31 14:21:04",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2412,12 +2412,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 14:01:04",
+        "ts": "2026-12-31 14:20:55",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan/chapters/56473733073756572/pages/6",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
         "detail": {
-          "title": "kaiju-yizuo-shan",
-          "chapters": 2,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
           "drops_today": 2
         }
