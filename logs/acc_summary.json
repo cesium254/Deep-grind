@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 19:40:12",
+  "updated_at": "2026-12-31 19:42:17",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:22:47",
+          "ts": "2026-12-31 19:41:57",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 4847,
+            "coins": 4952,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:11",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:10",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:21:16",
+          "ts": "2026-12-31 19:42:10",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -532,7 +532,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:21:16",
+          "ts": "2026-12-31 19:42:10",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:21:19",
+          "ts": "2026-12-31 19:42:06",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:21:19",
+          "ts": "2026-12-31 19:42:06",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:21:18",
+          "ts": "2026-12-31 19:42:05",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:21:18",
+          "ts": "2026-12-31 19:42:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1396,14 +1396,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:22:41",
+          "ts": "2026-12-31 19:41:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 4847,
+            "coins": 4952,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:12",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:11",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:21:16",
+          "ts": "2026-12-31 19:42:10",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:21:16",
+          "ts": "2026-12-31 19:42:10",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:21:18",
+          "ts": "2026-12-31 19:42:17",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2140,7 +2140,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:21:18",
+          "ts": "2026-12-31 19:42:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2150,7 +2150,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2171,7 +2171,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:21:17",
+          "ts": "2026-12-31 19:42:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
