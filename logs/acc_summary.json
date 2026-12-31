@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 10:40:00",
+  "updated_at": "2026-12-31 10:42:46",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1542,13 +1542,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:21:29",
+          "ts": "2026-12-31 10:42:37",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 2,
-            "available": 3
+            "available": 8
           }
         },
         "quests_done": {
@@ -1562,13 +1562,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 07:20:08",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874186538475951/pages/11",
+          "ts": "2026-12-31 10:42:35",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000644309404/pages/1",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1721,14 +1721,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:22:52",
+        "ts": "2026-12-31 10:42:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000644309404/pages/1",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 10:22:26",
+          "ts": "2026-12-31 10:42:46",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 10:22:26",
+          "ts": "2026-12-31 10:42:45",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 10:22:25",
+          "ts": "2026-12-31 10:42:44",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1912,18 +1912,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 07:20:54",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873975850197423/pages/10",
+          "ts": "2026-12-31 10:42:35",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464001348952476/pages/3",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 10:22:25",
+          "ts": "2026-12-31 10:42:44",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2062,14 +2062,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:22:52",
+        "ts": "2026-12-31 10:42:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464001348952476/pages/3",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
