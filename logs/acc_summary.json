@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 07:03:34",
+  "updated_at": "2026-12-31 07:21:50",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -524,30 +524,29 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 19:06:51",
+          "ts": "2026-12-31 07:21:41",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74597107016688001/pages/10",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 20:08:31",
+          "ts": "2026-12-31 07:21:50",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
-              "share_titles": 8,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -876,30 +875,29 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 19:06:52",
+          "ts": "2026-12-31 07:21:31",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74597107016688001/pages/10",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 14:00:51",
+          "ts": "2026-12-31 07:21:39",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
-              "share_titles": 10,
+              "share_titles": 3,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 10,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1404,22 +1402,22 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:28",
+          "ts": "2026-12-31 07:21:30",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 2686,
-            "cards_total": 2,
+            "coins": 2820,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 2,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "shards_total": 1,
@@ -1550,51 +1548,49 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 18:20:51",
+          "ts": "2026-12-31 07:21:29",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 14:02:47",
+          "ts": "2026-12-31 07:21:28",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:20:43",
+          "ts": "2026-12-31 07:20:08",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874186538475951/pages/11",
           "detail": {
-            "title": "martial-god-asura",
+            "title": "ni-tian-xie-shen",
             "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 14:00:53",
+          "ts": "2026-12-31 07:20:16",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 10,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1745,11 +1741,11 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 2642,
-        "cards_total": 2,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.14",
+        "coins": 2820,
+        "cards_total": 3,
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
@@ -1923,30 +1919,29 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:20:44",
+          "ts": "2026-12-31 07:20:54",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873975850197423/pages/10",
           "detail": {
-            "title": "martial-god-asura",
+            "title": "ni-tian-xie-shen",
             "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 20:08:31",
+          "ts": "2026-12-31 07:21:02",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
-              "share_titles": 6,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -2266,30 +2261,29 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:36:54",
+          "ts": "2026-12-31 07:21:39",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74597107016688001/pages/10",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 4,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 20:08:32",
+          "ts": "2026-12-31 07:21:47",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
-              "share_titles": 6,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0

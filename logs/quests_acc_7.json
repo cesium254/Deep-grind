@@ -1,8 +1,21 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "macler",
-  "verified_after_run": true,
   "daily": [
+    {
+      "title": "Поделиться 3 тайтлами",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "share_titles"
+    },
+    {
+      "title": "Получить ответ на комментарий",
+      "done": 0,
+      "target": 1,
+      "completed": false,
+      "action": "ignored"
+    },
     {
       "title": "Получить 5 лайков на комментарии",
       "done": 0,
@@ -11,11 +24,11 @@
       "action": "ignored"
     },
     {
-      "title": "Проголосовать за 10 карт",
-      "done": 4,
-      "target": 10,
+      "title": "Собрать 3 выпадения карт",
+      "done": 0,
+      "target": 3,
       "completed": false,
-      "action": "contest_votes"
+      "action": "passive_or_other"
     },
     {
       "title": "Переплавить карты",
@@ -25,31 +38,17 @@
       "action": "passive_or_other"
     },
     {
-      "title": "Завершить 3 задания",
+      "title": "Получить 100 опыта",
       "done": 1,
       "target": 1,
       "completed": true,
       "action": "passive_or_other"
-    },
-    {
-      "title": "Прочитать 15 глав манги",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Поделиться 3 тайтлами",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "share_titles"
     }
   ],
   "weekly": [
     {
       "title": "Посещать сайт неделю",
-      "done": 3,
+      "done": 4,
       "target": 7,
       "completed": false,
       "action": "passive_or_other"
@@ -100,14 +99,14 @@
   "monthly": [
     {
       "title": "Посещать сайт 25 дней",
-      "done": 4,
+      "done": 5,
       "target": 25,
       "completed": false,
       "action": "passive_or_other"
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 226,
+      "done": 241,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
@@ -135,25 +134,22 @@
     }
   ],
   "plan_today": {
-    "share_titles": 0,
+    "share_titles": 10,
     "rate_titles": 0,
     "like_comments": 0,
-    "contest_votes": 6,
+    "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 0
   },
-  "quest_actions_today": {
-    "date": "2026-12-30",
-    "share_titles": 10,
-    "contest_votes": 8
-  },
   "ignored_quests": [
+    "Получить ответ на комментарий",
     "Получить 5 лайков на комментарии",
     "Посмотреть 2 аниме",
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "updated_at": "2026-12-30 20:08:45",
+  "raw_quests_text": "Задания\nЛичные\nГильдийские\nЕжедневные\nСбросятся через 18:38:13\nПоделиться 3 тайтлами\n0\nиз\n3\nНаграда:\n14\n27\nПолучить ответ на комментарий\n0\nиз\n1\nНаграда:\n31\n49\nПолучить 5 лайков на комментарии\n0\nиз\n5\nНаграда:\n28\n52\nСобрать 3 выпадения карт\n0\nиз\n3\nНаграда:\n70\n55\nПереплавить карты\n0\nиз\n1\nНаграда:\n44\n34\nПосетить сайт\nВыполнено\nНаграда:\n11\n22\nПолучить 100 опыта\nВыполнено\nНаграда:\n9\n21\nЕженедельные\nСбросятся через 3д. 18:38:13\nПосещать сайт неделю\n4\nиз\n7\nНаграда:\n109\n211\nПосмотреть 2 аниме\n0\nиз\n2\nНаграда:\n33\n48\nПодружиться с 4 пользователями\n0\nиз\n4\nНаграда:\n51\n109\nОбновить рамку\n0\nиз\n1\nНаграда:\n11\n24\nОбъединить карты 3 раза\n0\nиз\n3\nНаграда:\n75\n60\nПрочитать 92 главы манги\nВыполнено\nНаграда:\n73\n146\nДобавить 5 закладок\nВыполнено\nНаграда:\n29\n51\nЕжемесячные\nСбросятся через 18:38:13\nПосещать сайт 25 дней\n5\nиз\n25\nНаграда:\n497\n497\nПрочитать 350 глав манги\n241\nиз\n350\nНаграда:\n207\n399\nПоделиться 69 тайтлами\n57\nиз\n69\nНаграда:\n147\n267\nПроголосовать за 230 карт\n22\nиз\n230\nНаграда:\n500\n421\nСобрать 70 выпадения карт\n9\nиз\n70\nНаграда:\n640\n480",
+  "updated_at": "2026-12-31 07:21:47",
   "version": "3.11"
 }
