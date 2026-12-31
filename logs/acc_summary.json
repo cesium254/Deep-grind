@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 15:34:16",
+  "updated_at": "2026-12-31 15:35:21",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 15:34:14",
+          "ts": "2026-12-31 15:35:16",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -509,7 +509,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:34:14",
+          "ts": "2026-12-31 15:35:15",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -519,7 +519,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:14",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -540,7 +540,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:14",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1054,7 +1054,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 15:34:14",
+          "ts": "2026-12-31 15:35:17",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1200,7 +1200,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:16",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1210,7 +1210,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:15",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1231,7 +1231,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:15",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1550,7 +1550,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:24:42",
+          "ts": "2026-12-31 15:35:15",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1570,14 +1570,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 15:24:40",
+          "ts": "2026-12-31 15:35:12",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
+          "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 3,
-            "drop_clicked": false,
-            "drops_today": 2
+            "reason": "no_autoscroll_bookmark",
+            "slugs": [],
+            "dom": {
+              "title": "",
+              "buttons": [],
+              "header": [],
+              "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination"
+            }
           }
         },
         "quests_modal": {
@@ -1729,14 +1733,18 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 15:24:40",
+        "ts": "2026-12-31 15:35:12",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
+        "url": "https://senkuro.com/users/sunni/bookmarks",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 3,
-          "drop_clicked": false,
-          "drops_today": 2
+          "reason": "no_autoscroll_bookmark",
+          "slugs": [],
+          "dom": {
+            "title": "",
+            "buttons": [],
+            "header": [],
+            "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination"
+          }
         }
       },
       "meta": {
@@ -1754,7 +1762,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 15:34:15",
+          "ts": "2026-12-31 15:35:18",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1900,7 +1908,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:34:14",
+          "ts": "2026-12-31 15:35:17",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1910,7 +1918,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:17",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1931,7 +1939,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 15:34:13",
+          "ts": "2026-12-31 15:35:17",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2095,7 +2103,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 15:34:16",
+          "ts": "2026-12-31 15:35:21",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2241,7 +2249,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:34:15",
+          "ts": "2026-12-31 15:35:20",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2251,7 +2259,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 15:34:15",
+          "ts": "2026-12-31 15:35:19",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2272,7 +2280,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 15:34:15",
+          "ts": "2026-12-31 15:35:19",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
