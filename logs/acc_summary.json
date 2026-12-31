@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 19:01:23",
+  "updated_at": "2026-12-31 19:05:22",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:59:56",
+          "ts": "2026-12-31 19:05:22",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -363,7 +363,7 @@
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 4942,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -371,7 +371,7 @@
               "B": 2,
               "C": 0,
               "D": 2,
-              "F": 0
+              "F": 1
             },
             "shards_total": 0,
             "shards": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:59:55",
+          "ts": "2026-12-31 19:05:22",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:59:55",
+          "ts": "2026-12-31 19:05:21",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -521,18 +521,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 18:59:46",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
+          "ts": "2026-12-31 19:05:13",
+          "ok": true,
+          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331171365963266/pages/3",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 8,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "martial-god-asura",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:59:55",
+          "ts": "2026-12-31 19:05:21",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -695,8 +695,8 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 4942,
-        "cards_total": 4,
-        "drops_today": 3,
+        "cards_total": 5,
+        "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.10",
         "session_ok": true
