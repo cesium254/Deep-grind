@@ -4779,3 +4779,16 @@ Call log:
 [2026-12-31 20:24:05] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-31 20:24:05] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
 [2026-12-31 20:24:15] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2026-12-31 20:24:51] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-31 20:24:51] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_5', 'acc_6', 'acc_7']
+[2026-12-31 20:25:21] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
+[2026-12-31 20:25:23] [WARN] [acc_3] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:25:24] [WARN] [acc_6] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:25:28] [INFO] [acc_7] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:25:28] [INFO] [acc_1] Quests parsed (D=0, W=0, M=0) | Plan today: none
+[2026-12-31 20:25:41] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:25:43] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=unparsed.
+[2026-12-31 20:25:59] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:25:59] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 0 (S:0 A:0 B:0 C:0 D:0 F:0)
+[2026-12-31 20:25:59] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2026-12-31 20:26:09] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
