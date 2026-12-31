@@ -4575,3 +4575,4 @@ Call log:
 [2026-12-31 18:37:30] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-31 18:37:41] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
 [2026-12-31 18:37:42] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
+[2026-12-31 18:38:14] [INFO] === Deep Grind v3.11 session ended cleanly ===
