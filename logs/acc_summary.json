@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 17:12:38",
+  "updated_at": "2026-12-31 17:13:34",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 17:12:34",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 17:12:34",
+          "ts": "2026-12-31 17:13:32",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 17:12:33",
+          "ts": "2026-12-31 17:13:31",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -532,7 +532,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 17:12:33",
+          "ts": "2026-12-31 17:13:31",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 17:12:35",
+          "ts": "2026-12-31 17:13:34",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 17:12:35",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 17:12:34",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 17:12:34",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 17:12:37",
+          "ts": "2026-12-31 17:13:34",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 17:12:37",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 17:12:36",
+          "ts": "2026-12-31 17:13:32",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 17:12:36",
+          "ts": "2026-12-31 17:13:32",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 17:12:36",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2140,7 +2140,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 17:12:35",
+          "ts": "2026-12-31 17:13:33",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2150,7 +2150,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 17:12:35",
+          "ts": "2026-12-31 17:13:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2171,7 +2171,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 17:12:35",
+          "ts": "2026-12-31 17:13:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
