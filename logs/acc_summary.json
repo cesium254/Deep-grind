@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:46:19",
+  "updated_at": "2026-12-31 20:46:39",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:44:46",
+          "ts": "2026-12-31 20:46:29",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -391,11 +391,7 @@
               "D": 0,
               "F": 0
             },
-            "viewer_errs": [
-              {
-                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
-              }
-            ]
+            "viewer_errs": []
           }
         },
         "bookmarks": {
@@ -881,7 +877,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:35:28",
+          "ts": "2026-12-31 20:46:29",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1084,7 +1080,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:44:35",
+          "ts": "2026-12-31 20:46:29",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1092,31 +1088,27 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 6,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
-            "shards_total": 1,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 0,
               "F": 0
             },
-            "viewer_errs": [
-              {
-                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
-              }
-            ]
+            "viewer_errs": []
           }
         },
         "bookmarks": {
@@ -1446,7 +1438,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 6,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -2173,7 +2165,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:44:35",
+          "ts": "2026-12-31 20:46:39",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2181,31 +2173,27 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 4974,
-            "cards_total": 3,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 2,
-              "D": 1,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 2,
+              "D": 0,
               "F": 0
             },
-            "viewer_errs": [
-              {
-                "message": "SyntaxError: Unexpected end of JSON input"
-              }
-            ]
+            "viewer_errs": []
           }
         },
         "bookmarks": {
@@ -2535,7 +2523,7 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 4974,
-        "cards_total": 3,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
