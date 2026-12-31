@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 17:38:59",
+  "updated_at": "2026-12-31 17:57:57",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 17:38:03",
+          "ts": "2026-12-31 17:57:57",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2128,19 +2128,19 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 16:34:57",
+          "ts": "2026-12-31 17:57:55",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "title": "",
+            "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [],
             "header": [],
-            "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination",
+            "body_snippet": "Волшебные силы лисы активированы... Загрузка",
             "popovers": []
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 17:38:03",
+          "ts": "2026-12-31 17:57:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2160,13 +2160,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 14:36:26",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183376235127218/pages/12",
+          "ts": "2026-12-31 17:57:45",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809939673501/pages/3",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 9,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
@@ -2319,14 +2319,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 16:34:57",
+        "ts": "2026-12-31 17:57:55",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/macler",
         "detail": {
-          "title": "",
+          "title": "Платформа манги, ранобэ и комиксов - Senkuro",
           "buttons": [],
           "header": [],
-          "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination",
+          "body_snippet": "Волшебные силы лисы активированы... Загрузка",
           "popovers": []
         }
       },
