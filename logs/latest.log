@@ -5255,3 +5255,11 @@ Call log:
 [2026-12-31 10:52:57] [INFO] [acc_3] Autoscroll ni-tian-xie-shen: 8/25 chapters...
 [2026-12-31 10:53:49] [INFO] [acc_1] Autoscroll quanzhi-fashi: 8/25 chapters...
 [2026-12-31 10:53:54] [INFO] [acc_2] Autoscroll ni-tian-xie-shen: 8/25 chapters...
+[2026-12-31 11:00:57] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-31 11:00:57] [INFO] [acc_3] Farming cycle done (title=ni-tian-xie-shen, chapters=15, drop_clicked=True, drops_today=2/5).
+[2026-12-31 11:01:05] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 11:01:07] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2)
+[2026-12-31 11:01:54] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-31 11:01:54] [INFO] [acc_2] Farming cycle done (title=ni-tian-xie-shen, chapters=15, drop_clicked=True, drops_today=2/4).
+[2026-12-31 11:01:57] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=9).
+[2026-12-31 11:01:58] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2765 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
