@@ -3266,3 +3266,6 @@ Call log:
 [2026-12-31 20:11:37] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-31 20:11:53] [WARN] [acc_2] No readable bookmark with native autoscroll found among 0 bookmarks.
 [2026-12-31 20:12:40] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:14:11] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
+[2026-12-31 20:14:31] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 20:14:47] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
