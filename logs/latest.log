@@ -3478,3 +3478,4 @@ Call log:
 [2026-12-31 14:20:57] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2026-12-31 14:21:04] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 14:21:06] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 5 (S:0 A:0 B:0 C:1 D:2 F:2) | Shards: 2
+[2026-12-31 14:21:37] [INFO] === Deep Grind v3.11 session ended cleanly ===
