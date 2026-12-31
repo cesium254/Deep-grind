@@ -3511,3 +3511,7 @@ Call log:
 [2026-12-31 14:44:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_6', 'acc_7', 'acc_8']
 [2026-12-31 14:44:34] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
 [2026-12-31 14:45:01] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.17
+[2026-12-31 14:45:17] [INFO] [acc_4] (longer) Lv.1 | Coins: 2820 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
+[2026-12-31 14:45:18] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 2098 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 2
+[2026-12-31 14:45:26] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 14:45:28] [INFO] [acc_7] (macler) Lv.1 | Coins: 2947 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2

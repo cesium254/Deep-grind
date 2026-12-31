@@ -1,13 +1,13 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 14:43:34",
+  "updated_at": "2026-12-31 14:45:28",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 11:38:54",
+          "ts": "2026-12-31 14:45:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183374758732210/pages/13",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -2087,14 +2087,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:36:38",
+          "ts": "2026-12-31 14:45:28",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2881,
+            "coins": 2947,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -2233,17 +2233,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:36:37",
+          "ts": "2026-12-31 14:45:27",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:36:34",
+          "ts": "2026-12-31 14:45:26",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2264,7 +2264,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:36:34",
+          "ts": "2026-12-31 14:45:26",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2426,7 +2426,7 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2881,
+        "coins": 2947,
         "cards_total": 4,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -2437,14 +2437,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 11:40:53",
+          "ts": "2026-12-31 14:45:18",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874688613507503/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 1,
-            "coins": 2032,
+            "coins": 2098,
             "cards_total": 1,
             "cards": {
               "R": 0,
