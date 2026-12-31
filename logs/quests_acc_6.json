@@ -1,140 +1,11 @@
 {
   "date": "2026-12-31",
   "slug": "forge99",
-  "daily": [
-    {
-      "title": "Получить ответ на комментарий",
-      "done": 0,
-      "target": 1,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Получить 5 лайков на комментарии",
-      "done": 0,
-      "target": 5,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Получить 100 опыта",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Поделиться 3 тайтлами",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "share_titles"
-    },
-    {
-      "title": "Собрать 3 выпадения карт",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Переплавить карты",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    }
-  ],
-  "weekly": [
-    {
-      "title": "Посещать сайт неделю",
-      "done": 4,
-      "target": 7,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Посмотреть 2 аниме",
-      "done": 0,
-      "target": 2,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Подружиться с 4 пользователями",
-      "done": 0,
-      "target": 4,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Обновить рамку",
-      "done": 0,
-      "target": 1,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Объединить карты 3 раза",
-      "done": 0,
-      "target": 3,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Прочитать 92 главы манги",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Добавить 5 закладок",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "add_bookmark"
-    }
-  ],
-  "monthly": [
-    {
-      "title": "Посещать сайт 25 дней",
-      "done": 5,
-      "target": 25,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Прочитать 350 глав манги",
-      "done": 278,
-      "target": 350,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Поделиться 69 тайтлами",
-      "done": 67,
-      "target": 69,
-      "completed": false,
-      "action": "share_titles"
-    },
-    {
-      "title": "Проголосовать за 230 карт",
-      "done": 13,
-      "target": 230,
-      "completed": false,
-      "action": "contest_votes"
-    },
-    {
-      "title": "Собрать 70 выпадения карт",
-      "done": 13,
-      "target": 70,
-      "completed": false,
-      "action": "passive_or_other"
-    }
-  ],
+  "daily": [],
+  "weekly": [],
+  "monthly": [],
   "plan_today": {
-    "share_titles": 2,
+    "share_titles": 0,
     "rate_titles": 0,
     "like_comments": 0,
     "contest_votes": 0,
@@ -142,14 +13,8 @@
     "forge_split": 0,
     "add_bookmark": 0
   },
-  "ignored_quests": [
-    "Получить ответ на комментарий",
-    "Получить 5 лайков на комментарии",
-    "Посмотреть 2 аниме",
-    "Обновить рамку",
-    "Объединить карты 3 раза"
-  ],
-  "raw_quests_text": "Задания\nЛичные\nГильдийские\nЕжедневные\nСбросятся через 06:17:50\nПолучить ответ на комментарий\n0\nиз\n1\nНаграда:\n31\n49\nПолучить 5 лайков на комментарии\n0\nиз\n5\nНаграда:\n28\n52\nПосетить сайт\nВыполнено\nНаграда:\n11\n22\nПолучить 100 опыта\nВыполнено\nНаграда:\n9\n21\nПоделиться 3 тайтлами\nВыполнено\nНаграда:\n14\n27\nСобрать 3 выпадения карт\nВыполнено\nНаграда:\n70\n55\nПереплавить карты\nВыполнено\nНаграда:\n44\n34\nЕженедельные\nСбросятся через 3д. 06:17:50\nПосещать сайт неделю\n4\nиз\n7\nНаграда:\n109\n211\nПосмотреть 2 аниме\n0\nиз\n2\nНаграда:\n33\n48\nПодружиться с 4 пользователями\n0\nиз\n4\nНаграда:\n51\n109\nОбновить рамку\n0\nиз\n1\nНаграда:\n11\n24\nОбъединить карты 3 раза\n0\nиз\n3\nНаграда:\n75\n60\nПрочитать 92 главы манги\nВыполнено\nНаграда:\n73\n146\nДобавить 5 закладок\nВыполнено\nНаграда:\n29\n51\nЕжемесячные\nСбросятся через 06:17:50\nПосещать сайт 25 дней\n5\nиз\n25\nНаграда:\n497\n497\nПрочитать 350 глав манги\n278\nиз\n350\nНаграда:\n207\n399\nПоделиться 69 тайтлами\n67\nиз\n69\nНаграда:\n147\n267\nПроголосовать за 230 карт\n13\nиз\n230\nНаграда:\n500\n421\nСобрать 70 выпадения карт\n13\nиз\n70\nНаграда:\n640\n480",
-  "updated_at": "2026-12-31 19:42:10",
+  "ignored_quests": [],
+  "raw_quests_text": "Задания\nЛичные\nГильдийские",
+  "updated_at": "2026-12-31 20:02:31",
   "version": "3.11"
 }

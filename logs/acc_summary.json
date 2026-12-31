@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:01:19",
+  "updated_at": "2026-12-31 20:03:34",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:42:11",
+          "ts": "2026-12-31 20:02:52",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:42:10",
+          "ts": "2026-12-31 20:02:42",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,13 +511,11 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:42:10",
+          "ts": "2026-12-31 20:02:30",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "active_executed": [
-              "share_titles"
-            ]
+            "active_executed": []
           }
         },
         "farm_drop": {
@@ -532,15 +530,13 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:42:10",
+          "ts": "2026-12-31 20:02:30",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "active": [
-              "share_titles"
-            ],
+            "active": [],
             "plan_today": {
-              "share_titles": 5,
+              "share_titles": 0,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -549,9 +545,9 @@
               "add_bookmark": 0
             },
             "counts": {
-              "daily": 6,
-              "weekly": 7,
-              "monthly": 5
+              "daily": 0,
+              "weekly": 0,
+              "monthly": 0
             }
           }
         },
@@ -1046,7 +1042,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:42:06",
+          "ts": "2026-12-31 20:02:52",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1188,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:42:06",
+          "ts": "2026-12-31 20:02:42",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,13 +1198,11 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:42:05",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
-            "active_executed": [
-              "share_titles"
-            ]
+            "active_executed": []
           }
         },
         "farm_drop": {
@@ -1223,15 +1217,13 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:42:04",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
-            "active": [
-              "share_titles"
-            ],
+            "active": [],
             "plan_today": {
-              "share_titles": 7,
+              "share_titles": 0,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -1240,9 +1232,9 @@
               "add_bookmark": 0
             },
             "counts": {
-              "daily": 6,
-              "weekly": 7,
-              "monthly": 5
+              "daily": 0,
+              "weekly": 0,
+              "monthly": 0
             }
           }
         },
@@ -1746,7 +1738,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:42:12",
+          "ts": "2026-12-31 20:03:11",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1774,7 +1766,11 @@
               "D": 1,
               "F": 0
             },
-            "viewer_errs": []
+            "viewer_errs": [
+              {
+                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+              }
+            ]
           }
         },
         "bookmarks": {
@@ -1892,7 +1888,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:42:11",
+          "ts": "2026-12-31 20:02:52",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,13 +1898,11 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:42:10",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
-            "active_executed": [
-              "share_titles"
-            ]
+            "active_executed": []
           }
         },
         "farm_drop": {
@@ -1923,15 +1917,13 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:42:10",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
-            "active": [
-              "share_titles"
-            ],
+            "active": [],
             "plan_today": {
-              "share_titles": 2,
+              "share_titles": 0,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -1940,9 +1932,9 @@
               "add_bookmark": 0
             },
             "counts": {
-              "daily": 6,
-              "weekly": 7,
-              "monthly": 5
+              "daily": 0,
+              "weekly": 0,
+              "monthly": 0
             }
           }
         },
@@ -2087,7 +2079,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 19:42:17",
+          "ts": "2026-12-31 20:02:52",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2140,7 +2132,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:42:16",
+          "ts": "2026-12-31 20:02:42",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2150,13 +2142,11 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 19:42:16",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "active_executed": [
-              "share_titles"
-            ]
+            "active_executed": []
           }
         },
         "farm_drop": {
@@ -2171,15 +2161,13 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 19:42:16",
+          "ts": "2026-12-31 20:02:31",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "active": [
-              "share_titles"
-            ],
+            "active": [],
             "plan_today": {
-              "share_titles": 2,
+              "share_titles": 0,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -2188,9 +2176,9 @@
               "add_bookmark": 0
             },
             "counts": {
-              "daily": 6,
-              "weekly": 7,
-              "monthly": 5
+              "daily": 0,
+              "weekly": 0,
+              "monthly": 0
             }
           }
         },
@@ -2376,9 +2364,9 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-30 13:05:51",
+          "ts": "2026-12-31 20:02:42",
           "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
             "count": 0,
             "slugs": []
@@ -2490,7 +2478,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 19:40:12",
+          "ts": "2026-12-31 20:03:33",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -2510,14 +2498,28 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 19:40:07",
+          "ts": "2026-12-31 20:03:00",
           "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 8,
-            "drop_clicked": false,
-            "drops_today": 3
+            "reason": "no_autoscroll_bookmark",
+            "slugs": [],
+            "dom": {
+              "title": "senkuro.com | 504: Gateway time-out",
+              "buttons": [
+                "Click to reveal"
+              ],
+              "header": [
+                {
+                  "t": "cloudflare.com",
+                  "x": 279,
+                  "y": 118,
+                  "w": 119,
+                  "h": 19
+                }
+              ],
+              "body_snippet": "Gateway time-out Error code 504 Visit cloudflare.com for more information. 2026-12-31 18:02:57 UTC You Browser Working Amsterdam Cloudflare Working senkuro.com Host Error What happened? The web server reported a gateway time-out error. What can I do? Please tr"
+            }
           }
         },
         "quests_modal": {
@@ -2660,14 +2662,28 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 19:40:07",
+        "ts": "2026-12-31 20:03:00",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
+        "url": "https://senkuro.com/users/natervibe/bookmarks",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 8,
-          "drop_clicked": false,
-          "drops_today": 3
+          "reason": "no_autoscroll_bookmark",
+          "slugs": [],
+          "dom": {
+            "title": "senkuro.com | 504: Gateway time-out",
+            "buttons": [
+              "Click to reveal"
+            ],
+            "header": [
+              {
+                "t": "cloudflare.com",
+                "x": 279,
+                "y": 118,
+                "w": 119,
+                "h": 19
+              }
+            ],
+            "body_snippet": "Gateway time-out Error code 504 Visit cloudflare.com for more information. 2026-12-31 18:02:57 UTC You Browser Working Amsterdam Cloudflare Working senkuro.com Host Error What happened? The web server reported a gateway time-out error. What can I do? Please tr"
+          }
         }
       },
       "meta": {
