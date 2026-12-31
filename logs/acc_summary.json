@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:11:53",
+  "updated_at": "2026-12-31 20:12:53",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -37,12 +37,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-30 13:05:51",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "ts": "2026-12-31 20:12:38",
+          "ok": true,
+          "url": "https://senkuro.com/manga/a-big-shot-actually",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 3,
+            "slugs": [
+              "dragon-prince-yuan",
+              "i-have-a-dragon-in-my-body",
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -151,7 +155,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:01:19",
+          "ts": "2026-12-31 20:12:53",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -171,14 +175,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:00:58",
+          "ts": "2026-12-31 20:12:40",
           "ok": false,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331740465972738/pages/3",
+          "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 16,
-            "drop_clicked": false,
-            "drops_today": 3
+            "reason": "no_autoscroll_bookmark",
+            "slugs": [],
+            "dom": {
+              "title": "Платформа манги, ранобэ и комиксов - Senkuro",
+              "buttons": [],
+              "header": [],
+              "body_snippet": "Лиса заботливо носит ваш контент через волшебный портал... Загрузка"
+            }
           }
         },
         "quests_modal": {
@@ -330,14 +338,18 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:00:58",
+        "ts": "2026-12-31 20:12:40",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331740465972738/pages/3",
+        "url": "https://senkuro.com/users/longer/bookmarks",
         "detail": {
-          "title": "martial-god-asura",
-          "chapters": 16,
-          "drop_clicked": false,
-          "drops_today": 3
+          "reason": "no_autoscroll_bookmark",
+          "slugs": [],
+          "dom": {
+            "title": "Платформа манги, ранобэ и комиксов - Senkuro",
+            "buttons": [],
+            "header": [],
+            "body_snippet": "Лиса заботливо носит ваш контент через волшебный портал... Загрузка"
+          }
         }
       },
       "meta": {
@@ -355,7 +367,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:10:28",
+          "ts": "2026-12-31 20:12:22",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -465,7 +477,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:10:07",
+          "ts": "2026-12-31 20:12:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -873,7 +885,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:01:19",
+          "ts": "2026-12-31 20:12:11",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1076,7 +1088,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:10:28",
+          "ts": "2026-12-31 20:12:11",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1084,24 +1096,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 0,
+            "cards_total": 6,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
-              "C": 0,
-              "D": 0,
-              "F": 0
+              "B": 1,
+              "C": 1,
+              "D": 2,
+              "F": 2
             },
-            "shards_total": 0,
+            "shards_total": 1,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "viewer_errs": []
@@ -1434,7 +1446,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 0,
+        "cards_total": 6,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -1794,7 +1806,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:10:28",
+          "ts": "2026-12-31 20:12:11",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1802,24 +1814,24 @@
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5007,
-            "cards_total": 0,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 2,
               "F": 0
             },
-            "shards_total": 0,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 1,
+              "D": 1,
               "F": 0
             },
             "viewer_errs": []
@@ -2143,7 +2155,7 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5007,
-        "cards_total": 0,
+        "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.209",
@@ -2153,7 +2165,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:10:28",
+          "ts": "2026-12-31 20:12:21",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2263,7 +2275,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:10:07",
+          "ts": "2026-12-31 20:12:01",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
