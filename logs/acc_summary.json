@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:15:18",
+  "updated_at": "2026-12-31 20:17:02",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -367,7 +367,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:14:46",
+          "ts": "2026-12-31 20:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -408,7 +408,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:08:08",
+          "ts": "2026-12-31 20:16:25",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -477,7 +477,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:14:26",
+          "ts": "2026-12-31 20:16:40",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -656,7 +656,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:08:08",
+        "ts": "2026-12-31 20:16:25",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -1088,7 +1088,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:14:46",
+          "ts": "2026-12-31 20:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1129,7 +1129,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:14:11",
+          "ts": "2026-12-31 20:16:25",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1198,7 +1198,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:14:26",
+          "ts": "2026-12-31 20:16:40",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1373,7 +1373,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:14:11",
+        "ts": "2026-12-31 20:16:25",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1814,7 +1814,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:14:46",
+          "ts": "2026-12-31 20:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1855,7 +1855,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:11:37",
+          "ts": "2026-12-31 20:16:25",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1924,7 +1924,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:14:26",
+          "ts": "2026-12-31 20:16:40",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2094,7 +2094,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:11:37",
+        "ts": "2026-12-31 20:16:25",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -2177,7 +2177,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:14:57",
+          "ts": "2026-12-31 20:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2185,24 +2185,24 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 4974,
-            "cards_total": 0,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 0,
-              "D": 0,
+              "C": 2,
+              "D": 1,
               "F": 0
             },
-            "shards_total": 0,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 0,
+              "D": 2,
               "F": 0
             },
             "viewer_errs": []
@@ -2218,7 +2218,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:09:51",
+          "ts": "2026-12-31 20:16:25",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2287,7 +2287,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:14:36",
+          "ts": "2026-12-31 20:16:40",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2462,7 +2462,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:09:51",
+        "ts": "2026-12-31 20:16:25",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/macler",
         "detail": {
@@ -2535,7 +2535,7 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 4974,
-        "cards_total": 0,
+        "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
