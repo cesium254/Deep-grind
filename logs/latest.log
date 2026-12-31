@@ -3789,3 +3789,28 @@ Call log:
 [2026-12-31 07:21:41] [INFO] [acc_3] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=1/5).
 [2026-12-31 07:21:47] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10}
 [2026-12-31 07:21:50] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10}
+[2026-12-31 07:22:00] [INFO] [acc_2] Quest done: rate=False, share=True on 3 titles.
+[2026-12-31 07:22:03] [INFO] [acc_6] Quest done: rate=False, share=True on 10 titles.
+[2026-12-31 07:22:14] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2751 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 07:22:16] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2795 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 1
+[2026-12-31 07:22:27] [INFO] [acc_4] Farming cycle done (title=ni-tian-xie-shen, chapters=14, drop_clicked=False, drops_today=0/5).
+[2026-12-31 07:22:29] [INFO] [acc_1] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=0/4).
+[2026-12-31 07:22:29] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 07:22:31] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 07:22:32] [INFO] [acc_8] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=0/4).
+[2026-12-31 07:22:35] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 07:22:37] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10}
+[2026-12-31 07:22:39] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3}
+[2026-12-31 07:22:42] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 10}
+[2026-12-31 07:22:44] [INFO] [acc_7] Quest done: rate=False, share=True on 10 titles.
+[2026-12-31 07:22:53] [INFO] [acc_3] Quest done: rate=False, share=True on 10 titles.
+[2026-12-31 07:22:58] [INFO] [acc_7] (macler) Lv.1 | Coins: 2776 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
+[2026-12-31 07:22:59] [INFO] [acc_1] Quest done: rate=False, share=True on 3 titles.
+[2026-12-31 07:23:09] [INFO] [acc_3] Forged 3xD upgrade via GraphQL (left=4).
+[2026-12-31 07:23:11] [INFO] [acc_1] (veter) Lv.1 | Coins: 2806 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0)
+[2026-12-31 07:23:12] [INFO] [acc_3] Forged 3xC upgrade via GraphQL (left=3).
+[2026-12-31 07:23:13] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2752 | Cards: 4 (S:0 A:0 B:2 C:0 D:0 F:2)
+[2026-12-31 07:23:33] [INFO] [acc_4] Quest done: rate=False, share=True on 10 titles.
+[2026-12-31 07:23:43] [INFO] [acc_8] Quest done: rate=False, share=True on 10 titles.
+[2026-12-31 07:23:48] [INFO] [acc_4] (longer) Lv.1 | Coins: 2820 | Cards: 1 (S:0 A:0 B:0 C:1 D:0 F:0) | Shards: 2
+[2026-12-31 07:23:56] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 2032 | Cards: 3 (S:0 A:0 B:0 C:0 D:2 F:1) | Shards: 2

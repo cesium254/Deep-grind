@@ -18,8 +18,8 @@
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
-      "level": 0,
-      "coins": 1798,
+      "level": 1,
+      "coins": 2032,
       "cards": {
         "R": 0,
         "S": 0,
@@ -35,20 +35,19 @@
       "drops_date": "2026-12-31",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798648185.663128,
+      "last_active_ts": 1798694636.064683,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798693414.8917038,
+      "last_sync_ts": 1798694636.0646818,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 10
+        "date": "2026-12-31",
+        "share_titles": 10
       },
       "shards": {
         "R": 0,
@@ -110,7 +109,7 @@
     "acc_4": {
       "slug": "longer",
       "level": 1,
-      "coins": 2686,
+      "coins": 2820,
       "cards": {
         "R": 0,
         "S": 0,
@@ -126,20 +125,19 @@
       "drops_date": "2026-12-31",
       "forge_used_today": 2,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798647657.1411352,
+      "last_active_ts": 1798694628.1297657,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798693408.6377833,
+      "last_sync_ts": 1798694628.129764,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 10
+        "date": "2026-12-31",
+        "share_titles": 10
       },
       "shards": {
         "R": 0,
@@ -156,7 +154,7 @@
     "acc_7": {
       "slug": "macler",
       "level": 1,
-      "coins": 2642,
+      "coins": 2776,
       "cards": {
         "R": 0,
         "S": 0,
@@ -164,28 +162,27 @@
         "B": 0,
         "C": 1,
         "D": 1,
-        "F": 1
+        "F": 2
       },
-      "last_drop_ts": 1798648614.9539807,
-      "drops_today": 0,
+      "last_drop_ts": 1798694499.2168508,
+      "drops_today": 1,
       "drops_target": 4,
       "drops_date": "2026-12-31",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 1798665034.7170491,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798654127.5228345,
+      "last_active_ts": 1798694578.3300674,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798693410.018555,
+      "last_sync_ts": 1798694578.3300655,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 8
+        "date": "2026-12-31",
+        "share_titles": 10
       },
       "shards": {
         "R": 0,
@@ -202,36 +199,35 @@
     "acc_3": {
       "slug": "vortex",
       "level": 1,
-      "coins": 2632,
+      "coins": 2752,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
-        "B": 1,
-        "C": 2,
-        "D": 2,
+        "B": 2,
+        "C": 0,
+        "D": 0,
         "F": 2
       },
-      "last_drop_ts": 1798650411.6542766,
-      "drops_today": 0,
+      "last_drop_ts": 1798694501.3203697,
+      "drops_today": 1,
       "drops_target": 5,
       "drops_date": "2026-12-31",
-      "forge_used_today": 0,
+      "forge_used_today": 2,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 1798665034.4389544,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798654127.6918907,
+      "last_active_ts": 1798694593.3988905,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798693409.3301163,
+      "last_sync_ts": 1798694593.398889,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 6
+        "date": "2026-12-31",
+        "share_titles": 10
       },
       "shards": {
         "R": 0,
@@ -243,12 +239,12 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 0
+      "forge_crafts_today": 2
     },
     "acc_1": {
       "slug": "veter",
       "level": 1,
-      "coins": 2686,
+      "coins": 2806,
       "cards": {
         "R": 0,
         "S": 0,
@@ -264,20 +260,19 @@
       "drops_date": "2026-12-31",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 1798665035.3648915,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798657148.566369,
+      "last_active_ts": 1798694592.0110009,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798693409.9302723,
-      "next_retry_ts": 1798657747.618395,
+      "last_sync_ts": 1798694592.0109992,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 9
+        "date": "2026-12-31",
+        "share_titles": 3
       },
       "shards": {
         "R": 0,
@@ -294,7 +289,7 @@
     "acc_2": {
       "slug": "sadly",
       "level": 1,
-      "coins": 2631,
+      "coins": 2751,
       "cards": {
         "R": 0,
         "S": 0,
@@ -304,26 +299,25 @@
         "D": 1,
         "F": 2
       },
-      "last_drop_ts": 1798650412.2574797,
-      "drops_today": 0,
+      "last_drop_ts": 1798694491.5916007,
+      "drops_today": 1,
       "drops_target": 4,
       "drops_date": "2026-12-31",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798650414.2798119,
+      "last_active_ts": 1798694534.8985293,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798693409.2362025,
+      "last_sync_ts": 1798694534.8985267,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 10
+        "date": "2026-12-31",
+        "share_titles": 3
       },
       "shards": {
         "R": 0,
@@ -331,7 +325,7 @@
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 1,
+        "D": 2,
         "F": 0
       },
       "toolbar_miss_counts": {},
@@ -340,7 +334,7 @@
     "acc_6": {
       "slug": "forge99",
       "level": 1,
-      "coins": 2675,
+      "coins": 2795,
       "cards": {
         "R": 0,
         "S": 0,
@@ -348,7 +342,7 @@
         "B": 0,
         "C": 1,
         "D": 1,
-        "F": 0
+        "F": 1
       },
       "last_drop_ts": 1798694454.4062824,
       "drops_today": 1,
@@ -356,20 +350,19 @@
       "drops_date": "2026-12-31",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2026-12-30",
+      "quests_checked_date": "2026-12-31",
       "contest_retry_ts": 1798665034.6483717,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798654130.177919,
+      "last_active_ts": 1798694536.6873682,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798693408.8441505,
+      "last_sync_ts": 1798694536.6873653,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2026-12-30",
-        "share_titles": 10,
-        "contest_votes": 5
+        "date": "2026-12-31",
+        "share_titles": 10
       },
       "shards": {
         "R": 0,

@@ -1,18 +1,18 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 07:21:50",
+  "updated_at": "2026-12-31 07:23:56",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:28",
+          "ts": "2026-12-31 07:23:48",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 2686,
+            "coins": 2820,
             "cards_total": 1,
             "cards": {
               "R": 0,
@@ -151,51 +151,49 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 18:20:56",
+          "ts": "2026-12-31 07:23:47",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331488790955522/pages/1",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 14:02:41",
+          "ts": "2026-12-31 07:23:46",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:20:47",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331473657841154/pages/5",
+          "ts": "2026-12-31 07:22:27",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873740381970863/pages/10",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 15,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 14,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 14:00:55",
+          "ts": "2026-12-31 07:22:37",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 10,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -332,12 +330,12 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 14:22:52",
+        "ts": "2026-12-31 07:22:27",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873740381970863/pages/10",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "ni-tian-xie-shen",
+          "chapters": 14,
           "drop_clicked": false,
           "drops_today": 0
         }
@@ -346,33 +344,33 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 2642,
+        "coins": 2820,
         "cards_total": 1,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.244.37",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:29",
+          "ts": "2026-12-31 07:23:13",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2632,
-            "cards_total": 7,
+            "coins": 2752,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 2,
-              "D": 2,
+              "B": 2,
+              "C": 0,
+              "D": 0,
               "F": 2
             },
             "shards_total": 0,
@@ -503,23 +501,22 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 20:08:46",
+          "ts": "2026-12-31 07:23:12",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 5
+            "forged": 2,
+            "used_today": 2,
+            "available": 3
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 20:08:46",
+          "ts": "2026-12-31 07:23:05",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
@@ -697,25 +694,25 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
-        "coins": 2632,
-        "cards_total": 7,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.126",
+        "coins": 2752,
+        "cards_total": 4,
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.244.209",
         "session_ok": true
       }
     },
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:29",
+          "ts": "2026-12-31 07:22:14",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 2631,
+            "coins": 2751,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -726,14 +723,14 @@
               "D": 1,
               "F": 2
             },
-            "shards_total": 1,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 2,
               "F": 0
             },
             "viewer_errs": []
@@ -854,9 +851,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 19:06:53",
+          "ts": "2026-12-31 07:22:14",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331124037436930/pages/5",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -864,13 +861,12 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 14:02:36",
+          "ts": "2026-12-31 07:22:12",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
@@ -1039,10 +1035,10 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 2631,
+        "coins": 2751,
         "cards_total": 4,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.210",
         "session_ok": true
       }
@@ -1050,14 +1046,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:29",
+          "ts": "2026-12-31 07:23:11",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 2686,
+            "coins": 2806,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1196,9 +1192,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 20:59:08",
+          "ts": "2026-12-31 07:23:11",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1206,41 +1202,39 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 20:08:48",
+          "ts": "2026-12-31 07:23:09",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 20:59:05",
+          "ts": "2026-12-31 07:22:29",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160914571576876/pages/8",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 3,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
-            "drops_today": 2
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 20:08:32",
+          "ts": "2026-12-31 07:22:39",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
-              "share_titles": 9,
+              "share_titles": 3,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 6,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -1377,25 +1371,25 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 20:59:05",
+        "ts": "2026-12-31 07:22:29",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160914571576876/pages/8",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 3,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 2686,
+        "coins": 2806,
         "cards_total": 3,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.28",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.244.37",
         "session_ok": true
       }
     },
@@ -1752,15 +1746,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:28",
+          "ts": "2026-12-31 07:22:16",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2675,
-            "cards_total": 2,
+            "coins": 2795,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1768,7 +1762,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 0
+              "F": 1
             },
             "shards_total": 1,
             "shards": {
@@ -1898,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 20:08:49",
+          "ts": "2026-12-31 07:22:15",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1908,13 +1902,12 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 20:08:48",
+          "ts": "2026-12-31 07:22:14",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
@@ -2083,26 +2076,26 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 2675,
-        "cards_total": 2,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.24",
+        "coins": 2795,
+        "cards_total": 3,
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:29",
+          "ts": "2026-12-31 07:22:58",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2642,
-            "cards_total": 3,
+            "coins": 2776,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2110,7 +2103,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -2240,7 +2233,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 20:08:46",
+          "ts": "2026-12-31 07:22:57",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2250,13 +2243,12 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 20:08:45",
+          "ts": "2026-12-31 07:22:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
@@ -2434,25 +2426,25 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2642,
-        "cards_total": 3,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.246.17",
+        "coins": 2776,
+        "cards_total": 4,
+        "drops_today": 1,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:03:34",
+          "ts": "2026-12-31 07:23:56",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-            "level": 0,
-            "coins": 1798,
+            "level": 1,
+            "coins": 2032,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -2591,9 +2583,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-30 18:29:43",
+          "ts": "2026-12-31 07:23:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331207806141954/pages/4",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -2601,41 +2593,39 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-30 14:02:52",
+          "ts": "2026-12-31 07:23:54",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active_executed": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2026-12-30 18:29:42",
-          "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura/chapters/123331207806141954/pages/4",
+          "ts": "2026-12-31 07:22:32",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809537020317/pages/2",
           "detail": {
-            "title": "martial-god-asura",
-            "chapters": 7,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "spare-me-great-lord",
+            "chapters": 3,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2026-12-30 14:01:04",
+          "ts": "2026-12-31 07:22:42",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
-              "share_titles",
-              "contest_votes"
+              "share_titles"
             ],
             "plan_today": {
               "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
-              "contest_votes": 10,
+              "contest_votes": 0,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 0
@@ -2763,25 +2753,25 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-30 17:59:48",
+        "ts": "2026-12-31 07:22:32",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160999397180972/pages/27",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004809537020317/pages/2",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 7,
+          "title": "spare-me-great-lord",
+          "chapters": 3,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-        "level": 0,
-        "coins": 1798,
+        "level": 1,
+        "coins": 2032,
         "cards_total": 3,
-        "drops_today": 2,
-        "quests_checked_date": "2026-12-30",
-        "last_ip": "77.111.244.209",
+        "drops_today": 0,
+        "quests_checked_date": "2026-12-31",
+        "last_ip": "77.111.246.24",
         "session_ok": true
       }
     }

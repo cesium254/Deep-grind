@@ -1,21 +1,14 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "natervibe",
   "verified_after_run": true,
   "daily": [
     {
-      "title": "Завершить 3 задания",
-      "done": 2,
-      "target": 3,
+      "title": "Получить ответ на комментарий",
+      "done": 0,
+      "target": 1,
       "completed": false,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Прочитать 15 глав манги",
-      "done": 2,
-      "target": 15,
-      "completed": false,
-      "action": "passive_or_other"
+      "action": "ignored"
     },
     {
       "title": "Получить 5 лайков на комментарии",
@@ -25,17 +18,24 @@
       "action": "ignored"
     },
     {
-      "title": "Проголосовать за 10 карт",
-      "done": 2,
-      "target": 10,
+      "title": "Собрать 3 выпадения карт",
+      "done": 0,
+      "target": 3,
       "completed": false,
-      "action": "contest_votes"
+      "action": "passive_or_other"
     },
     {
       "title": "Переплавить карты",
       "done": 0,
       "target": 1,
       "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Получить 100 опыта",
+      "done": 1,
+      "target": 1,
+      "completed": true,
       "action": "passive_or_other"
     },
     {
@@ -49,7 +49,7 @@
   "weekly": [
     {
       "title": "Посещать сайт неделю",
-      "done": 3,
+      "done": 4,
       "target": 7,
       "completed": false,
       "action": "passive_or_other"
@@ -100,21 +100,21 @@
   "monthly": [
     {
       "title": "Посещать сайт 25 дней",
-      "done": 4,
+      "done": 5,
       "target": 25,
       "completed": false,
       "action": "passive_or_other"
     },
     {
       "title": "Прочитать 350 глав манги",
-      "done": 178,
+      "done": 211,
       "target": 350,
       "completed": false,
       "action": "passive_or_other"
     },
     {
       "title": "Поделиться 69 тайтлами",
-      "done": 57,
+      "done": 61,
       "target": 69,
       "completed": false,
       "action": "share_titles"
@@ -128,7 +128,7 @@
     },
     {
       "title": "Собрать 70 выпадения карт",
-      "done": 7,
+      "done": 9,
       "target": 70,
       "completed": false,
       "action": "passive_or_other"
@@ -138,22 +138,22 @@
     "share_titles": 10,
     "rate_titles": 0,
     "like_comments": 0,
-    "contest_votes": 10,
+    "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 0
   },
   "quest_actions_today": {
-    "date": "2026-12-30",
-    "share_titles": 10,
-    "contest_votes": 10
+    "date": "2026-12-31",
+    "share_titles": 10
   },
   "ignored_quests": [
+    "Получить ответ на комментарий",
     "Получить 5 лайков на комментарии",
     "Посмотреть 2 аниме",
     "Обновить рамку",
     "Объединить карты 3 раза"
   ],
-  "updated_at": "2026-12-30 14:02:52",
+  "updated_at": "2026-12-31 07:23:54",
   "version": "3.11"
 }
