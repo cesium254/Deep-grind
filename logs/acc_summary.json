@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:48:33",
+  "updated_at": "2026-12-31 20:50:17",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:48:33",
+          "ts": "2026-12-31 20:50:16",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -371,15 +371,15 @@
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 4942,
-            "cards_total": 5,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 2,
+              "B": 0,
               "C": 0,
-              "D": 2,
-              "F": 1
+              "D": 0,
+              "F": 0
             },
             "shards_total": 0,
             "shards": {
@@ -404,7 +404,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:45:54",
+          "ts": "2026-12-31 20:49:42",
           "ok": false,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -473,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:48:12",
+          "ts": "2026-12-31 20:49:56",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -648,7 +648,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:45:54",
+        "ts": "2026-12-31 20:49:42",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/vortex",
         "detail": {
@@ -721,7 +721,7 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 4942,
-        "cards_total": 5,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.10",
@@ -1080,7 +1080,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:48:33",
+          "ts": "2026-12-31 20:50:16",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1088,24 +1088,24 @@
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 4962,
-            "cards_total": 6,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "B": 0,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
-            "shards_total": 1,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 0,
               "F": 0
             },
             "viewer_errs": []
@@ -1121,7 +1121,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:47:56",
+          "ts": "2026-12-31 20:49:41",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1190,7 +1190,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:48:12",
+          "ts": "2026-12-31 20:49:56",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1365,7 +1365,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:47:56",
+        "ts": "2026-12-31 20:49:41",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1438,7 +1438,7 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 4962,
-        "cards_total": 6,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.37",
@@ -1480,9 +1480,9 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:37:09",
+          "ts": "2026-12-31 20:49:56",
           "ok": false,
-          "url": "https://senkuro.com/manga/i-have-a-dragon-in-my-body",
+          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
             "count": 0,
             "slugs": []
@@ -1594,7 +1594,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:37:31",
+          "ts": "2026-12-31 20:50:16",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1614,7 +1614,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:37:10",
+          "ts": "2026-12-31 20:49:58",
           "ok": false,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -1624,7 +1624,7 @@
               "title": "Платформа манги, ранобэ и комиксов - Senkuro",
               "buttons": [],
               "header": [],
-              "body_snippet": "Волшебные силы лисы активированы... Загрузка"
+              "body_snippet": "Путешествие в мир лисы начинается... Загрузка"
             }
           }
         },
@@ -1777,7 +1777,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:37:10",
+        "ts": "2026-12-31 20:49:58",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/sunni/bookmarks",
         "detail": {
@@ -1787,7 +1787,7 @@
             "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [],
             "header": [],
-            "body_snippet": "Волшебные силы лисы активированы... Загрузка"
+            "body_snippet": "Путешествие в мир лисы начинается... Загрузка"
           }
         }
       },
@@ -1806,7 +1806,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:48:33",
+          "ts": "2026-12-31 20:50:06",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1834,7 +1834,11 @@
               "D": 1,
               "F": 0
             },
-            "viewer_errs": []
+            "viewer_errs": [
+              {
+                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+              }
+            ]
           }
         },
         "bookmarks": {
@@ -1847,7 +1851,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:45:54",
+          "ts": "2026-12-31 20:49:41",
           "ok": false,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1916,7 +1920,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:48:12",
+          "ts": "2026-12-31 20:49:56",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2082,7 +2086,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:45:54",
+        "ts": "2026-12-31 20:49:41",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/forge99",
         "detail": {
@@ -2165,7 +2169,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:48:33",
+          "ts": "2026-12-31 20:50:15",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2206,7 +2210,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:42:26",
+          "ts": "2026-12-31 20:49:41",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2275,7 +2279,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:48:12",
+          "ts": "2026-12-31 20:49:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2450,7 +2454,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:42:26",
+        "ts": "2026-12-31 20:49:41",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/macler",
         "detail": {
