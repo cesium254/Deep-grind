@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 07:24:58",
+  "updated_at": "2026-12-31 07:29:59",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1212,18 +1212,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 07:22:29",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160914571576876/pages/8",
+          "ts": "2026-12-31 07:29:52",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874088341496239/pages/11",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "ni-tian-xie-shen",
+            "chapters": 5,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 07:22:39",
+          "ts": "2026-12-31 07:29:59",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1231,7 +1231,7 @@
               "share_titles"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 10,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
