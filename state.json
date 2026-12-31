@@ -116,11 +116,11 @@
         "A": 0,
         "B": 0,
         "C": 1,
-        "D": 0,
+        "D": 1,
         "F": 0
       },
-      "last_drop_ts": 1798647647.8406072,
-      "drops_today": 0,
+      "last_drop_ts": 1798695010.3619452,
+      "drops_today": 1,
       "drops_target": 5,
       "drops_date": "2026-12-31",
       "forge_used_today": 2,
@@ -129,10 +129,10 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798694628.1297657,
+      "last_active_ts": 1798695012.3185112,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798694628.129764,
+      "last_sync_ts": 1798695012.3185096,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -244,7 +244,7 @@
     "acc_1": {
       "slug": "veter",
       "level": 1,
-      "coins": 2806,
+      "coins": 2830,
       "cards": {
         "R": 0,
         "S": 0,
@@ -254,8 +254,8 @@
         "D": 1,
         "F": 0
       },
-      "last_drop_ts": 1798645050.6482255,
-      "drops_today": 0,
+      "last_drop_ts": 1798694992.3672042,
+      "drops_today": 1,
       "drops_target": 4,
       "drops_date": "2026-12-31",
       "forge_used_today": 1,
@@ -264,15 +264,15 @@
       "contest_retry_ts": 1798665035.3648915,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798694592.0110009,
+      "last_active_ts": 1798695052.2752824,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798694592.0109992,
+      "last_sync_ts": 1798695052.2752812,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-31",
-        "share_titles": 3
+        "share_titles": 10
       },
       "shards": {
         "R": 0,
@@ -280,7 +280,7 @@
         "A": 0,
         "B": 0,
         "C": 0,
-        "D": 0,
+        "D": 1,
         "F": 0
       },
       "forge_crafts_today": 0,
