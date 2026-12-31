@@ -3332,3 +3332,4 @@ Call log:
 [2026-12-31 20:58:48] [WARN] [acc_7] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-31 20:58:49] [WARN] [acc_1] Could not open profile menu for quests; skipping quests this pass.
 [2026-12-31 20:59:06] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2026-12-31 21:51:29] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
