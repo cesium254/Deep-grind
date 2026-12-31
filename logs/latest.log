@@ -3666,3 +3666,6 @@ Call log:
 [2026-12-31 15:35:19] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 15:35:21] [INFO] [acc_7] (macler) Lv.1 | Coins: 2947 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 2
 [2026-12-31 15:44:35] [INFO] [acc_2] Autoscroll quanzhi-fashi: 8/25 chapters...
+[2026-12-31 15:45:39] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2026-12-31 15:45:39] [INFO] [acc_2] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=3/4).
+[2026-12-31 15:45:41] [INFO] [acc_2] (sadly) Lv.1 | Coins: 2831 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
