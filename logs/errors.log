@@ -3243,3 +3243,12 @@ Call log:
 [2026-12-31 09:12:55] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-31 09:13:50] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-31 13:16:14] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2026-12-31 15:25:35] [WARN] [acc_8] Card drop farming error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://senkuro.com/users/natervibe/bookmarks
+Call log:
+  - navigating to "https://senkuro.com/users/natervibe/bookmarks", waiting until "domcontentloaded"
+
+[2026-12-31 15:25:35] [WARN] [acc_8] /settings/cards check failed: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://senkuro.com/settings/cards
+Call log:
+  - navigating to "https://senkuro.com/settings/cards", waiting until "domcontentloaded"
+
+[2026-12-31 15:25:47] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
