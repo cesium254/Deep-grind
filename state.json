@@ -14,22 +14,7 @@
     "wu-lian-dian-feng",
     "xing-wu-shen-jue"
   ],
-  "promo_queue": [
-    {
-      "code": "HAPPYNEWYEAR2027",
-      "added_ts": 1798726587.769405,
-      "activated_by": [
-        "acc_1",
-        "acc_2",
-        "acc_5",
-        "acc_3",
-        "acc_6",
-        "acc_4",
-        "acc_7",
-        "acc_8"
-      ]
-    }
-  ],
+  "promo_queue": [],
   "accounts": {
     "acc_8": {
       "slug": "natervibe",
@@ -79,7 +64,7 @@
     "acc_5": {
       "slug": "sunni",
       "level": 1,
-      "coins": 2820,
+      "coins": 4847,
       "cards": {
         "R": 0,
         "S": 0,
@@ -87,10 +72,10 @@
         "B": 0,
         "C": 2,
         "D": 1,
-        "F": 1
+        "F": 2
       },
-      "last_drop_ts": 1798710615.6813202,
-      "drops_today": 2,
+      "last_drop_ts": 1798726960.4914749,
+      "drops_today": 3,
       "drops_target": 4,
       "drops_date": "2026-12-31",
       "forge_used_today": 2,
@@ -99,11 +84,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798725934.7769716,
+      "last_active_ts": 1798726961.959555,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.21",
-      "last_sync_ts": 1798722340.716626,
-      "next_retry_ts": 1798726533.9830856,
+      "last_sync_ts": 1798726961.9595532,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-31",
@@ -124,7 +109,7 @@
     "acc_4": {
       "slug": "longer",
       "level": 1,
-      "coins": 2820,
+      "coins": 4847,
       "cards": {
         "R": 0,
         "S": 0,
@@ -134,8 +119,8 @@
         "D": 1,
         "F": 1
       },
-      "last_drop_ts": 1798709933.0045524,
-      "drops_today": 2,
+      "last_drop_ts": 1798726966.2104974,
+      "drops_today": 3,
       "drops_target": 5,
       "drops_date": "2026-12-31",
       "forge_used_today": 2,
@@ -144,11 +129,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798725935.355341,
+      "last_active_ts": 1798726967.6054118,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798721117.3335412,
-      "next_retry_ts": 1798726534.527945,
+      "last_sync_ts": 1798726967.6054106,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2026-12-31",
@@ -159,7 +144,7 @@
         "S": 0,
         "A": 0,
         "B": 0,
-        "C": 0,
+        "C": 1,
         "D": 2,
         "F": 0
       },
@@ -428,6 +413,21 @@
         "acc_1",
         "acc_7",
         "acc_2"
+      ]
+    },
+    {
+      "code": "HAPPYNEWYEAR2027",
+      "added_ts": 1798726587.769405,
+      "completed_ts": 1798726967.8220675,
+      "activated_by": [
+        "acc_1",
+        "acc_2",
+        "acc_5",
+        "acc_3",
+        "acc_6",
+        "acc_4",
+        "acc_7",
+        "acc_8"
       ]
     }
   ],
