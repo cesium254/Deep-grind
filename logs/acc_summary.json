@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 18:37:42",
+  "updated_at": "2026-12-31 18:41:01",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:37:05",
+          "ts": "2026-12-31 18:40:59",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:37:04",
+          "ts": "2026-12-31 18:40:58",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:37:03",
+          "ts": "2026-12-31 18:40:57",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:37:03",
+          "ts": "2026-12-31 18:40:57",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1746,14 +1746,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:37:23",
+          "ts": "2026-12-31 18:41:01",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 4941,
+            "coins": 5007,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1892,17 +1892,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:37:22",
+          "ts": "2026-12-31 18:41:01",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:37:18",
+          "ts": "2026-12-31 18:41:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:37:18",
+          "ts": "2026-12-31 18:41:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2076,7 +2076,7 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 4941,
+        "coins": 5007,
         "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 18:22:49",
+          "ts": "2026-12-31 18:40:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2140,17 +2140,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 18:22:49",
+          "ts": "2026-12-31 18:40:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 2,
             "available": 8
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 18:22:45",
+          "ts": "2026-12-31 18:40:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2171,7 +2171,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 18:22:45",
+          "ts": "2026-12-31 18:40:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2337,7 +2337,7 @@
         "cards_total": 3,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
-        "last_ip": "77.111.246.14",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
