@@ -4551,3 +4551,4 @@ Call log:
 [2026-12-31 09:09:25] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
 [2026-12-31 09:09:26] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 3 (S:0 A:0 B:1 C:1 D:1 F:0) | Shards: 1
 [2026-12-31 09:09:27] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 4 (S:0 A:0 B:2 C:0 D:0 F:2)
+[2026-12-31 09:10:00] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
