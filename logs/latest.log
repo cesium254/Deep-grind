@@ -3682,3 +3682,9 @@ Call log:
 [2026-12-31 16:01:35] [INFO] [acc_8] Collected card drop (2-stage verified)!
 [2026-12-31 16:01:35] [INFO] [acc_8] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=12, drop_clicked=True, drops_today=3/4).
 [2026-12-31 16:01:38] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 2098 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2026-12-31 16:04:08] [INFO] [acc_5] Autoscroll god-of-martial-arts: 8/25 chapters...
+[2026-12-31 16:04:09] [INFO] [acc_4] Autoscroll god-of-martial-arts: 8/25 chapters...
+[2026-12-31 16:05:32] [INFO] [acc_5] Farming cycle done (title=god-of-martial-arts, chapters=8, drop_clicked=False, drops_today=2/4).
+[2026-12-31 16:05:32] [INFO] [acc_4] Farming cycle done (title=god-of-martial-arts, chapters=8, drop_clicked=False, drops_today=2/5).
+[2026-12-31 16:05:33] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 16:05:34] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).

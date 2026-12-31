@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 16:01:38",
+  "updated_at": "2026-12-31 16:05:35",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -151,7 +151,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:25:49",
+          "ts": "2026-12-31 16:05:35",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -171,18 +171,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 15:25:47",
+          "ts": "2026-12-31 16:05:32",
           "ok": false,
-          "url": "https://senkuro.com/users/longer/bookmarks",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "",
-              "buttons": [],
-              "header": [],
-              "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
-            }
+            "title": "god-of-martial-arts",
+            "chapters": 8,
+            "drop_clicked": false,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -334,18 +330,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 15:25:47",
+        "ts": "2026-12-31 16:05:32",
         "step": "farm_drop",
-        "url": "https://senkuro.com/users/longer/bookmarks",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
         "detail": {
-          "reason": "no_autoscroll_bookmark",
-          "slugs": [],
-          "dom": {
-            "title": "",
-            "buttons": [],
-            "header": [],
-            "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
-          }
+          "title": "god-of-martial-arts",
+          "chapters": 8,
+          "drop_clicked": false,
+          "drops_today": 2
         }
       },
       "meta": {
@@ -1550,7 +1542,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:35:15",
+          "ts": "2026-12-31 16:05:34",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1570,18 +1562,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 15:35:12",
+          "ts": "2026-12-31 16:05:32",
           "ok": false,
-          "url": "https://senkuro.com/users/sunni/bookmarks",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "",
-              "buttons": [],
-              "header": [],
-              "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination"
-            }
+            "title": "god-of-martial-arts",
+            "chapters": 8,
+            "drop_clicked": false,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1733,18 +1721,14 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 15:35:12",
+        "ts": "2026-12-31 16:05:32",
         "step": "farm_drop",
-        "url": "https://senkuro.com/users/sunni/bookmarks",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133161202049107500/pages/15",
         "detail": {
-          "reason": "no_autoscroll_bookmark",
-          "slugs": [],
-          "dom": {
-            "title": "",
-            "buttons": [],
-            "header": [],
-            "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination"
-          }
+          "title": "god-of-martial-arts",
+          "chapters": 8,
+          "drop_clicked": false,
+          "drops_today": 2
         }
       },
       "meta": {
