@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:28:23",
+  "updated_at": "2026-12-31 20:30:07",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -363,7 +363,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:28:03",
+          "ts": "2026-12-31 20:30:07",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -371,15 +371,15 @@
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 4942,
-            "cards_total": 0,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
+              "B": 2,
               "C": 0,
-              "D": 0,
-              "F": 0
+              "D": 2,
+              "F": 1
             },
             "shards_total": 0,
             "shards": {
@@ -473,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:27:42",
+          "ts": "2026-12-31 20:29:46",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -483,7 +483,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:23:35",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -502,7 +502,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:23:35",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -721,7 +721,7 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 4942,
-        "cards_total": 0,
+        "cards_total": 5,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.10",
@@ -1328,7 +1328,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:27:42",
+          "ts": "2026-12-31 20:29:56",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1338,7 +1338,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:27:22",
+          "ts": "2026-12-31 20:29:40",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1357,7 +1357,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:27:22",
+          "ts": "2026-12-31 20:29:40",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1944,7 +1944,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:27:52",
+          "ts": "2026-12-31 20:30:07",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1952,27 +1952,31 @@
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5007,
-            "cards_total": 3,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 2,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 1,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "viewer_errs": []
+            "viewer_errs": [
+              {
+                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+              }
+            ]
           }
         },
         "bookmarks": {
@@ -2054,7 +2058,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:27:32",
+          "ts": "2026-12-31 20:29:46",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2064,7 +2068,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:27:21",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2083,7 +2087,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:27:21",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2293,7 +2297,7 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5007,
-        "cards_total": 3,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.244.209",
@@ -2303,7 +2307,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 20:27:52",
+          "ts": "2026-12-31 20:30:07",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2311,27 +2315,31 @@
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
             "coins": 4974,
-            "cards_total": 3,
+            "cards_total": 0,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 2,
-              "D": 1,
+              "C": 0,
+              "D": 0,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 0,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 2,
+              "D": 0,
               "F": 0
             },
-            "viewer_errs": []
+            "viewer_errs": [
+              {
+                "message": "SyntaxError: Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+              }
+            ]
           }
         },
         "bookmarks": {
@@ -2413,7 +2421,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:27:32",
+          "ts": "2026-12-31 20:29:46",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2423,7 +2431,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:27:20",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2442,7 +2450,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:27:20",
+          "ts": "2026-12-31 20:29:35",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2661,7 +2669,7 @@
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
         "coins": 4974,
-        "cards_total": 3,
+        "cards_total": 0,
         "drops_today": 4,
         "quests_checked_date": "2026-12-31",
         "last_ip": "77.111.246.126",
