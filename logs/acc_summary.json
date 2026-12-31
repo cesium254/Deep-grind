@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 15:04:25",
+  "updated_at": "2026-12-31 15:05:55",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1046,14 +1046,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:57:25",
+          "ts": "2026-12-31 15:05:50",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 2830,
+            "coins": 2935,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:57:25",
+          "ts": "2026-12-31 15:05:50",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:57:24",
+          "ts": "2026-12-31 15:05:49",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:57:24",
+          "ts": "2026-12-31 15:05:49",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1385,7 +1385,7 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 2830,
+        "coins": 2935,
         "cards_total": 5,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -1396,9 +1396,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 11:50:17",
+          "ts": "2026-12-31 15:05:40",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183375262048690/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 14:45:28",
+          "ts": "2026-12-31 15:05:55",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2233,7 +2233,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 14:45:27",
+          "ts": "2026-12-31 15:05:54",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2243,7 +2243,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 14:45:26",
+          "ts": "2026-12-31 15:05:54",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2264,7 +2264,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 14:45:26",
+          "ts": "2026-12-31 15:05:54",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
