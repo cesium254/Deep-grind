@@ -4562,3 +4562,16 @@ Call log:
 [2026-12-31 18:22:49] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2026-12-31 18:27:54] [INFO] [acc_6] Autoscroll martial-god-asura: 8/25 chapters...
 [2026-12-31 18:27:57] [INFO] [acc_1] Autoscroll trong-sinh-do-thi-tu-tien: 8/25 chapters...
+[2026-12-31 18:36:55] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2026-12-31 18:36:55] [INFO] [acc_1] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=4/4).
+[2026-12-31 18:37:03] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
+[2026-12-31 18:37:04] [INFO] [acc_6] Collected card drop (2-stage verified)!
+[2026-12-31 18:37:04] [INFO] [acc_6] Farming cycle done (title=martial-god-asura, chapters=15, drop_clicked=True, drops_today=4/5).
+[2026-12-31 18:37:05] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2026-12-31 18:37:18] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
+[2026-12-31 18:37:22] [INFO] [acc_6] Forged 3xF upgrade via GraphQL (left=9).
+[2026-12-31 18:37:23] [INFO] [acc_6] (forge99) Lv.1 | Coins: 4941 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2026-12-31 18:37:29] [INFO] [acc_3] Farming cycle done (title=spare-me-great-lord, chapters=3, drop_clicked=False, drops_today=3/5).
+[2026-12-31 18:37:30] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2026-12-31 18:37:41] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 18:37:42] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
