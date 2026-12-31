@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 20:46:39",
+  "updated_at": "2026-12-31 20:48:12",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -37,7 +37,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2026-12-31 20:35:17",
+          "ts": "2026-12-31 20:48:02",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -171,7 +171,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2026-12-31 20:35:20",
+          "ts": "2026-12-31 20:48:04",
           "ok": false,
           "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
@@ -181,7 +181,7 @@
               "title": "Платформа манги, ранобэ и комиксов - Senkuro",
               "buttons": [],
               "header": [],
-              "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+              "body_snippet": "Приготовьтесь к приключению! Загрузка"
             }
           }
         },
@@ -334,7 +334,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:35:20",
+        "ts": "2026-12-31 20:48:04",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/longer/bookmarks",
         "detail": {
@@ -344,7 +344,7 @@
             "title": "Платформа манги, ранобэ и комиксов - Senkuro",
             "buttons": [],
             "header": [],
-            "body_snippet": "Позвольте лисе привнести волшебство в ваш контент... Загрузка"
+            "body_snippet": "Приготовьтесь к приключению! Загрузка"
           }
         }
       },
@@ -473,7 +473,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:46:08",
+          "ts": "2026-12-31 20:48:12",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -483,7 +483,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:44:14",
+          "ts": "2026-12-31 20:47:53",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -502,7 +502,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:44:14",
+          "ts": "2026-12-31 20:47:53",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1121,7 +1121,7 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-31 20:45:54",
+          "ts": "2026-12-31 20:47:56",
           "ok": false,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1190,7 +1190,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:46:08",
+          "ts": "2026-12-31 20:48:12",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1365,7 +1365,7 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 20:45:54",
+        "ts": "2026-12-31 20:47:56",
         "step": "open_profile_menu",
         "url": "https://senkuro.com/users/veter",
         "detail": {
@@ -1916,7 +1916,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:46:08",
+          "ts": "2026-12-31 20:48:12",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1926,7 +1926,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:44:13",
+          "ts": "2026-12-31 20:47:53",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1945,7 +1945,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:44:13",
+          "ts": "2026-12-31 20:47:53",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2275,7 +2275,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 20:46:19",
+          "ts": "2026-12-31 20:48:12",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2285,7 +2285,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 20:45:58",
+          "ts": "2026-12-31 20:47:52",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2304,7 +2304,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 20:45:58",
+          "ts": "2026-12-31 20:47:52",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
