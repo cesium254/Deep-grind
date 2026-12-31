@@ -3520,3 +3520,4 @@ Call log:
 [2026-12-31 14:57:16] [INFO] [acc_1] Farming cycle done (title=martial-god-asura, chapters=11, drop_clicked=True, drops_today=3/4).
 [2026-12-31 14:57:24] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 7}
 [2026-12-31 14:57:25] [INFO] [acc_1] (veter) Lv.1 | Coins: 2830 | Cards: 5 (S:0 A:0 B:1 C:1 D:1 F:2) | Shards: 1
+[2026-12-31 15:02:50] [INFO] [acc_6] Autoscroll god-of-martial-arts: 8/25 chapters...
