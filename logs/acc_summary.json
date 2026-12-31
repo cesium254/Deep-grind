@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 16:15:55",
+  "updated_at": "2026-12-31 16:17:03",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,14 +355,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:15:53",
+          "ts": "2026-12-31 16:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 2915,
+            "coins": 4942,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:15:52",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:15:51",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -532,7 +532,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:15:51",
+          "ts": "2026-12-31 16:16:59",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -694,7 +694,7 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
-        "coins": 2915,
+        "coins": 4942,
         "cards_total": 4,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -851,9 +851,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 15:45:41",
+          "ts": "2026-12-31 16:16:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55183373248782770/pages/11",
+          "url": "https://senkuro.com/",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1046,14 +1046,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 2935,
+            "coins": 4962,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:15:53",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:15:53",
+          "ts": "2026-12-31 16:16:58",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:15:53",
+          "ts": "2026-12-31 16:16:58",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1385,7 +1385,7 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 2935,
+        "coins": 4962,
         "cards_total": 5,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -1746,14 +1746,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:15:55",
+          "ts": "2026-12-31 16:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 2914,
+            "coins": 4941,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2076,7 +2076,7 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 2914,
+        "coins": 4941,
         "cards_total": 4,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -2087,14 +2087,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:15:55",
+          "ts": "2026-12-31 16:17:02",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 2947,
+            "coins": 4974,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -2233,7 +2233,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:15:55",
+          "ts": "2026-12-31 16:17:02",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2243,7 +2243,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2264,7 +2264,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:15:54",
+          "ts": "2026-12-31 16:17:01",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2426,7 +2426,7 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 2947,
+        "coins": 4974,
         "cards_total": 4,
         "drops_today": 3,
         "quests_checked_date": "2026-12-31",
@@ -2583,9 +2583,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:01:36",
+          "ts": "2026-12-31 16:16:54",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "forged": 0,
             "used_today": 0,
