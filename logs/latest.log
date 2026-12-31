@@ -3545,3 +3545,8 @@ Call log:
 [2026-12-31 15:11:41] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 2}
 [2026-12-31 15:11:43] [INFO] [acc_6] (forge99) Lv.1 | Coins: 2809 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
 [2026-12-31 15:15:10] [INFO] [acc_3] Autoscroll quanzhi-fashi: 8/25 chapters...
+[2026-12-31 15:16:15] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2026-12-31 15:16:15] [INFO] [acc_3] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=3/5).
+[2026-12-31 15:16:23] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 5}
+[2026-12-31 15:16:26] [INFO] [acc_3] Forged 3xF upgrade via GraphQL (left=7).
+[2026-12-31 15:16:27] [INFO] [acc_3] (vortex) Lv.1 | Coins: 2810 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
