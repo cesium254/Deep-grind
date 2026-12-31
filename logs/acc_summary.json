@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 07:43:46",
+  "updated_at": "2026-12-31 07:44:43",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:24:58",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,17 +501,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:24:57",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "forged": 0,
             "used_today": 2,
-            "available": 3
+            "available": 8
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 07:24:56",
+          "ts": "2026-12-31 07:44:40",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -532,7 +532,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 07:24:56",
+          "ts": "2026-12-31 07:44:40",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:30:52",
+          "ts": "2026-12-31 07:44:42",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,17 +1192,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:30:51",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
             "used_today": 1,
-            "available": 4
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 07:30:50",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 07:29:59",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1231,7 +1231,7 @@
               "share_titles"
             ],
             "plan_today": {
-              "share_titles": 10,
+              "share_titles": 7,
               "rate_titles": 0,
               "like_comments": 0,
               "contest_votes": 0,
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:24:55",
+          "ts": "2026-12-31 07:44:42",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,17 +1892,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:24:54",
+          "ts": "2026-12-31 07:44:42",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "forged": 0,
             "used_today": 1,
-            "available": 4
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 07:24:54",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 07:24:53",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 07:24:58",
+          "ts": "2026-12-31 07:44:42",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2233,17 +2233,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 07:24:57",
+          "ts": "2026-12-31 07:44:41",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "forged": 0,
             "used_today": 0,
-            "available": 5
+            "available": 10
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 07:24:56",
+          "ts": "2026-12-31 07:44:40",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2264,7 +2264,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 07:24:56",
+          "ts": "2026-12-31 07:44:40",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
