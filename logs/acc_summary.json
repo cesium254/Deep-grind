@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2026-12-31 16:34:08",
+  "updated_at": "2026-12-31 16:35:05",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -355,7 +355,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:34:05",
+          "ts": "2026-12-31 16:35:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -501,7 +501,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:34:04",
+          "ts": "2026-12-31 16:35:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -511,7 +511,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:34:04",
+          "ts": "2026-12-31 16:35:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -532,7 +532,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:34:04",
+          "ts": "2026-12-31 16:35:00",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1046,7 +1046,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:34:07",
+          "ts": "2026-12-31 16:35:05",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1192,7 +1192,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:34:06",
+          "ts": "2026-12-31 16:35:04",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1202,7 +1202,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:34:06",
+          "ts": "2026-12-31 16:35:03",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1223,7 +1223,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:34:06",
+          "ts": "2026-12-31 16:35:03",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:34:08",
+          "ts": "2026-12-31 16:35:03",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1892,7 +1892,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:34:07",
+          "ts": "2026-12-31 16:35:03",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1902,7 +1902,7 @@
           }
         },
         "quests_done": {
-          "ts": "2026-12-31 16:34:07",
+          "ts": "2026-12-31 16:35:02",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1923,7 +1923,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2026-12-31 16:34:07",
+          "ts": "2026-12-31 16:35:02",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2087,7 +2087,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2026-12-31 16:34:06",
+          "ts": "2026-12-31 16:34:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2128,112 +2128,19 @@
           }
         },
         "open_profile_menu": {
-          "ts": "2026-12-30 13:05:58",
+          "ts": "2026-12-31 16:34:57",
           "ok": false,
           "url": "https://senkuro.com/users/macler",
           "detail": {
-            "title": "Lecler",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Смена темы",
-              "Войти",
-              "more options",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 20,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 137,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 454,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 551,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 660,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Смена темы",
-                "x": 1122,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Войти",
-                "x": 1162,
-                "y": 10,
-                "w": 83,
-                "h": 36
-              },
-              {
-                "t": "Все карточки",
-                "x": 791,
-                "y": 538,
-                "w": 135,
-                "h": 36
-              },
-              {
-                "t": "Все достижения",
-                "x": 770,
-                "y": 890,
-                "w": 156,
-                "h": 36
-              },
-              {
-                "t": "Вся манга",
-                "x": 814,
-                "y": 1060,
-                "w": 112,
-                "h": 36
-              },
-              {
-                "t": "История действий",
-                "x": 984,
-                "y": 538,
-                "w": 244,
-                "h": 36
-              },
-              {
-                "t": "button button--secondary button--icon bu",
-                "x": 1192,
-                "y": 538,
-                "w": 36,
-                "h": 36
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема Войти Lecler 1 Уровень Коллекционные карточки Все карточки Достижения 13 Все достижения Библиотека манги 8 Вся манга Читаю 8 Маньхуа Величайший бандит в истории Маньхуа Восставший против неба Маньхуа Перерождение бессмертного горожанин",
+            "title": "",
+            "buttons": [],
+            "header": [],
+            "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination",
             "popovers": []
           }
         },
         "forge_craft": {
-          "ts": "2026-12-31 16:34:06",
+          "ts": "2026-12-31 16:34:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -2412,14 +2319,15 @@
         }
       },
       "last_error": {
-        "ts": "2026-12-31 14:20:55",
-        "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56464000895967644/pages/1",
+        "ts": "2026-12-31 16:34:57",
+        "step": "open_profile_menu",
+        "url": "https://senkuro.com/users/macler",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 4,
-          "drop_clicked": false,
-          "drops_today": 2
+          "title": "",
+          "buttons": [],
+          "header": [],
+          "body_snippet": "upstream connect error or disconnect/reset before headers. reset reason: connection termination",
+          "popovers": []
         }
       },
       "meta": {
