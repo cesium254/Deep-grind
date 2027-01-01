@@ -3613,3 +3613,5 @@
 [2027-01-01 13:47:34] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 13:47:34] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 13:47:35] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 13:49:35] [INFO] === Deep Grind v3.12 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2027-01-01 13:49:35] [INFO] Version upgrade 3.11 -> 3.12: queued live reconciliation (cards, cooldown, quests) on all accounts.
