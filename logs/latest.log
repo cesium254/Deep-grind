@@ -4337,3 +4337,33 @@ Call log:
 [2027-01-01 08:04:01] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 08:04:01] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 08:04:02] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 08:04:35] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2027-01-01 08:04:56] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:04:57] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:04:57] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:04:58] [INFO] [acc_2] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:04:59] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:05:00] [INFO] [acc_8] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:05:00] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:05:03] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:05] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:05] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:05] [WARN] [acc_2] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:07] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:07] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:07] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:05:07] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:09] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:10] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:10] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:11] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:11] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:12] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:05:19] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 08:05:19] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 08:05:19] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 08:05:19] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 08:05:21] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 08:05:21] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 08:05:21] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 08:05:21] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
