@@ -1,11 +1,11 @@
 {
-  "version": "3.12",
-  "updated_at": "2027-01-01 13:53:21",
+  "version": "3.13",
+  "updated_at": "2027-01-01 14:02:23",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:35",
+          "ts": "2027-01-01 14:01:27",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -37,13 +37,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:20",
+          "ts": "2027-01-01 14:02:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -525,7 +529,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:33",
+          "ts": "2027-01-01 14:01:26",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -557,13 +561,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:18",
+          "ts": "2027-01-01 14:02:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -1007,7 +1015,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:32",
+          "ts": "2027-01-01 14:01:25",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1039,13 +1047,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:13",
+          "ts": "2027-01-01 14:02:14",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -1518,7 +1530,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:33",
+          "ts": "2027-01-01 14:01:29",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1550,13 +1562,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:15",
+          "ts": "2027-01-01 14:02:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -2000,7 +2016,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:35",
+          "ts": "2027-01-01 14:01:28",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -2032,13 +2048,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:21",
+          "ts": "2027-01-01 14:02:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -2520,7 +2540,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:32",
+          "ts": "2027-01-01 14:01:33",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -2552,13 +2572,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:17",
+          "ts": "2027-01-01 14:02:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -2993,7 +3017,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:34",
+          "ts": "2027-01-01 14:01:33",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -3025,13 +3049,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:19",
+          "ts": "2027-01-01 14:02:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
@@ -3475,7 +3503,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:52:33",
+          "ts": "2027-01-01 14:01:34",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -3507,13 +3535,17 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:53:18",
+          "ts": "2027-01-01 14:02:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
-            "count": 1,
+            "count": 5,
             "slugs": [
-              "spare-me-great-lord"
+              "ni-tian-xie-shen",
+              "quanzhi-fashi",
+              "spare-me-great-lord",
+              "trong-sinh-do-thi-tu-tien",
+              "wo-meizou-suiji-yige-xinziye"
             ]
           }
         },
