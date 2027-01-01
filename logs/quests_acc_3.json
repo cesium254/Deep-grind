@@ -141,7 +141,7 @@
     "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
-    "add_bookmark": 1
+    "add_bookmark": 0
   },
   "quest_actions_today": {
     "date": "2027-01-01",
@@ -156,6 +156,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-01 07:08:56",
+  "updated_at": "2027-01-01 07:10:34",
   "version": "3.11"
 }

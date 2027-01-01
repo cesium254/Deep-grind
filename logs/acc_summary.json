@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:09:00",
+  "updated_at": "2027-01-01 07:10:39",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -574,7 +574,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:08:58",
+          "ts": "2027-01-01 07:10:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -606,7 +606,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:08:43",
+          "ts": "2027-01-01 07:09:50",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -687,7 +687,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:08:57",
+          "ts": "2027-01-01 07:10:35",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -697,7 +697,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:08:56",
+          "ts": "2027-01-01 07:10:34",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -708,19 +708,17 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:08:15",
+          "ts": "2027-01-01 07:10:01",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "wo-meizou-suiji-yige-xinziye",
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Величайший бандит в истории",
+              "title": "Читать Перерождение бессмертного горожанина-культиватора",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -729,7 +727,7 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "12+",
+                "16+",
                 "ещё 17",
                 "Оценить",
                 "copy"
@@ -813,12 +811,12 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:08:26",
+          "ts": "2027-01-01 07:10:12",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -967,19 +965,17 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:08:15",
+        "ts": "2027-01-01 07:10:01",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "wo-meizou-suiji-yige-xinziye",
-            "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Величайший бандит в истории",
+            "title": "Читать Перерождение бессмертного горожанина-культиватора",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -988,7 +984,7 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "12+",
+              "16+",
               "ещё 17",
               "Оценить",
               "copy"
@@ -1072,7 +1068,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
           }
         }
       },
@@ -1645,7 +1641,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:08:59",
+          "ts": "2027-01-01 07:10:35",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1677,7 +1673,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:08:44",
+          "ts": "2027-01-01 07:09:52",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1757,7 +1753,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:08:58",
+          "ts": "2027-01-01 07:10:34",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1767,7 +1763,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:08:57",
+          "ts": "2027-01-01 07:10:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1778,18 +1774,16 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:08:16",
+          "ts": "2027-01-01 07:09:59",
           "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "ni-tian-xie-shen",
-              "god-of-martial-arts",
               "spare-me-great-lord"
             ],
             "dom": {
-              "title": "Читать Бог боевых искусств",
+              "title": "Читать Пощади меня, Великий господин!",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -1798,8 +1792,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 27",
+                "12+",
+                "ещё 22",
                 "Оценить",
                 "copy"
               ],
@@ -1882,12 +1876,12 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:08:28",
+          "ts": "2027-01-01 07:10:10",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -2036,18 +2030,16 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:08:16",
+        "ts": "2027-01-01 07:09:59",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts",
+        "url": "https://senkuro.com/manga/spare-me-great-lord",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "ni-tian-xie-shen",
-            "god-of-martial-arts",
             "spare-me-great-lord"
           ],
           "dom": {
-            "title": "Читать Бог боевых искусств",
+            "title": "Читать Пощади меня, Великий господин!",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -2056,8 +2048,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 27",
+              "12+",
+              "ещё 22",
               "Оценить",
               "copy"
             ],
@@ -2140,7 +2132,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
           }
         }
       },
@@ -2722,7 +2714,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:09:00",
+          "ts": "2027-01-01 07:10:37",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2754,7 +2746,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:08:45",
+          "ts": "2027-01-01 07:09:51",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2835,7 +2827,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:08:59",
+          "ts": "2027-01-01 07:10:37",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2845,7 +2837,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:08:58",
+          "ts": "2027-01-01 07:10:36",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2856,19 +2848,17 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:08:16",
+          "ts": "2027-01-01 07:10:02",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "quanzhi-fashi",
-              "kaiju-yizuo-shan",
               "wo-meizou-suiji-yige-xinziye",
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Величайший бандит в истории",
+              "title": "Читать Восставший против неба",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -2877,8 +2867,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "12+",
-                "ещё 17",
+                "16+",
+                "ещё 31",
                 "Оценить",
                 "copy"
               ],
@@ -2961,12 +2951,12 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:08:28",
+          "ts": "2027-01-01 07:10:13",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -3106,19 +3096,17 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:08:16",
+        "ts": "2027-01-01 07:10:02",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "quanzhi-fashi",
-            "kaiju-yizuo-shan",
             "wo-meizou-suiji-yige-xinziye",
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Величайший бандит в истории",
+            "title": "Читать Восставший против неба",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3127,8 +3115,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "12+",
-              "ещё 17",
+              "16+",
+              "ещё 31",
               "Оценить",
               "copy"
             ],
@@ -3211,7 +3199,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
           }
         }
       },
@@ -3230,7 +3218,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:08:59",
+          "ts": "2027-01-01 07:10:39",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3262,7 +3250,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:08:43",
+          "ts": "2027-01-01 07:09:53",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -3343,7 +3331,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:08:58",
+          "ts": "2027-01-01 07:10:38",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3353,7 +3341,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:08:57",
+          "ts": "2027-01-01 07:10:37",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3364,19 +3352,17 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:08:17",
+          "ts": "2027-01-01 07:10:05",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "wo-meizou-suiji-yige-xinziye",
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Величайший бандит в истории",
+              "title": "Читать Перерождение бессмертного горожанина-культиватора",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -3385,7 +3371,7 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "12+",
+                "16+",
                 "ещё 17",
                 "Оценить",
                 "copy"
@@ -3469,12 +3455,12 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:08:28",
+          "ts": "2027-01-01 07:10:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3623,19 +3609,17 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:08:17",
+        "ts": "2027-01-01 07:10:05",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "wo-meizou-suiji-yige-xinziye",
-            "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Величайший бандит в истории",
+            "title": "Читать Перерождение бессмертного горожанина-культиватора",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3644,7 +3628,7 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "12+",
+              "16+",
               "ещё 17",
               "Оценить",
               "copy"
@@ -3728,7 +3712,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
           }
         }
       },
