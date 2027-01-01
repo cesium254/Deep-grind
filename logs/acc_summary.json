@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 14:22:07",
+  "updated_at": "2027-01-01 14:26:06",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -768,9 +768,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 14:21:57",
+          "ts": "2027-01-01 14:26:06",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/29",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -786,14 +786,14 @@
               "D": 2,
               "F": 1
             },
-            "shards_total": 2,
+            "shards_total": 3,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 2,
+              "D": 3,
               "F": 0
             },
             "viewer_errs": []
@@ -921,9 +921,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:21:56",
+          "ts": "2027-01-01 14:26:06",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/29",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -942,14 +942,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:21:11",
-          "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+          "ts": "2027-01-01 14:26:05",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176804398293412/pages/29",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1109,7 +1109,7 @@
         "level": 1,
         "coins": 5000,
         "cards_total": 4,
-        "drops_today": 0,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-01",
         "last_ip": "77.111.244.210",
         "session_ok": true
