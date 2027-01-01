@@ -3131,3 +3131,75 @@ Call log:
 [2027-01-01 07:02:20] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.14
 [2027-01-01 07:02:46] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.24
 [2027-01-01 07:03:12] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.25
+[2027-01-01 07:03:35] [INFO] [acc_5] (sunni) Lv.1 | Coins: 4952 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 1
+[2027-01-01 07:03:36] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 07:03:36] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 07:03:36] [INFO] [acc_2] (sadly) Lv.1 | Coins: 4963 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
+[2027-01-01 07:03:36] [INFO] [acc_4] (longer) Lv.1 | Coins: 4952 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 3
+[2027-01-01 07:03:37] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 5395 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2027-01-01 07:03:37] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 07:03:37] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 07:03:50] [INFO] [acc_5] Cleaned blacklisted bookmark from DB: martial-god-asura
+[2027-01-01 07:03:50] [INFO] [acc_4] Cleaned blacklisted bookmark from DB: i-have-a-dragon-in-my-body
+[2027-01-01 07:03:51] [INFO] [acc_2] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:03:52] [INFO] [acc_6] Cleaned blacklisted bookmark from DB: martial-god-asura
+[2027-01-01 07:03:52] [INFO] [acc_3] Cleaned blacklisted bookmark from DB: martial-god-asura
+[2027-01-01 07:03:52] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:03:53] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: trong-sinh-do-thi-tu-tien
+[2027-01-01 07:03:53] [INFO] [acc_7] Cleaned blacklisted bookmark from DB: martial-god-asura
+[2027-01-01 07:03:56] [INFO] [acc_4] Cleaned blacklisted bookmark from DB: dragon-prince-yuan
+[2027-01-01 07:03:56] [WARN] [acc_4] No readable bookmark with native autoscroll found among 10 bookmarks.
+[2027-01-01 07:03:56] [INFO] [acc_5] Cleaned blacklisted bookmark from DB: trong-sinh-do-thi-tu-tien
+[2027-01-01 07:03:56] [WARN] [acc_5] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:57] [INFO] [acc_2] Cleaned blacklisted bookmark from DB: spare-me-great-lord
+[2027-01-01 07:03:57] [WARN] [acc_2] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:57] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: trong-sinh-do-thi-tu-tien
+[2027-01-01 07:03:57] [WARN] [acc_8] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [INFO] [acc_6] Cleaned blacklisted bookmark from DB: trong-sinh-do-thi-tu-tien
+[2027-01-01 07:03:58] [WARN] [acc_6] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [INFO] [acc_3] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:03:58] [WARN] [acc_3] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: martial-god-asura
+[2027-01-01 07:03:58] [WARN] [acc_1] No readable bookmark with native autoscroll found among 7 bookmarks.
+[2027-01-01 07:03:59] [INFO] [acc_7] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:03:59] [WARN] [acc_7] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:04:01] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:01] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:02] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:02] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:03] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:03] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:03] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:04] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:04:12] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:13] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:13] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:14] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:14] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:15] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:15] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:15] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'share_titles': 3, 'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:04:39] [INFO] [acc_8] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:39] [INFO] [acc_5] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:39] [INFO] [acc_1] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:40] [INFO] [acc_6] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:41] [INFO] [acc_2] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:42] [INFO] [acc_4] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:42] [INFO] [acc_8] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:04:42] [INFO] [acc_3] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:42] [INFO] [acc_7] Quest done: rate=True, share=True on 3 titles.
+[2027-01-01 07:04:43] [INFO] [acc_5] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:04:43] [INFO] [acc_1] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-01 07:04:44] [INFO] [acc_6] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:04:45] [INFO] [acc_2] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:04:46] [INFO] [acc_4] Growing MANHUA bookmarks (8 -> 9)...
+[2027-01-01 07:04:46] [INFO] [acc_3] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:04:46] [INFO] [acc_7] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-01 07:05:03] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 5395 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2027-01-01 07:05:04] [INFO] [acc_1] (veter) Lv.1 | Coins: 4962 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 07:05:04] [INFO] [acc_4] (longer) Lv.1 | Coins: 4952 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 3
+[2027-01-01 07:05:05] [INFO] [acc_2] (sadly) Lv.1 | Coins: 4963 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
+[2027-01-01 07:05:05] [INFO] [acc_7] (macler) Lv.1 | Coins: 4974 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 07:05:05] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5007 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 07:05:06] [INFO] [acc_5] (sunni) Lv.1 | Coins: 4952 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 1
+[2027-01-01 07:05:07] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4942 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)

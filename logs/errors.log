@@ -3338,3 +3338,11 @@ Call log:
 [2026-12-31 22:46:58] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2027-01-01 03:14:23] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
 [2027-01-01 04:11:51] [WARN] Telegram poll_commands error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=10)
+[2027-01-01 07:03:56] [WARN] [acc_4] No readable bookmark with native autoscroll found among 10 bookmarks.
+[2027-01-01 07:03:56] [WARN] [acc_5] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:57] [WARN] [acc_2] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:57] [WARN] [acc_8] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [WARN] [acc_6] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [WARN] [acc_3] No readable bookmark with native autoscroll found among 8 bookmarks.
+[2027-01-01 07:03:58] [WARN] [acc_1] No readable bookmark with native autoscroll found among 7 bookmarks.
+[2027-01-01 07:03:59] [WARN] [acc_7] No readable bookmark with native autoscroll found among 8 bookmarks.

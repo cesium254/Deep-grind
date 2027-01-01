@@ -1,28 +1,42 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "natervibe",
   "verified_after_run": true,
   "daily": [
     {
-      "title": "Получить ответ на комментарий",
-      "done": 0,
-      "target": 1,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Получить 5 лайков на комментарии",
-      "done": 0,
-      "target": 5,
-      "completed": false,
-      "action": "ignored"
-    },
-    {
-      "title": "Собрать 3 выпадения карт",
+      "title": "Завершить 3 задания",
       "done": 0,
       "target": 3,
       "completed": false,
       "action": "passive_or_other"
+    },
+    {
+      "title": "Прочитать 15 глав манги",
+      "done": 0,
+      "target": 15,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Оценить 3 тайтла",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "rate_titles"
+    },
+    {
+      "title": "Поделиться 3 тайтлами",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "share_titles"
+    },
+    {
+      "title": "Объединить карты",
+      "done": 0,
+      "target": 1,
+      "completed": false,
+      "action": "ignored"
     },
     {
       "title": "Переплавить карты",
@@ -30,20 +44,6 @@
       "target": 1,
       "completed": false,
       "action": "passive_or_other"
-    },
-    {
-      "title": "Получить 100 опыта",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "passive_or_other"
-    },
-    {
-      "title": "Поделиться 3 тайтлами",
-      "done": 1,
-      "target": 1,
-      "completed": true,
-      "action": "share_titles"
     }
   ],
   "weekly": [
@@ -100,60 +100,62 @@
   "monthly": [
     {
       "title": "Посещать сайт 25 дней",
-      "done": 5,
+      "done": 0,
       "target": 25,
       "completed": false,
       "action": "passive_or_other"
     },
     {
-      "title": "Прочитать 350 глав манги",
-      "done": 211,
-      "target": 350,
+      "title": "Оценить 67 тайтлов",
+      "done": 0,
+      "target": 67,
       "completed": false,
-      "action": "passive_or_other"
+      "action": "rate_titles"
     },
     {
-      "title": "Поделиться 69 тайтлами",
-      "done": 61,
-      "target": 69,
+      "title": "Добавить 20 закладок",
+      "done": 0,
+      "target": 20,
       "completed": false,
-      "action": "share_titles"
+      "action": "add_bookmark"
     },
     {
-      "title": "Проголосовать за 230 карт",
-      "done": 14,
-      "target": 230,
+      "title": "Объединить карты 9 раз",
+      "done": 0,
+      "target": 9,
       "completed": false,
-      "action": "contest_votes"
+      "action": "ignored"
     },
     {
-      "title": "Собрать 70 выпадения карт",
-      "done": 9,
-      "target": 70,
+      "title": "Переплавить карты 12 раз",
+      "done": 0,
+      "target": 12,
       "completed": false,
       "action": "passive_or_other"
     }
   ],
   "plan_today": {
-    "share_titles": 10,
-    "rate_titles": 0,
+    "share_titles": 3,
+    "rate_titles": 3,
     "like_comments": 0,
     "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
-    "add_bookmark": 0
+    "add_bookmark": 1
   },
   "quest_actions_today": {
-    "date": "2026-12-31",
-    "share_titles": 10
+    "date": "2027-01-01",
+    "rate_titles": 3,
+    "share_titles": 3,
+    "add_bookmark": 1
   },
   "ignored_quests": [
-    "Получить ответ на комментарий",
-    "Получить 5 лайков на комментарии",
+    "Объединить карты",
     "Посмотреть 2 аниме",
     "Обновить рамку",
-    "Объединить карты 3 раза"
+    "Объединить карты 3 раза",
+    "Объединить карты 9 раз"
   ],
-  "updated_at": "2026-12-31 07:23:54",
+  "updated_at": "2027-01-01 07:05:01",
   "version": "3.11"
 }

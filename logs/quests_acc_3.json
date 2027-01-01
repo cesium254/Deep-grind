@@ -1,20 +1,161 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "vortex",
-  "daily": [],
-  "weekly": [],
-  "monthly": [],
+  "verified_after_run": true,
+  "daily": [
+    {
+      "title": "Завершить 3 задания",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Прочитать 15 глав манги",
+      "done": 0,
+      "target": 15,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Оценить 3 тайтла",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "rate_titles"
+    },
+    {
+      "title": "Поделиться 3 тайтлами",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "share_titles"
+    },
+    {
+      "title": "Объединить карты",
+      "done": 0,
+      "target": 1,
+      "completed": false,
+      "action": "ignored"
+    },
+    {
+      "title": "Переплавить карты",
+      "done": 0,
+      "target": 1,
+      "completed": false,
+      "action": "passive_or_other"
+    }
+  ],
+  "weekly": [
+    {
+      "title": "Посещать сайт неделю",
+      "done": 4,
+      "target": 7,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Посмотреть 2 аниме",
+      "done": 0,
+      "target": 2,
+      "completed": false,
+      "action": "ignored"
+    },
+    {
+      "title": "Подружиться с 4 пользователями",
+      "done": 0,
+      "target": 4,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Обновить рамку",
+      "done": 0,
+      "target": 1,
+      "completed": false,
+      "action": "ignored"
+    },
+    {
+      "title": "Объединить карты 3 раза",
+      "done": 0,
+      "target": 3,
+      "completed": false,
+      "action": "ignored"
+    },
+    {
+      "title": "Прочитать 92 главы манги",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Добавить 5 закладок",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "add_bookmark"
+    }
+  ],
+  "monthly": [
+    {
+      "title": "Посещать сайт 25 дней",
+      "done": 0,
+      "target": 25,
+      "completed": false,
+      "action": "passive_or_other"
+    },
+    {
+      "title": "Оценить 67 тайтлов",
+      "done": 0,
+      "target": 67,
+      "completed": false,
+      "action": "rate_titles"
+    },
+    {
+      "title": "Добавить 20 закладок",
+      "done": 0,
+      "target": 20,
+      "completed": false,
+      "action": "add_bookmark"
+    },
+    {
+      "title": "Объединить карты 9 раз",
+      "done": 0,
+      "target": 9,
+      "completed": false,
+      "action": "ignored"
+    },
+    {
+      "title": "Переплавить карты 12 раз",
+      "done": 0,
+      "target": 12,
+      "completed": false,
+      "action": "passive_or_other"
+    }
+  ],
   "plan_today": {
-    "share_titles": 0,
-    "rate_titles": 0,
+    "share_titles": 3,
+    "rate_titles": 3,
     "like_comments": 0,
     "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
-    "add_bookmark": 0
+    "add_bookmark": 1
   },
-  "ignored_quests": [],
-  "raw_quests_text": "Поиск\nКаталог\nЭкосистема\n1\n1\n1\n8\n8\n8\n700\nЗагружаюсь... но без интернета не выходит\nПроверь, есть ли интернет, и попробуй обновить страницу\nВерсия приложения 311226\nОбновить страницу\nНа главную\nТехническая информация\nПоиск\nКаталог\nЭкосистема\n1\n1\n1\n8\n8\n8\n700\nЗагружаюсь... но без интернета не выходит\nПроверь, есть ли интернет, и попробуй обновить страницу\nВерсия приложения 311226\nОбновить страницу\nНа главную\nТехническая информация\nПоиск\nКаталог\nЭкосистема\n1\n1\n1\n8\n8\n8\n700\nЗагружаюсь... но без интернета не выходит\nПроверь, есть ли интернет, и попробуй обновить страницу\nВерсия приложения 311226\nОбновить страницу\nНа главную\nТехническая информация\nПоиск\nКаталог\nЭкосистема\n1\n1\n1\n8\n8\n8\n700\nЗагружаюсь... но без интернета не выходит\nПроверь, есть ли интернет, и попробуй обновить страницу\nВерсия приложения 311226\nОбновить страницу\nНа главную\nТехническая информация",
-  "updated_at": "2026-12-31 20:58:53",
+  "quest_actions_today": {
+    "date": "2027-01-01",
+    "rate_titles": 3,
+    "share_titles": 3,
+    "add_bookmark": 1
+  },
+  "ignored_quests": [
+    "Объединить карты",
+    "Посмотреть 2 аниме",
+    "Обновить рамку",
+    "Объединить карты 3 раза",
+    "Объединить карты 9 раз"
+  ],
+  "updated_at": "2027-01-01 07:05:05",
   "version": "3.11"
 }
