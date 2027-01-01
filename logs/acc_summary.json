@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:42:30",
+  "updated_at": "2027-01-01 07:44:20",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -37,15 +37,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:31:10",
+          "ts": "2027-01-01 07:43:30",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 4,
+            "count": 2,
             "slugs": [
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye"
             ]
           }
@@ -156,7 +154,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:31:36",
+          "ts": "2027-01-01 07:43:52",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -178,19 +176,17 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:31:29",
+          "ts": "2027-01-01 07:43:48",
           "ok": false,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "quanzhi-fashi",
-              "kaiju-yizuo-shan",
               "wo-meizou-suiji-yige-xinziye",
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Величайший бандит в истории",
+              "title": "Читать Восставший против неба",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -199,8 +195,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "12+",
-                "ещё 17",
+                "16+",
+                "ещё 31",
                 "Оценить",
                 "copy"
               ],
@@ -283,7 +279,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
             }
           }
         },
@@ -438,19 +434,17 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:31:29",
+        "ts": "2027-01-01 07:43:48",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "quanzhi-fashi",
-            "kaiju-yizuo-shan",
             "wo-meizou-suiji-yige-xinziye",
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Величайший бандит в истории",
+            "title": "Читать Восставший против неба",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -459,8 +453,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "12+",
-              "ещё 17",
+              "16+",
+              "ещё 31",
               "Оценить",
               "copy"
             ],
@@ -543,7 +537,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
           }
         }
       },
@@ -562,7 +556,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:42:28",
+          "ts": "2027-01-01 07:44:20",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -594,7 +588,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:41:51",
+          "ts": "2027-01-01 07:43:34",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -672,7 +666,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:42:28",
+          "ts": "2027-01-01 07:44:19",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -682,7 +676,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:42:27",
+          "ts": "2027-01-01 07:44:18",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -693,7 +687,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:41:54",
+          "ts": "2027-01-01 07:43:39",
           "ok": false,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -786,7 +780,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:42:04",
+          "ts": "2027-01-01 07:43:55",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -935,7 +929,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:41:54",
+        "ts": "2027-01-01 07:43:39",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/vortex/bookmarks",
         "detail": {
@@ -1074,15 +1068,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:31:13",
-          "ok": true,
+          "ts": "2027-01-01 07:43:32",
+          "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 2,
-            "slugs": [
-              "martial-god-asura",
-              "trong-sinh-do-thi-tu-tien"
-            ]
+            "count": 0,
+            "slugs": []
           }
         },
         "open_profile_menu": {
@@ -1191,7 +1182,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:31:37",
+          "ts": "2027-01-01 07:43:42",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1213,28 +1204,27 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:31:30",
+          "ts": "2027-01-01 07:43:35",
           "ok": false,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
             "reason": "no_autoscroll_bookmark",
-            "slugs": [
-              "trong-sinh-do-thi-tu-tien",
-              "martial-god-asura"
-            ],
+            "slugs": [],
             "dom": {
-              "title": "Читать Воинственный Бог Асура",
+              "title": "Мои закладки - Senkuro",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
                 "Экосистема",
-                "Читать",
-                "Добавить в список",
-                "Поделиться",
-                "Нашёл ошибку",
-                "16+",
-                "ещё 26",
-                "Оценить",
+                "Выбрать",
+                "Все 0",
+                "Читаю 0",
+                "В планах 0",
+                "Прочитано 0",
+                "Любимое 0",
+                "Отложено 0",
+                "Брошено 0",
+                "Сортировка",
                 "copy"
               ],
               "header": [
@@ -1300,23 +1290,9 @@
                   "y": 7,
                   "w": 42,
                   "h": 42
-                },
-                {
-                  "t": "more info",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
-                },
-                {
-                  "t": "Оценить",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
             }
           }
         },
@@ -1462,28 +1438,27 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:31:30",
+        "ts": "2027-01-01 07:43:35",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura",
+        "url": "https://senkuro.com/users/sadly/bookmarks",
         "detail": {
           "reason": "no_autoscroll_bookmark",
-          "slugs": [
-            "trong-sinh-do-thi-tu-tien",
-            "martial-god-asura"
-          ],
+          "slugs": [],
           "dom": {
-            "title": "Читать Воинственный Бог Асура",
+            "title": "Мои закладки - Senkuro",
             "buttons": [
               "Смена сайта",
               "Поиск",
               "Экосистема",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "Нашёл ошибку",
-              "16+",
-              "ещё 26",
-              "Оценить",
+              "Выбрать",
+              "Все 0",
+              "Читаю 0",
+              "В планах 0",
+              "Прочитано 0",
+              "Любимое 0",
+              "Отложено 0",
+              "Брошено 0",
+              "Сортировка",
               "copy"
             ],
             "header": [
@@ -1549,23 +1524,9 @@
                 "y": 7,
                 "w": 42,
                 "h": 42
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
           }
         }
       },
@@ -1584,7 +1545,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:42:27",
+          "ts": "2027-01-01 07:44:14",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1616,7 +1577,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:41:50",
+          "ts": "2027-01-01 07:43:32",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1694,7 +1655,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:42:27",
+          "ts": "2027-01-01 07:44:14",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1704,7 +1665,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:42:26",
+          "ts": "2027-01-01 07:44:13",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1715,7 +1676,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:41:53",
+          "ts": "2027-01-01 07:43:36",
           "ok": false,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -1808,7 +1769,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:42:04",
+          "ts": "2027-01-01 07:43:51",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1957,7 +1918,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:41:53",
+        "ts": "2027-01-01 07:43:36",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/veter/bookmarks",
         "detail": {
@@ -2096,15 +2057,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:31:14",
-          "ok": true,
+          "ts": "2027-01-01 07:43:34",
+          "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 2,
-            "slugs": [
-              "ni-tian-xie-shen",
-              "wo-meizou-suiji-yige-xinziye"
-            ]
+            "count": 0,
+            "slugs": []
           }
         },
         "open_profile_menu": {
@@ -2213,7 +2171,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:31:36",
+          "ts": "2027-01-01 07:43:45",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -2235,28 +2193,27 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:31:31",
+          "ts": "2027-01-01 07:43:38",
           "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
             "reason": "no_autoscroll_bookmark",
-            "slugs": [
-              "wo-meizou-suiji-yige-xinziye",
-              "ni-tian-xie-shen"
-            ],
+            "slugs": [],
             "dom": {
-              "title": "Читать Восставший против неба",
+              "title": "Мои закладки - Senkuro",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
                 "Экосистема",
-                "Читать",
-                "Добавить в список",
-                "Поделиться",
-                "Нашёл ошибку",
-                "16+",
-                "ещё 31",
-                "Оценить",
+                "Выбрать",
+                "Все 0",
+                "Читаю 0",
+                "В планах 0",
+                "Прочитано 0",
+                "Любимое 0",
+                "Отложено 0",
+                "Брошено 0",
+                "Сортировка",
                 "copy"
               ],
               "header": [
@@ -2322,23 +2279,9 @@
                   "y": 7,
                   "w": 42,
                   "h": 42
-                },
-                {
-                  "t": "more info",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
-                },
-                {
-                  "t": "Оценить",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
             }
           }
         },
@@ -2493,28 +2436,27 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:31:31",
+        "ts": "2027-01-01 07:43:38",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+        "url": "https://senkuro.com/users/sunni/bookmarks",
         "detail": {
           "reason": "no_autoscroll_bookmark",
-          "slugs": [
-            "wo-meizou-suiji-yige-xinziye",
-            "ni-tian-xie-shen"
-          ],
+          "slugs": [],
           "dom": {
-            "title": "Читать Восставший против неба",
+            "title": "Мои закладки - Senkuro",
             "buttons": [
               "Смена сайта",
               "Поиск",
               "Экосистема",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "Нашёл ошибку",
-              "16+",
-              "ещё 31",
-              "Оценить",
+              "Выбрать",
+              "Все 0",
+              "Читаю 0",
+              "В планах 0",
+              "Прочитано 0",
+              "Любимое 0",
+              "Отложено 0",
+              "Брошено 0",
+              "Сортировка",
               "copy"
             ],
             "header": [
@@ -2580,23 +2522,9 @@
                 "y": 7,
                 "w": 42,
                 "h": 42
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
           }
         }
       },
@@ -2615,7 +2543,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:42:30",
+          "ts": "2027-01-01 07:44:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2647,7 +2575,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:41:52",
+          "ts": "2027-01-01 07:43:36",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2725,7 +2653,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:42:30",
+          "ts": "2027-01-01 07:44:19",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2735,7 +2663,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:42:29",
+          "ts": "2027-01-01 07:44:18",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2746,7 +2674,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:41:54",
+          "ts": "2027-01-01 07:43:42",
           "ok": false,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -2839,7 +2767,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:42:06",
+          "ts": "2027-01-01 07:43:57",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2979,7 +2907,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:41:54",
+        "ts": "2027-01-01 07:43:42",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/forge99/bookmarks",
         "detail": {
@@ -3086,7 +3014,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:42:29",
+          "ts": "2027-01-01 07:44:19",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3118,7 +3046,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:41:52",
+          "ts": "2027-01-01 07:43:37",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -3196,7 +3124,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:42:28",
+          "ts": "2027-01-01 07:44:18",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3206,7 +3134,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:42:27",
+          "ts": "2027-01-01 07:44:18",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3217,7 +3145,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:41:55",
+          "ts": "2027-01-01 07:43:41",
           "ok": false,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -3310,7 +3238,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:42:06",
+          "ts": "2027-01-01 07:43:56",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3459,7 +3387,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:41:55",
+        "ts": "2027-01-01 07:43:41",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/macler/bookmarks",
         "detail": {
@@ -3598,15 +3526,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:31:18",
-          "ok": true,
+          "ts": "2027-01-01 07:43:40",
+          "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 2,
-            "slugs": [
-              "martial-god-asura",
-              "spare-me-great-lord"
-            ]
+            "count": 0,
+            "slugs": []
           }
         },
         "open_profile_menu": {
@@ -3715,7 +3640,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:31:41",
+          "ts": "2027-01-01 07:43:50",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -3737,28 +3662,27 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:31:37",
+          "ts": "2027-01-01 07:43:45",
           "ok": false,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/users/natervibe/bookmarks",
           "detail": {
             "reason": "no_autoscroll_bookmark",
-            "slugs": [
-              "spare-me-great-lord",
-              "martial-god-asura"
-            ],
+            "slugs": [],
             "dom": {
-              "title": "Читать Воинственный Бог Асура",
+              "title": "Мои закладки - Senkuro",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
                 "Экосистема",
-                "Читать",
-                "Добавить в список",
-                "Поделиться",
-                "Нашёл ошибку",
-                "16+",
-                "ещё 26",
-                "Оценить",
+                "Выбрать",
+                "Все 0",
+                "Читаю 0",
+                "В планах 0",
+                "Прочитано 0",
+                "Любимое 0",
+                "Отложено 0",
+                "Брошено 0",
+                "Сортировка",
                 "copy"
               ],
               "header": [
@@ -3824,23 +3748,9 @@
                   "y": 7,
                   "w": 42,
                   "h": 42
-                },
-                {
-                  "t": "more info",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
-                },
-                {
-                  "t": "Оценить",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
             }
           }
         },
@@ -3986,28 +3896,27 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:31:37",
+        "ts": "2027-01-01 07:43:45",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura",
+        "url": "https://senkuro.com/users/natervibe/bookmarks",
         "detail": {
           "reason": "no_autoscroll_bookmark",
-          "slugs": [
-            "spare-me-great-lord",
-            "martial-god-asura"
-          ],
+          "slugs": [],
           "dom": {
-            "title": "Читать Воинственный Бог Асура",
+            "title": "Мои закладки - Senkuro",
             "buttons": [
               "Смена сайта",
               "Поиск",
               "Экосистема",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "Нашёл ошибку",
-              "16+",
-              "ещё 26",
-              "Оценить",
+              "Выбрать",
+              "Все 0",
+              "Читаю 0",
+              "В планах 0",
+              "Прочитано 0",
+              "Любимое 0",
+              "Отложено 0",
+              "Брошено 0",
+              "Сортировка",
               "copy"
             ],
             "header": [
@@ -4073,23 +3982,9 @@
                 "y": 7,
                 "w": 42,
                 "h": 42
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
           }
         }
       },
