@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 17:08:20",
+  "updated_at": "2027-01-01 17:27:18",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -158,9 +158,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:06:18",
+          "ts": "2027-01-01 17:27:18",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -179,13 +179,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:05:38",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "ts": "2027-01-01 17:27:16",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -339,96 +339,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 13:45:15",
+        "ts": "2027-01-01 17:27:16",
         "step": "farm_drop",
-        "url": "https://senkuro.com/users/longer/bookmarks",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
         "detail": {
-          "reason": "no_autoscroll_bookmark",
-          "slugs": [],
-          "dom": {
-            "title": "Мои закладки - Senkuro",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Выбрать",
-              "Все 0",
-              "Читаю 0",
-              "В планах 0",
-              "Прочитано 0",
-              "Любимое 0",
-              "Отложено 0",
-              "Брошено 0",
-              "Сортировка",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 131,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 248,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 582,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 679,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 788,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1221,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1261,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1301,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1349,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
-          }
+          "title": "quanzhi-fashi",
+          "chapters": 15,
+          "drop_clicked": false,
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1593,9 +1511,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:06:17",
+          "ts": "2027-01-01 17:27:17",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1614,13 +1532,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:05:37",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
+          "ts": "2027-01-01 17:27:14",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1774,96 +1692,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 13:45:16",
+        "ts": "2027-01-01 17:27:14",
         "step": "farm_drop",
-        "url": "https://senkuro.com/users/sunni/bookmarks",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
         "detail": {
-          "reason": "no_autoscroll_bookmark",
-          "slugs": [],
-          "dom": {
-            "title": "Мои закладки - Senkuro",
-            "buttons": [
-              "Смена сайта",
-              "Поиск",
-              "Экосистема",
-              "Выбрать",
-              "Все 0",
-              "Читаю 0",
-              "В планах 0",
-              "Прочитано 0",
-              "Любимое 0",
-              "Отложено 0",
-              "Брошено 0",
-              "Сортировка",
-              "copy"
-            ],
-            "header": [
-              {
-                "t": "nav-logo__link",
-                "x": 163,
-                "y": 16,
-                "w": 117,
-                "h": 24
-              },
-              {
-                "t": "Смена сайта",
-                "x": 280,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Поиск",
-                "x": 614,
-                "y": 10,
-                "w": 85,
-                "h": 36
-              },
-              {
-                "t": "Каталог",
-                "x": 711,
-                "y": 10,
-                "w": 97,
-                "h": 36
-              },
-              {
-                "t": "Экосистема",
-                "x": 820,
-                "y": 10,
-                "w": 150,
-                "h": 36
-              },
-              {
-                "t": "Закладки",
-                "x": 1253,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Уведомление",
-                "x": 1293,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "Сообщения",
-                "x": 1333,
-                "y": 10,
-                "w": 36,
-                "h": 36
-              },
-              {
-                "t": "nav-avatar",
-                "x": 1381,
-                "y": 7,
-                "w": 42,
-                "h": 42
-              }
-            ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
-          }
+          "title": "quanzhi-fashi",
+          "chapters": 15,
+          "drop_clicked": false,
+          "drops_today": 1
         }
       },
       "meta": {
