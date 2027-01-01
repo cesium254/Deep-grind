@@ -4308,3 +4308,14 @@ Call log:
 [2027-01-01 08:02:33] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 08:02:34] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
 [2027-01-01 08:02:34] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 08:03:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2027-01-01 08:03:20] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:03:20] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:03:21] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:03:22] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 08:03:25] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:03:25] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:03:26] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 08:03:27] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:03:27] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 08:03:27] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
