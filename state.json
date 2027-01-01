@@ -364,7 +364,7 @@
     "acc_2": {
       "slug": "sadly",
       "level": 1,
-      "coins": 5000,
+      "coins": 5062,
       "cards": {
         "R": 0,
         "S": 0,
@@ -372,10 +372,10 @@
         "B": 0,
         "C": 1,
         "D": 2,
-        "F": 1
+        "F": 2
       },
-      "last_drop_ts": 1798806365.2769697,
-      "drops_today": 1,
+      "last_drop_ts": 1798819933.235342,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
@@ -384,11 +384,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798818479.366163,
+      "last_active_ts": 1798819934.8376498,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798817341.4620094,
-      "next_retry_ts": 1798819078.4385426,
+      "last_sync_ts": 1798819934.8376489,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
@@ -411,12 +411,12 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
         "god-of-martial-arts",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
-        "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien"
+        "wo-meizou-suiji-yige-xinziye"
       ]
     },
     "acc_6": {
