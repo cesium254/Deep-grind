@@ -4699,3 +4699,11 @@
 [2027-01-01 09:50:19] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
 [2027-01-01 09:50:20] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
 [2027-01-01 09:50:20] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 09:50:27] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:50:28] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:50:28] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:50:29] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:50:39] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 09:50:42] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 09:50:42] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 09:50:42] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
