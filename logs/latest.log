@@ -4190,3 +4190,28 @@
 [2027-01-01 09:24:47] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
 [2027-01-01 09:24:48] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 09:24:48] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 09:25:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2027-01-01 09:25:35] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:25:35] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:25:36] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:25:39] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:25:41] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:25:41] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:25:42] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:25:43] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:25:43] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:25:44] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:25:44] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:25:47] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:25:52] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 09:25:52] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 09:25:52] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 09:25:52] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 09:25:52] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 09:25:52] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 09:25:56] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 09:25:56] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 09:26:01] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:26:01] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:26:02] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 09:26:06] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
