@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:05:07",
+  "updated_at": "2027-01-01 07:07:13",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -160,9 +160,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:06:31",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -182,23 +182,23 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:56",
+          "ts": "2027-01-01 07:06:25",
           "ok": false,
-          "url": "https://senkuro.com/manga/dragon-prince-yuan",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "i-have-a-dragon-in-my-body",
-              "dragon-prince-yuan",
               "martial-god-asura",
               "trong-sinh-do-thi-tu-tien",
               "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
-              "kaiju-yizuo-shan"
+              "kaiju-yizuo-shan",
+              "wo-meizou-suiji-yige-xinziye",
+              "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Юань Чжоу",
+              "title": "Читать Перерождение бессмертного горожанина-культиватора",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -208,7 +208,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "16+",
-                "ещё 13",
+                "ещё 17",
                 "Оценить",
                 "copy"
               ],
@@ -289,16 +289,9 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
-                },
-                {
-                  "t": "Все герои",
-                  "x": 1296,
-                  "y": 752,
-                  "w": 95,
-                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Dragon Prince Yuan EN: Yuan Zun EN: Venerable Yuan EN: Master of the Origin Ещё Ссылки Официальный сайт Shikimori MyAnime"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
             }
           }
         },
@@ -453,23 +446,23 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:56",
+        "ts": "2027-01-01 07:06:25",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/dragon-prince-yuan",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "i-have-a-dragon-in-my-body",
-            "dragon-prince-yuan",
             "martial-god-asura",
             "trong-sinh-do-thi-tu-tien",
             "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
-            "kaiju-yizuo-shan"
+            "kaiju-yizuo-shan",
+            "wo-meizou-suiji-yige-xinziye",
+            "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Юань Чжоу",
+            "title": "Читать Перерождение бессмертного горожанина-культиватора",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -479,7 +472,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "16+",
-              "ещё 13",
+              "ещё 17",
               "Оценить",
               "copy"
             ],
@@ -560,16 +553,9 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1296,
-                "y": 752,
-                "w": 95,
-                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Dragon Prince Yuan EN: Yuan Zun EN: Venerable Yuan EN: Master of the Origin Ещё Ссылки Официальный сайт Shikimori MyAnime"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
           }
         }
       },
@@ -588,14 +574,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:05:07",
+          "ts": "2027-01-01 07:07:11",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 4942,
+            "coins": 4979,
             "cards_total": 5,
             "cards": {
               "R": 0,
@@ -620,16 +606,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:49",
+          "ts": "2027-01-01 07:06:55",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
-              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye"
             ]
@@ -705,7 +689,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:06",
+          "ts": "2027-01-01 07:07:10",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -715,26 +699,23 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:05",
+          "ts": "2027-01-01 07:07:09",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:58",
+          "ts": "2027-01-01 07:06:25",
           "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "martial-god-asura",
-              "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
@@ -743,7 +724,7 @@
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Бог боевых искусств",
+              "title": "Читать Маг на полную ставку",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -752,8 +733,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 27",
+                "0+",
+                "ещё 16",
                 "Оценить",
                 "copy"
               ],
@@ -834,24 +815,30 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1248,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:14",
+          "ts": "2027-01-01 07:06:41",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -991,14 +978,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:58",
+        "ts": "2027-01-01 07:06:25",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "martial-god-asura",
-            "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
@@ -1007,7 +992,7 @@
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Бог боевых искусств",
+            "title": "Читать Маг на полную ставку",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -1016,8 +1001,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 27",
+              "0+",
+              "ещё 16",
               "Оценить",
               "copy"
             ],
@@ -1098,9 +1083,16 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1248,
+                "y": 752,
+                "w": 95,
+                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
           }
         }
       },
@@ -1108,7 +1100,7 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
-        "coins": 4942,
+        "coins": 4979,
         "cards_total": 5,
         "drops_today": 0,
         "quests_checked_date": "2027-01-01",
@@ -1272,9 +1264,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:06:29",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1294,14 +1286,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:57",
+          "ts": "2027-01-01 07:06:23",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "god-of-martial-arts",
-              "spare-me-great-lord",
               "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
               "kaiju-yizuo-shan",
@@ -1310,7 +1300,7 @@
               "martial-god-asura"
             ],
             "dom": {
-              "title": "Читать Пощади меня, Великий господин!",
+              "title": "Читать У меня каждую неделю новая профессия",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -1319,8 +1309,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "12+",
-                "ещё 22",
+                "16+",
+                "ещё 6",
                 "Оценить",
                 "copy"
               ],
@@ -1403,7 +1393,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
             }
           }
         },
@@ -1549,14 +1539,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:57",
+        "ts": "2027-01-01 07:06:23",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "god-of-martial-arts",
-            "spare-me-great-lord",
             "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
             "kaiju-yizuo-shan",
@@ -1565,7 +1553,7 @@
             "martial-god-asura"
           ],
           "dom": {
-            "title": "Читать Пощади меня, Великий господин!",
+            "title": "Читать У меня каждую неделю новая профессия",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -1574,8 +1562,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "12+",
-              "ещё 22",
+              "16+",
+              "ещё 6",
               "Оценить",
               "copy"
             ],
@@ -1658,7 +1646,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
           }
         }
       },
@@ -1677,14 +1665,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:07:12",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 4962,
+            "coins": 4999,
             "cards_total": 6,
             "cards": {
               "R": 0,
@@ -1709,17 +1697,15 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:47",
+          "ts": "2027-01-01 07:06:56",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 5,
+            "count": 3,
             "slugs": [
               "god-of-martial-arts",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
-              "spare-me-great-lord",
-              "wo-meizou-suiji-yige-xinziye"
+              "spare-me-great-lord"
             ]
           }
         },
@@ -1793,7 +1779,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:07:11",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1803,26 +1789,23 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:02",
+          "ts": "2027-01-01 07:07:10",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:58",
+          "ts": "2027-01-01 07:06:27",
           "ok": false,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "trong-sinh-do-thi-tu-tien",
-              "martial-god-asura",
               "wo-meizou-suiji-yige-xinziye",
               "quanzhi-fashi",
               "ni-tian-xie-shen",
@@ -1830,7 +1813,7 @@
               "spare-me-great-lord"
             ],
             "dom": {
-              "title": "Читать Воинственный Бог Асура",
+              "title": "Читать Маг на полную ставку",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -1839,8 +1822,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 26",
+                "0+",
+                "ещё 16",
                 "Оценить",
                 "copy"
               ],
@@ -1921,24 +1904,30 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1150,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:15",
+          "ts": "2027-01-01 07:06:41",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -2078,14 +2067,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:58",
+        "ts": "2027-01-01 07:06:27",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/martial-god-asura",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "trong-sinh-do-thi-tu-tien",
-            "martial-god-asura",
             "wo-meizou-suiji-yige-xinziye",
             "quanzhi-fashi",
             "ni-tian-xie-shen",
@@ -2093,7 +2080,7 @@
             "spare-me-great-lord"
           ],
           "dom": {
-            "title": "Читать Воинственный Бог Асура",
+            "title": "Читать Маг на полную ставку",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -2102,8 +2089,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 26",
+              "0+",
+              "ещё 16",
               "Оценить",
               "copy"
             ],
@@ -2184,9 +2171,16 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1150,
+                "y": 752,
+                "w": 95,
+                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Martial God Asura EN: MGA ZH: 修羅武神 ZH: 修罗武神 Ещё Ссылки MangaUpdates Воинственный Бог Асура 2020 Маньхуа 16+ Экшен Комедия"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
           }
         }
       },
@@ -2194,7 +2188,7 @@
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 4962,
+        "coins": 4999,
         "cards_total": 6,
         "drops_today": 0,
         "quests_checked_date": "2027-01-01",
@@ -2358,9 +2352,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:05",
+          "ts": "2027-01-01 07:06:28",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2380,14 +2374,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:56",
+          "ts": "2027-01-01 07:06:23",
           "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "martial-god-asura",
-              "trong-sinh-do-thi-tu-tien",
               "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
@@ -2396,7 +2388,7 @@
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Перерождение бессмертного горожанина-культиватора",
+              "title": "Читать Пощади меня, Великий господин!",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -2405,8 +2397,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 17",
+                "12+",
+                "ещё 22",
                 "Оценить",
                 "copy"
               ],
@@ -2489,7 +2481,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
             }
           }
         },
@@ -2644,14 +2636,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:56",
+        "ts": "2027-01-01 07:06:23",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+        "url": "https://senkuro.com/manga/spare-me-great-lord",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "martial-god-asura",
-            "trong-sinh-do-thi-tu-tien",
             "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
@@ -2660,7 +2650,7 @@
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Перерождение бессмертного горожанина-культиватора",
+            "title": "Читать Пощади меня, Великий господин!",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -2669,8 +2659,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 17",
+              "12+",
+              "ещё 22",
               "Оценить",
               "copy"
             ],
@@ -2753,7 +2743,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
           }
         }
       },
@@ -2772,14 +2762,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:05:05",
+          "ts": "2027-01-01 07:07:10",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 5007,
+            "coins": 5044,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -2804,17 +2794,15 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:48",
+          "ts": "2027-01-01 07:06:55",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
-              "god-of-martial-arts",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
-              "spare-me-great-lord",
               "wo-meizou-suiji-yige-xinziye"
             ]
           }
@@ -2889,7 +2877,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:07:10",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2899,26 +2887,23 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:03",
+          "ts": "2027-01-01 07:07:09",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:58",
+          "ts": "2027-01-01 07:06:25",
           "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "martial-god-asura",
-              "trong-sinh-do-thi-tu-tien",
               "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
@@ -2927,7 +2912,7 @@
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Перерождение бессмертного горожанина-культиватора",
+              "title": "Читать Пощади меня, Великий господин!",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -2936,8 +2921,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 17",
+                "12+",
+                "ещё 22",
                 "Оценить",
                 "copy"
               ],
@@ -3020,22 +3005,21 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:13",
+          "ts": "2027-01-01 07:06:39",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -3166,14 +3150,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:58",
+        "ts": "2027-01-01 07:06:25",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+        "url": "https://senkuro.com/manga/spare-me-great-lord",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "martial-god-asura",
-            "trong-sinh-do-thi-tu-tien",
             "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
@@ -3182,7 +3164,7 @@
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Перерождение бессмертного горожанина-культиватора",
+            "title": "Читать Пощади меня, Великий господин!",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3191,8 +3173,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 17",
+              "12+",
+              "ещё 22",
               "Оценить",
               "copy"
             ],
@@ -3275,7 +3257,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
           }
         }
       },
@@ -3283,7 +3265,7 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 5007,
+        "coins": 5044,
         "cards_total": 3,
         "drops_today": 0,
         "quests_checked_date": "2027-01-01",
@@ -3294,14 +3276,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:05:05",
+          "ts": "2027-01-01 07:07:13",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 4974,
+            "coins": 5011,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -3326,16 +3308,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:50",
+          "ts": "2027-01-01 07:06:57",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
-              "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
               "wo-meizou-suiji-yige-xinziye"
             ]
@@ -3411,7 +3391,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 07:07:13",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3421,26 +3401,23 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:02",
+          "ts": "2027-01-01 07:07:12",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:59",
+          "ts": "2027-01-01 07:06:28",
           "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/quanzhi-fashi",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "martial-god-asura",
-              "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
@@ -3449,7 +3426,7 @@
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Бог боевых искусств",
+              "title": "Читать Маг на полную ставку",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -3458,8 +3435,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 27",
+                "0+",
+                "ещё 16",
                 "Оценить",
                 "copy"
               ],
@@ -3540,24 +3517,30 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
+                },
+                {
+                  "t": "Все герои",
+                  "x": 1150,
+                  "y": 752,
+                  "w": 95,
+                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:15",
+          "ts": "2027-01-01 07:06:42",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -3697,14 +3680,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:59",
+        "ts": "2027-01-01 07:06:28",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts",
+        "url": "https://senkuro.com/manga/quanzhi-fashi",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "martial-god-asura",
-            "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
@@ -3713,7 +3694,7 @@
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Бог боевых искусств",
+            "title": "Читать Маг на полную ставку",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3722,8 +3703,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 27",
+              "0+",
+              "ещё 16",
               "Оценить",
               "copy"
             ],
@@ -3804,9 +3785,16 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
+              },
+              {
+                "t": "Все герои",
+                "x": 1150,
+                "y": 752,
+                "w": 95,
+                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
           }
         }
       },
@@ -3814,7 +3802,7 @@
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 4974,
+        "coins": 5011,
         "cards_total": 3,
         "drops_today": 0,
         "quests_checked_date": "2027-01-01",
@@ -3978,9 +3966,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:05:02",
+          "ts": "2027-01-01 07:06:34",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -4000,14 +3988,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:03:57",
+          "ts": "2027-01-01 07:06:28",
           "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "god-of-martial-arts",
-              "trong-sinh-do-thi-tu-tien",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -4016,7 +4002,7 @@
               "martial-god-asura"
             ],
             "dom": {
-              "title": "Читать Перерождение бессмертного горожанина-культиватора",
+              "title": "Читать Восставший против неба",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -4026,7 +4012,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "16+",
-                "ещё 17",
+                "ещё 31",
                 "Оценить",
                 "copy"
               ],
@@ -4109,7 +4095,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
             }
           }
         },
@@ -4255,14 +4241,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:03:57",
+        "ts": "2027-01-01 07:06:28",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "god-of-martial-arts",
-            "trong-sinh-do-thi-tu-tien",
             "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "quanzhi-fashi",
@@ -4271,7 +4255,7 @@
             "martial-god-asura"
           ],
           "dom": {
-            "title": "Читать Перерождение бессмертного горожанина-культиватора",
+            "title": "Читать Восставший против неба",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -4281,7 +4265,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "16+",
-              "ещё 17",
+              "ещё 31",
               "Оценить",
               "copy"
             ],
@@ -4364,7 +4348,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
           }
         }
       },

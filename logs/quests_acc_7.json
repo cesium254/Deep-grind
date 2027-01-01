@@ -1,10 +1,11 @@
 {
   "date": "2027-01-01",
   "slug": "macler",
+  "verified_after_run": true,
   "daily": [
     {
       "title": "Завершить 3 задания",
-      "done": 0,
+      "done": 2,
       "target": 3,
       "completed": false,
       "action": "passive_or_other"
@@ -24,13 +25,6 @@
       "action": "rate_titles"
     },
     {
-      "title": "Поделиться 3 тайтлами",
-      "done": 0,
-      "target": 3,
-      "completed": false,
-      "action": "share_titles"
-    },
-    {
       "title": "Объединить карты",
       "done": 0,
       "target": 1,
@@ -43,12 +37,19 @@
       "target": 1,
       "completed": false,
       "action": "passive_or_other"
+    },
+    {
+      "title": "Поделиться 3 тайтлами",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "share_titles"
     }
   ],
   "weekly": [
     {
       "title": "Посещать сайт неделю",
-      "done": 4,
+      "done": 5,
       "target": 7,
       "completed": false,
       "action": "passive_or_other"
@@ -99,7 +100,7 @@
   "monthly": [
     {
       "title": "Посещать сайт 25 дней",
-      "done": 0,
+      "done": 1,
       "target": 25,
       "completed": false,
       "action": "passive_or_other"
@@ -134,13 +135,19 @@
     }
   ],
   "plan_today": {
-    "share_titles": 3,
+    "share_titles": 0,
     "rate_titles": 3,
     "like_comments": 0,
     "contest_votes": 0,
     "subscribe_team": 0,
     "forge_split": 0,
     "add_bookmark": 1
+  },
+  "quest_actions_today": {
+    "date": "2027-01-01",
+    "rate_titles": 3,
+    "share_titles": 3,
+    "add_bookmark": 2
   },
   "ignored_quests": [
     "Объединить карты",
@@ -149,7 +156,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "raw_quests_text": "Задания\nЛичные\nГильдийские\nЕжедневные\nСбросятся через 18:55:45\nПосетить сайт\n0\nиз\n1\nНаграда:\n11\n22\nЗавершить 3 задания\n0\nиз\n3\nНаграда:\n23\n33\nПрочитать 15 глав манги\n0\nиз\n15\nНаграда:\n19\n37\nОценить 3 тайтла\n0\nиз\n3\nНаграда:\n6\n14\nПоделиться 3 тайтлами\n0\nиз\n3\nНаграда:\n14\n27\nОбъединить карты\n0\nиз\n1\nНаграда:\n29\n25\nПереплавить карты\n0\nиз\n1\nНаграда:\n44\n34\nЕженедельные\nСбросятся через 2д. 18:55:45\nПосещать сайт неделю\n4\nиз\n7\nНаграда:\n109\n211\nПосмотреть 2 аниме\n0\nиз\n2\nНаграда:\n33\n48\nПодружиться с 4 пользователями\n0\nиз\n4\nНаграда:\n51\n109\nОбновить рамку\n0\nиз\n1\nНаграда:\n11\n24\nОбъединить карты 3 раза\n0\nиз\n3\nНаграда:\n75\n60\nПрочитать 92 главы манги\nВыполнено\nНаграда:\n73\n146\nДобавить 5 закладок\nВыполнено\nНаграда:\n29\n51\nЕжемесячные\nСбросятся через 30д. 18:55:45\nПосещать сайт 25 дней\n0\nиз\n25\nНаграда:\n497\n497\nОценить 67 тайтлов\n0\nиз\n67\nНаграда:\n34\n154\nДобавить 20 закладок\n0\nиз\n20\nНаграда:\n111\n144\nОбъединить карты 9 раз\n0\nиз\n9\nНаграда:\n280\n260\nПереплавить карты 12 раз\n0\nиз\n12\nНаграда:\n315\n303",
-  "updated_at": "2027-01-01 07:04:15",
+  "updated_at": "2027-01-01 07:07:12",
   "version": "3.11"
 }

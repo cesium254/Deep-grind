@@ -5,7 +5,7 @@
   "daily": [
     {
       "title": "Завершить 3 задания",
-      "done": 0,
+      "done": 2,
       "target": 3,
       "completed": false,
       "action": "passive_or_other"
@@ -25,13 +25,6 @@
       "action": "rate_titles"
     },
     {
-      "title": "Поделиться 3 тайтлами",
-      "done": 0,
-      "target": 3,
-      "completed": false,
-      "action": "share_titles"
-    },
-    {
       "title": "Объединить карты",
       "done": 0,
       "target": 1,
@@ -44,12 +37,19 @@
       "target": 1,
       "completed": false,
       "action": "passive_or_other"
+    },
+    {
+      "title": "Поделиться 3 тайтлами",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "share_titles"
     }
   ],
   "weekly": [
     {
       "title": "Посещать сайт неделю",
-      "done": 4,
+      "done": 5,
       "target": 7,
       "completed": false,
       "action": "passive_or_other"
@@ -100,7 +100,7 @@
   "monthly": [
     {
       "title": "Посещать сайт 25 дней",
-      "done": 0,
+      "done": 1,
       "target": 25,
       "completed": false,
       "action": "passive_or_other"
@@ -135,7 +135,7 @@
     }
   ],
   "plan_today": {
-    "share_titles": 3,
+    "share_titles": 0,
     "rate_titles": 3,
     "like_comments": 0,
     "contest_votes": 0,
@@ -147,7 +147,7 @@
     "date": "2027-01-01",
     "rate_titles": 3,
     "share_titles": 3,
-    "add_bookmark": 1
+    "add_bookmark": 2
   },
   "ignored_quests": [
     "Объединить карты",
@@ -156,6 +156,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-01 07:05:05",
+  "updated_at": "2027-01-01 07:07:09",
   "version": "3.11"
 }
