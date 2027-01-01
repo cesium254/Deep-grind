@@ -3117,3 +3117,4 @@ Call log:
 [2026-12-31 22:46:58] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2026-12-31 22:50:01] [INFO] === Deep Grind v3.11 session ended cleanly ===
 [2026-12-31 22:51:25] [INFO] === Deep Grind v3.11 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2027-01-01 03:02:14] [INFO] === Deep Grind v3.11 session ended cleanly ===
