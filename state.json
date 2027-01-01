@@ -42,7 +42,7 @@
       "last_active_ts": 1798806577.6419845,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.17",
-      "last_sync_ts": 1798806577.641983,
+      "last_sync_ts": 1798818535.6334589,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -66,42 +66,42 @@
       "forge_crafts_today": 0,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "god-of-martial-arts",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_5": {
       "slug": "sunni",
       "level": 1,
-      "coins": 4989,
+      "coins": 5051,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 2,
-        "D": 1,
-        "F": 2
+        "D": 2,
+        "F": 0
       },
-      "last_drop_ts": 1798805137.8987303,
-      "drops_today": 1,
+      "last_drop_ts": 1798818672.3893893,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2027-01-01",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798817237.2498932,
+      "last_active_ts": 1798818676.1626322,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798816099.9946845,
-      "next_retry_ts": 1798817836.671997,
+      "last_sync_ts": 1798818676.1626306,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
@@ -122,20 +122,20 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 0,
+      "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "god-of-martial-arts",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_4": {
       "slug": "longer",
       "level": 1,
-      "coins": 4989,
+      "coins": 5051,
       "cards": {
         "R": 0,
         "S": 0,
@@ -145,8 +145,8 @@
         "D": 1,
         "F": 2
       },
-      "last_drop_ts": 1798805138.299729,
-      "drops_today": 1,
+      "last_drop_ts": 1798818674.5563672,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
@@ -155,11 +155,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798817238.622214,
+      "last_active_ts": 1798818675.6575308,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798816100.3020697,
-      "next_retry_ts": 1798817838.0379612,
+      "last_sync_ts": 1798818675.657529,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
@@ -176,24 +176,24 @@
         "A": 0,
         "B": 0,
         "C": 1,
-        "D": 2,
+        "D": 3,
         "F": 0
       },
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "god-of-martial-arts",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_7": {
       "slug": "macler",
       "level": 1,
-      "coins": 5011,
+      "coins": 5073,
       "cards": {
         "R": 0,
         "S": 0,
@@ -216,7 +216,7 @@
       "last_active_ts": 1798807104.0421035,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.27",
-      "last_sync_ts": 1798807104.0421028,
+      "last_sync_ts": 1798818535.749572,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -240,17 +240,17 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_3": {
       "slug": "vortex",
       "level": 1,
-      "coins": 4979,
+      "coins": 5041,
       "cards": {
         "R": 0,
         "S": 0,
@@ -273,7 +273,7 @@
       "last_active_ts": 1798807100.7392426,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798807100.7392406,
+      "last_sync_ts": 1798818532.5604312,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -297,17 +297,17 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_1": {
       "slug": "veter",
       "level": 1,
-      "coins": 5093,
+      "coins": 5164,
       "cards": {
         "R": 0,
         "S": 0,
@@ -330,7 +330,7 @@
       "last_active_ts": 1798807107.515193,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798807107.5151923,
+      "last_sync_ts": 1798818533.0143092,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -354,11 +354,11 @@
       "forge_crafts_today": 2,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     },
     "acc_2": {
@@ -422,7 +422,7 @@
     "acc_6": {
       "slug": "forge99",
       "level": 1,
-      "coins": 5044,
+      "coins": 5106,
       "cards": {
         "R": 0,
         "S": 0,
@@ -445,7 +445,7 @@
       "last_active_ts": 1798807103.383688,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798807103.3836863,
+      "last_sync_ts": 1798818532.6503916,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -469,11 +469,11 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "quanzhi-fashi",
         "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
-        "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi"
+        "trong-sinh-do-thi-tu-tien"
       ]
     }
   },
