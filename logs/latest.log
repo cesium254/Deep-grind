@@ -3905,3 +3905,4 @@
 [2027-01-01 21:13:48] [INFO] [acc_5] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=4, drop_clicked=False, drops_today=2/5).
 [2027-01-01 21:13:50] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-01 22:25:11] [INFO] === Deep Grind v3.13 session ended cleanly ===
+[2027-01-01 22:26:37] [INFO] === Deep Grind v3.13 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
