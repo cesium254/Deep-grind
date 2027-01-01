@@ -3450,3 +3450,50 @@ Call log:
 [2027-01-01 07:16:46] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 07:16:46] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
 [2027-01-01 07:17:19] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2027-01-01 07:17:46] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 07:17:47] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 07:17:48] [INFO] [acc_2] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:17:48] [INFO] [acc_5] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:17:49] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 07:17:50] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 07:17:53] [INFO] [acc_8] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:17:55] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 07:17:55] [INFO] [acc_4] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:17:55] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 07:17:55] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 07:17:59] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:17:59] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 07:18:00] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:01] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:02] [INFO] [acc_4] Cleaned blacklisted bookmark from DB: spare-me-great-lord
+[2027-01-01 07:18:02] [WARN] [acc_4] No readable bookmark with native autoscroll found among 6 bookmarks.
+[2027-01-01 07:18:03] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:03] [INFO] [acc_5] Cleaned blacklisted bookmark from DB: quanzhi-fashi
+[2027-01-01 07:18:03] [INFO] [acc_2] Cleaned blacklisted bookmark from DB: kaiju-yizuo-shan
+[2027-01-01 07:18:07] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:08] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: quanzhi-fashi
+[2027-01-01 07:18:08] [INFO] [acc_2] Cleaned blacklisted bookmark from DB: ni-tian-xie-shen
+[2027-01-01 07:18:08] [WARN] [acc_2] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:18:09] [INFO] [acc_5] Cleaned blacklisted bookmark from DB: kaiju-yizuo-shan
+[2027-01-01 07:18:09] [WARN] [acc_5] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:18:11] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:18:11] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:18:12] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:18:12] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:18:13] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:18:13] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:18:13] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:14] [INFO] [acc_8] Cleaned blacklisted bookmark from DB: wo-meizou-suiji-yige-xinziye
+[2027-01-01 07:18:14] [WARN] [acc_8] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:18:14] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:16] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:18:16] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:18:17] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:18:23] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:18:24] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:18:24] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:18:27] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:18:38] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 07:18:39] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 07:18:39] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 07:18:41] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2

@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:16:46",
+  "updated_at": "2027-01-01 07:18:41",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -160,7 +160,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:06:31",
+          "ts": "2027-01-01 07:18:08",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -182,14 +182,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:25",
+          "ts": "2027-01-01 07:18:02",
           "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "martial-god-asura",
-              "trong-sinh-do-thi-tu-tien",
               "god-of-martial-arts",
               "spare-me-great-lord",
               "quanzhi-fashi",
@@ -198,7 +196,7 @@
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Перерождение бессмертного горожанина-культиватора",
+              "title": "Читать Пощади меня, Великий господин!",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -207,8 +205,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "16+",
-                "ещё 17",
+                "12+",
+                "ещё 22",
                 "Оценить",
                 "copy"
               ],
@@ -291,7 +289,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
             }
           }
         },
@@ -446,14 +444,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:25",
+        "ts": "2027-01-01 07:18:02",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien",
+        "url": "https://senkuro.com/manga/spare-me-great-lord",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "martial-god-asura",
-            "trong-sinh-do-thi-tu-tien",
             "god-of-martial-arts",
             "spare-me-great-lord",
             "quanzhi-fashi",
@@ -462,7 +458,7 @@
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Перерождение бессмертного горожанина-культиватора",
+            "title": "Читать Пощади меня, Великий господин!",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -471,8 +467,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "16+",
-              "ещё 17",
+              "12+",
+              "ещё 22",
               "Оценить",
               "copy"
             ],
@@ -555,7 +551,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Trong Sinh Do Thi Tu Tien EN: 重生之都市修仙 EN: Retry - Again to the Strongest Shinsen- EN: Rebirth: City Cultivation Ещё Ссылк"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
           }
         }
       },
@@ -574,7 +570,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:16:44",
+          "ts": "2027-01-01 07:18:39",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -606,7 +602,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:16:05",
+          "ts": "2027-01-01 07:17:51",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -684,7 +680,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:16:44",
+          "ts": "2027-01-01 07:18:38",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -694,7 +690,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:16:43",
+          "ts": "2027-01-01 07:18:37",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -705,7 +701,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:16:08",
+          "ts": "2027-01-01 07:17:55",
           "ok": false,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -798,7 +794,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:16:19",
+          "ts": "2027-01-01 07:18:11",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -947,7 +943,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:16:08",
+        "ts": "2027-01-01 07:17:55",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/vortex/bookmarks",
         "detail": {
@@ -1086,18 +1082,16 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:49",
+          "ts": "2027-01-01 07:17:51",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
               "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
-              "trong-sinh-do-thi-tu-tien",
-              "wo-meizou-suiji-yige-xinziye"
+              "trong-sinh-do-thi-tu-tien"
             ]
           }
         },
@@ -1207,7 +1201,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:06:29",
+          "ts": "2027-01-01 07:18:14",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1229,21 +1223,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:23",
+          "ts": "2027-01-01 07:18:08",
           "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "quanzhi-fashi",
-              "wo-meizou-suiji-yige-xinziye",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "trong-sinh-do-thi-tu-tien",
               "martial-god-asura"
             ],
             "dom": {
-              "title": "Читать У меня каждую неделю новая профессия",
+              "title": "Читать Восставший против неба",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -1253,7 +1245,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "16+",
-                "ещё 6",
+                "ещё 31",
                 "Оценить",
                 "copy"
               ],
@@ -1336,7 +1328,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
             }
           }
         },
@@ -1482,21 +1474,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:23",
+        "ts": "2027-01-01 07:18:08",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "quanzhi-fashi",
-            "wo-meizou-suiji-yige-xinziye",
             "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "trong-sinh-do-thi-tu-tien",
             "martial-god-asura"
           ],
           "dom": {
-            "title": "Читать У меня каждую неделю новая профессия",
+            "title": "Читать Восставший против неба",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -1506,7 +1496,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "16+",
-              "ещё 6",
+              "ещё 31",
               "Оценить",
               "copy"
             ],
@@ -1589,7 +1579,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 5 5 5 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
           }
         }
       },
@@ -1608,7 +1598,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:16:46",
+          "ts": "2027-01-01 07:18:39",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1640,7 +1630,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:16:06",
+          "ts": "2027-01-01 07:17:50",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1718,7 +1708,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:16:45",
+          "ts": "2027-01-01 07:18:38",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1728,7 +1718,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:16:44",
+          "ts": "2027-01-01 07:18:37",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1739,7 +1729,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:16:08",
+          "ts": "2027-01-01 07:17:55",
           "ok": false,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -1832,7 +1822,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:16:20",
+          "ts": "2027-01-01 07:18:12",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1981,7 +1971,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:16:08",
+        "ts": "2027-01-01 07:17:55",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/veter/bookmarks",
         "detail": {
@@ -2120,17 +2110,15 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:47",
+          "ts": "2027-01-01 07:17:52",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
-              "god-of-martial-arts",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
-              "spare-me-great-lord",
               "wo-meizou-suiji-yige-xinziye"
             ]
           }
@@ -2241,7 +2229,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:06:28",
+          "ts": "2027-01-01 07:18:15",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -2263,21 +2251,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:23",
+          "ts": "2027-01-01 07:18:10",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "god-of-martial-arts",
-              "spare-me-great-lord",
               "quanzhi-fashi",
               "kaiju-yizuo-shan",
               "wo-meizou-suiji-yige-xinziye",
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Пощади меня, Великий господин!",
+              "title": "Читать Величайший бандит в истории",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -2287,7 +2273,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "12+",
-                "ещё 22",
+                "ещё 17",
                 "Оценить",
                 "copy"
               ],
@@ -2370,7 +2356,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
             }
           }
         },
@@ -2525,21 +2511,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:23",
+        "ts": "2027-01-01 07:18:10",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "god-of-martial-arts",
-            "spare-me-great-lord",
             "quanzhi-fashi",
             "kaiju-yizuo-shan",
             "wo-meizou-suiji-yige-xinziye",
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Пощади меня, Великий господин!",
+            "title": "Читать Величайший бандит в истории",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -2549,7 +2533,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "12+",
-              "ещё 22",
+              "ещё 17",
               "Оценить",
               "copy"
             ],
@@ -2632,7 +2616,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
           }
         }
       },
@@ -2651,7 +2635,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:16:46",
+          "ts": "2027-01-01 07:18:38",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2683,7 +2667,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:16:06",
+          "ts": "2027-01-01 07:17:52",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2761,7 +2745,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:16:45",
+          "ts": "2027-01-01 07:18:38",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2771,7 +2755,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:16:44",
+          "ts": "2027-01-01 07:18:37",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2782,7 +2766,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:16:09",
+          "ts": "2027-01-01 07:17:56",
           "ok": false,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -2875,7 +2859,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:16:21",
+          "ts": "2027-01-01 07:18:13",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -3015,7 +2999,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:16:09",
+        "ts": "2027-01-01 07:17:56",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/forge99/bookmarks",
         "detail": {
@@ -3122,7 +3106,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:16:45",
+          "ts": "2027-01-01 07:18:41",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3154,7 +3138,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:16:08",
+          "ts": "2027-01-01 07:17:54",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -3232,7 +3216,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:16:44",
+          "ts": "2027-01-01 07:18:40",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3242,7 +3226,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:16:43",
+          "ts": "2027-01-01 07:18:39",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3253,7 +3237,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:16:10",
+          "ts": "2027-01-01 07:17:59",
           "ok": false,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -3346,7 +3330,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:16:21",
+          "ts": "2027-01-01 07:18:16",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3495,7 +3479,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:16:10",
+        "ts": "2027-01-01 07:17:59",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/macler/bookmarks",
         "detail": {
@@ -3634,15 +3618,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:04:46",
+          "ts": "2027-01-01 07:17:57",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 6,
+            "count": 4,
             "slugs": [
-              "kaiju-yizuo-shan",
               "martial-god-asura",
-              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
               "wo-meizou-suiji-yige-xinziye"
@@ -3755,7 +3737,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:06:34",
+          "ts": "2027-01-01 07:18:18",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -3777,21 +3759,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:28",
+          "ts": "2027-01-01 07:18:14",
           "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "kaiju-yizuo-shan",
-              "ni-tian-xie-shen",
               "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
               "spare-me-great-lord",
               "martial-god-asura"
             ],
             "dom": {
-              "title": "Читать Восставший против неба",
+              "title": "Читать У меня каждую неделю новая профессия",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -3801,7 +3781,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "16+",
-                "ещё 31",
+                "ещё 6",
                 "Оценить",
                 "copy"
               ],
@@ -3884,7 +3864,7 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
             }
           }
         },
@@ -4030,21 +4010,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:28",
+        "ts": "2027-01-01 07:18:14",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "kaiju-yizuo-shan",
-            "ni-tian-xie-shen",
             "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
             "spare-me-great-lord",
             "martial-god-asura"
           ],
           "dom": {
-            "title": "Читать Восставший против неба",
+            "title": "Читать У меня каждую неделю новая профессия",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -4054,7 +4032,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "16+",
-              "ещё 31",
+              "ещё 6",
               "Оценить",
               "copy"
             ],
@@ -4137,7 +4115,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Wo Meizou Suiji Yige Xinziye EN: I have a new profession every week EN: I Randomly Have A New Career Every Week EN: I Get"
           }
         }
       },
