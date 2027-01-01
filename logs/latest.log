@@ -3870,3 +3870,10 @@
 [2027-01-01 18:12:14] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5062 | Cards: 5 (S:0 A:0 B:0 C:1 D:2 F:2) | Shards: 3
 [2027-01-01 18:12:46] [INFO] === Deep Grind v3.13 session ended cleanly ===
 [2027-01-01 18:14:33] [INFO] === Deep Grind v3.13 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2027-01-01 18:18:41] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7', 'acc_8']
+[2027-01-01 18:18:41] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2027-01-01 18:18:43] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2027-01-01 18:18:56] [INFO] [acc_3] Opera VPN ready (EU #1) on :18084 -> IP 77.111.244.209
+[2027-01-01 18:19:15] [INFO] [acc_6] Opera VPN ready (EU #2) on :18087 -> IP 77.111.244.210
+[2027-01-01 18:19:48] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.126
+[2027-01-01 18:20:23] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.14
