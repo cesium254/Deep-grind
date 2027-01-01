@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 20:54:50",
+  "updated_at": "2027-01-01 21:13:51",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -158,9 +158,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 17:51:15",
+          "ts": "2027-01-01 21:13:39",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/23",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -179,13 +179,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 17:51:14",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/23",
+          "ts": "2027-01-01 21:13:37",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -339,14 +339,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 17:27:16",
+        "ts": "2027-01-01 21:13:37",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
         "detail": {
-          "title": "quanzhi-fashi",
-          "chapters": 15,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
@@ -357,7 +357,7 @@
         "cards_total": 4,
         "drops_today": 2,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.246.27",
         "session_ok": true
       }
     },
@@ -1511,11 +1511,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 17:51:15",
+          "ts": "2027-01-01 21:13:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770961990017/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
@@ -1532,13 +1532,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 17:51:12",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74592770509005185/pages/23",
+          "ts": "2027-01-01 21:13:48",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 0,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1692,25 +1692,25 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 17:27:14",
+        "ts": "2027-01-01 21:13:48",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176812199698852/pages/3",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
         "detail": {
-          "title": "quanzhi-fashi",
-          "chapters": 15,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 5051,
+        "coins": 5117,
         "cards_total": 4,
         "drops_today": 2,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.14",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
