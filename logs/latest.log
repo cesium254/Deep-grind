@@ -3062,3 +3062,30 @@
 [2027-01-01 11:36:03] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 11:36:05] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 11:36:37] [INFO] === Deep Grind v3.11 session ended cleanly ===
+[2027-01-01 11:37:59] [INFO] === Deep Grind v3.11 started (event=workflow_dispatch) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2027-01-01 11:38:00] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2027-01-01 11:38:00] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2027-01-01 11:38:01] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2027-01-01 11:38:25] [INFO] [acc_3] Opera VPN ready (AM #1) on :18084 -> IP 77.111.246.10
+[2027-01-01 11:38:49] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.126
+[2027-01-01 11:39:14] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.14
+[2027-01-01 11:39:35] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 11:39:35] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 11:39:35] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 11:39:35] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 11:39:41] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 11:39:41] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 11:39:41] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 11:39:42] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 11:39:44] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 11:39:44] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 11:39:44] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 11:39:45] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 11:39:53] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 11:39:53] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 11:39:53] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 11:39:53] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 11:39:54] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 11:39:54] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 11:39:55] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 11:39:55] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
