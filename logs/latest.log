@@ -3667,3 +3667,12 @@
 [2027-01-01 13:53:21] [INFO] [acc_5] Added MANHUA bookmark: spare-me-great-lord
 [2027-01-01 13:58:52] [INFO] === Deep Grind v3.13 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
 [2027-01-01 13:58:52] [INFO] Version upgrade 3.12 -> 3.13: reset bad_titles to 5 verified permanent titles & queued live reconciliation on all accounts.
+[2027-01-01 13:58:55] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7', 'acc_8']
+[2027-01-01 13:58:55] [INFO] Opera proxy binary=./opera-proxy (alexey_flags=True)
+[2027-01-01 13:58:56] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2027-01-01 13:58:57] [INFO] [acc_2] Opera VPN ready (NL-244) on :18083 -> IP 77.111.244.210
+[2027-01-01 13:59:07] [INFO] [acc_3] Opera VPN ready (EU #1) on :18084 -> IP 77.111.244.209
+[2027-01-01 13:59:31] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
+[2027-01-01 13:59:55] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.14
+[2027-01-01 14:00:20] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.24
+[2027-01-01 14:00:44] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.27
