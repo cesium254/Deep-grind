@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 17:51:16",
+  "updated_at": "2027-01-01 18:08:01",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -480,9 +480,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:38:19",
+          "ts": "2027-01-01 18:07:57",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -501,13 +501,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:38:18",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810287096228/pages/11",
+          "ts": "2027-01-01 18:07:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -661,21 +661,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 14:21:13",
+        "ts": "2027-01-01 18:07:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 15,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
-        "coins": 4979,
+        "coins": 5041,
         "cards_total": 6,
         "drops_today": 1,
         "quests_checked_date": "2027-01-01",
@@ -1152,11 +1152,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:38:27",
+          "ts": "2027-01-01 18:07:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/2",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 8
           }
@@ -1173,13 +1173,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:38:19",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810287096228/pages/11",
+          "ts": "2027-01-01 18:07:54",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1333,21 +1333,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 14:21:14",
+        "ts": "2027-01-01 18:07:54",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 15,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 5093,
+        "coins": 5164,
         "cards_total": 3,
         "drops_today": 1,
         "quests_checked_date": "2027-01-01",
@@ -1833,9 +1833,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:38:22",
+          "ts": "2027-01-01 18:07:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1854,13 +1854,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:38:22",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810287096228/pages/11",
+          "ts": "2027-01-01 18:07:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -2005,21 +2005,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 14:21:19",
+        "ts": "2027-01-01 18:07:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 15,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 5044,
+        "coins": 5106,
         "cards_total": 4,
         "drops_today": 1,
         "quests_checked_date": "2027-01-01",
@@ -2146,9 +2146,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:38:23",
+          "ts": "2027-01-01 18:08:00",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2167,13 +2167,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:38:22",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810287096228/pages/11",
+          "ts": "2027-01-01 18:07:58",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -2327,21 +2327,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 14:21:21",
+        "ts": "2027-01-01 18:07:58",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 15,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 5011,
+        "coins": 5073,
         "cards_total": 4,
         "drops_today": 1,
         "quests_checked_date": "2027-01-01",
@@ -2505,9 +2505,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:29:37",
+          "ts": "2027-01-01 18:08:01",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176806579331492/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2526,13 +2526,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:29:36",
-          "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176806008906148/pages/11",
+          "ts": "2027-01-01 18:07:58",
+          "ok": false,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 3,
-            "drop_clicked": true,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -2677,14 +2677,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 14:21:21",
+        "ts": "2027-01-01 18:07:58",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "trong-sinh-do-thi-tu-tien",
+          "chapters": 15,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
