@@ -1,19 +1,19 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 14:02:23",
+  "updated_at": "2027-01-01 14:06:19",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 14:01:27",
+          "ts": "2027-01-01 14:06:19",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
             "coins": 4989,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -21,7 +21,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 3,
             "shards": {
@@ -37,12 +37,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:16",
+          "ts": "2027-01-01 14:06:05",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -157,9 +158,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 13:45:21",
+          "ts": "2027-01-01 14:06:18",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -167,122 +168,38 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:02",
+          "ts": "2027-01-01 14:06:18",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 13:45:15",
-          "ok": false,
-          "url": "https://senkuro.com/users/longer/bookmarks",
+          "ts": "2027-01-01 14:05:38",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Мои закладки - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Выбрать",
-                "Все 0",
-                "Читаю 0",
-                "В планах 0",
-                "Прочитано 0",
-                "Любимое 0",
-                "Отложено 0",
-                "Брошено 0",
-                "Сортировка",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 131,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 248,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 582,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 679,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 788,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1221,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1261,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1301,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1349,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
-            }
+            "title": "spare-me-great-lord",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:12",
+          "ts": "2027-01-01 14:05:46",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -519,10 +436,10 @@
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
         "coins": 4989,
-        "cards_total": 3,
-        "drops_today": 0,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.244.209",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
@@ -2016,9 +1933,9 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 14:01:28",
+          "ts": "2027-01-01 14:06:18",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
@@ -2034,26 +1951,27 @@
               "D": 1,
               "F": 2
             },
-            "shards_total": 1,
+            "shards_total": 2,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 1,
+              "D": 2,
               "F": 0
             },
             "viewer_errs": []
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:17",
+          "ts": "2027-01-01 14:06:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -2168,9 +2086,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 13:45:22",
+          "ts": "2027-01-01 14:06:17",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2178,122 +2096,38 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:05:04",
+          "ts": "2027-01-01 14:06:17",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active_executed": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 13:45:16",
-          "ok": false,
-          "url": "https://senkuro.com/users/sunni/bookmarks",
+          "ts": "2027-01-01 14:05:37",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004805627928989/pages/7",
           "detail": {
-            "reason": "no_autoscroll_bookmark",
-            "slugs": [],
-            "dom": {
-              "title": "Мои закладки - Senkuro",
-              "buttons": [
-                "Смена сайта",
-                "Поиск",
-                "Экосистема",
-                "Выбрать",
-                "Все 0",
-                "Читаю 0",
-                "В планах 0",
-                "Прочитано 0",
-                "Любимое 0",
-                "Отложено 0",
-                "Брошено 0",
-                "Сортировка",
-                "copy"
-              ],
-              "header": [
-                {
-                  "t": "nav-logo__link",
-                  "x": 163,
-                  "y": 16,
-                  "w": 117,
-                  "h": 24
-                },
-                {
-                  "t": "Смена сайта",
-                  "x": 280,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Поиск",
-                  "x": 614,
-                  "y": 10,
-                  "w": 85,
-                  "h": 36
-                },
-                {
-                  "t": "Каталог",
-                  "x": 711,
-                  "y": 10,
-                  "w": 97,
-                  "h": 36
-                },
-                {
-                  "t": "Экосистема",
-                  "x": 820,
-                  "y": 10,
-                  "w": 150,
-                  "h": 36
-                },
-                {
-                  "t": "Закладки",
-                  "x": 1253,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Уведомление",
-                  "x": 1293,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "Сообщения",
-                  "x": 1333,
-                  "y": 10,
-                  "w": 36,
-                  "h": 36
-                },
-                {
-                  "t": "nav-avatar",
-                  "x": 1381,
-                  "y": 7,
-                  "w": 42,
-                  "h": 42
-                }
-              ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
-            }
+            "title": "spare-me-great-lord",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:04:14",
+          "ts": "2027-01-01 14:05:45",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
-              "share_titles",
               "rate_titles",
               "add_bookmark"
             ],
             "plan_today": {
-              "share_titles": 3,
+              "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
               "contest_votes": 0,
@@ -2531,9 +2365,9 @@
         "level": 1,
         "coins": 4989,
         "cards_total": 5,
-        "drops_today": 0,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.244.210",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },

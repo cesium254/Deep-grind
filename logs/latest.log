@@ -3741,3 +3741,19 @@
 [2027-01-01 14:02:23] [INFO] [acc_6] Added MANHUA bookmark: ni-tian-xie-shen
 [2027-01-01 14:02:23] [INFO] [acc_8] Added MANHUA bookmark: ni-tian-xie-shen
 [2027-01-01 14:02:23] [INFO] [acc_7] Added MANHUA bookmark: ni-tian-xie-shen
+[2027-01-01 14:05:37] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2027-01-01 14:05:37] [INFO] [acc_5] Farming cycle done (title=spare-me-great-lord, chapters=0, drop_clicked=True, drops_today=1/5).
+[2027-01-01 14:05:38] [INFO] [acc_4] Collected card drop (2-stage verified)!
+[2027-01-01 14:05:38] [INFO] [acc_4] Farming cycle done (title=spare-me-great-lord, chapters=0, drop_clicked=True, drops_today=1/4).
+[2027-01-01 14:05:45] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 14:05:45] [INFO] [acc_5] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter (1/1).
+[2027-01-01 14:05:46] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 14:05:46] [INFO] [acc_4] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter (1/1).
+[2027-01-01 14:05:53] [INFO] [acc_5] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 14:05:55] [INFO] [acc_4] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 14:05:56] [INFO] [acc_5] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-01 14:05:58] [INFO] [acc_4] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-01 14:06:03] [INFO] [acc_5] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-01 14:06:05] [INFO] [acc_4] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-01 14:06:18] [INFO] [acc_5] (sunni) Lv.1 | Coins: 4989 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 2
+[2027-01-01 14:06:19] [INFO] [acc_4] (longer) Lv.1 | Coins: 4989 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 3
