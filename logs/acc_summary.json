@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 09:30:51",
+  "updated_at": "2027-01-01 09:32:05",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -555,7 +555,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:30:09",
+          "ts": "2027-01-01 09:31:48",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -654,7 +654,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:30:12",
+          "ts": "2027-01-01 09:31:51",
           "ok": false,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -747,7 +747,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 09:30:23",
+          "ts": "2027-01-01 09:32:03",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -896,7 +896,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:30:12",
+        "ts": "2027-01-01 09:31:51",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/vortex/bookmarks",
         "detail": {
@@ -1035,7 +1035,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:20:55",
+          "ts": "2027-01-01 09:31:46",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1149,7 +1149,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 09:21:03",
+          "ts": "2027-01-01 09:31:54",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1171,7 +1171,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:20:59",
+          "ts": "2027-01-01 09:31:49",
           "ok": false,
           "url": "https://senkuro.com/users/sadly/bookmarks",
           "detail": {
@@ -1405,7 +1405,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:20:59",
+        "ts": "2027-01-01 09:31:49",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/sadly/bookmarks",
         "detail": {
@@ -1544,7 +1544,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:30:11",
+          "ts": "2027-01-01 09:31:46",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1643,7 +1643,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:30:15",
+          "ts": "2027-01-01 09:31:48",
           "ok": false,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -1736,7 +1736,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 09:30:27",
+          "ts": "2027-01-01 09:32:01",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1885,7 +1885,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:30:15",
+        "ts": "2027-01-01 09:31:48",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/veter/bookmarks",
         "detail": {
@@ -2024,7 +2024,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:20:57",
+          "ts": "2027-01-01 09:31:46",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2138,7 +2138,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 09:21:05",
+          "ts": "2027-01-01 09:31:53",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -2160,7 +2160,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:21:01",
+          "ts": "2027-01-01 09:31:49",
           "ok": false,
           "url": "https://senkuro.com/users/sunni/bookmarks",
           "detail": {
@@ -2403,7 +2403,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:21:01",
+        "ts": "2027-01-01 09:31:49",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/sunni/bookmarks",
         "detail": {
@@ -2542,7 +2542,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:30:11",
+          "ts": "2027-01-01 09:31:49",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2641,7 +2641,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:30:15",
+          "ts": "2027-01-01 09:31:52",
           "ok": false,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -2734,7 +2734,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 09:30:26",
+          "ts": "2027-01-01 09:32:04",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2874,7 +2874,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:30:15",
+        "ts": "2027-01-01 09:31:52",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/forge99/bookmarks",
         "detail": {
@@ -3013,7 +3013,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 09:30:12",
+          "ts": "2027-01-01 09:31:48",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -3112,7 +3112,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 09:30:15",
+          "ts": "2027-01-01 09:31:52",
           "ok": false,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -3205,7 +3205,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 09:30:27",
+          "ts": "2027-01-01 09:32:05",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3354,7 +3354,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 09:30:15",
+        "ts": "2027-01-01 09:31:52",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/macler/bookmarks",
         "detail": {
