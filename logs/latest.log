@@ -3895,3 +3895,5 @@
 [2027-01-01 18:24:20] [INFO] [acc_3] Forged 3xD upgrade via GraphQL (left=8).
 [2027-01-01 18:24:20] [INFO] [acc_1] (veter) Lv.1 | Coins: 5164 | Cards: 2 (S:0 A:0 B:2 C:0 D:0 F:0) | Shards: 1
 [2027-01-01 18:24:21] [INFO] [acc_3] (vortex) Lv.1 | Coins: 5041 | Cards: 3 (S:0 A:0 B:2 C:1 D:0 F:0)
+[2027-01-01 20:53:40] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
+[2027-01-01 20:54:08] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.27
