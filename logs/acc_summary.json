@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 18:12:14",
+  "updated_at": "2027-01-01 18:24:21",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -364,23 +364,23 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 17:48:52",
+          "ts": "2027-01-01 18:24:21",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
             "coins": 5041,
-            "cards_total": 6,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 2,
-              "C": 0,
-              "D": 2,
-              "F": 2
+              "C": 1,
+              "D": 0,
+              "F": 0
             },
             "shards_total": 0,
             "shards": {
@@ -480,13 +480,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:07:57",
+          "ts": "2027-01-01 18:24:20",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 2,
+            "used_today": 2,
+            "available": 8
           }
         },
         "quests_done": {
@@ -501,14 +501,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:07:53",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+          "ts": "2027-01-01 18:24:13",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -676,8 +676,8 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 1,
         "coins": 5041,
-        "cards_total": 6,
-        "drops_today": 1,
+        "cards_total": 3,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-01",
         "last_ip": "77.111.244.209",
         "session_ok": true
@@ -1036,21 +1036,21 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 17:48:52",
+          "ts": "2027-01-01 18:24:20",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
             "coins": 5164,
-            "cards_total": 3,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 1,
-              "C": 2,
+              "B": 2,
+              "C": 0,
               "D": 0,
               "F": 0
             },
@@ -1152,13 +1152,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:07:58",
+          "ts": "2027-01-01 18:24:19",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "forged": 0,
-            "used_today": 2,
-            "available": 8
+            "forged": 1,
+            "used_today": 3,
+            "available": 7
           }
         },
         "quests_done": {
@@ -1173,14 +1173,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:07:54",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+          "ts": "2027-01-01 18:24:14",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1348,8 +1348,8 @@
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
         "coins": 5164,
-        "cards_total": 3,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-01",
         "last_ip": "77.111.244.37",
         "session_ok": true
@@ -1717,15 +1717,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 17:48:52",
+          "ts": "2027-01-01 18:24:17",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
             "coins": 5106,
-            "cards_total": 4,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1733,7 +1733,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -1833,9 +1833,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:07:56",
+          "ts": "2027-01-01 18:24:16",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1854,14 +1854,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:07:53",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+          "ts": "2027-01-01 18:24:14",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2020,19 +2020,19 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
         "coins": 5106,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 5,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.24",
+        "last_ip": "77.111.244.210",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 17:48:55",
+          "ts": "2027-01-01 18:24:15",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -2048,14 +2048,14 @@
               "D": 2,
               "F": 0
             },
-            "shards_total": 2,
+            "shards_total": 3,
             "shards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 0,
-              "D": 2,
+              "D": 3,
               "F": 0
             },
             "viewer_errs": []
@@ -2146,9 +2146,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:08:00",
+          "ts": "2027-01-01 18:24:14",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2167,14 +2167,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:07:58",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+          "ts": "2027-01-01 18:24:13",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2343,24 +2343,24 @@
         "level": 1,
         "coins": 5073,
         "cards_total": 4,
-        "drops_today": 1,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.27",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 17:48:55",
+          "ts": "2027-01-01 18:24:15",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-            "level": 1,
-            "coins": 5432,
-            "cards_total": 3,
+            "level": 2,
+            "coins": 5494,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2368,7 +2368,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -2505,9 +2505,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:08:01",
+          "ts": "2027-01-01 18:24:14",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2526,14 +2526,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:07:58",
-          "ok": false,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+          "ts": "2027-01-01 18:24:13",
+          "ok": true,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 0,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2690,12 +2690,12 @@
       "meta": {
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-        "level": 1,
-        "coins": 5432,
-        "cards_total": 3,
-        "drops_today": 1,
+        "level": 2,
+        "coins": 5494,
+        "cards_total": 4,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.17",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     }
