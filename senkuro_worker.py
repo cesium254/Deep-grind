@@ -796,8 +796,19 @@ def _sync_profile_and_cards(page: Page, acc: dict, rec: dict):
                 shards[rank] += qty
             else:
                 counts[rank] += qty
-        rec["cards"] = counts
-        rec["shards"] = shards
+        prev_cards_total = sum(int(v) for v in (rec.get("cards") or {}).values())
+        prev_shards_total = sum(int(v) for v in (rec.get("shards") or {}).values())
+        if len(nodes) == 0 and (prev_cards_total > 0 or prev_shards_total > 0):
+            log(
+                f"[{acc_key}] fetchUserCards returned 0 nodes (site lag/outage); preserving existing inventory "
+                f"(cards={prev_cards_total}, shards={prev_shards_total}).",
+                "WARN",
+            )
+            counts = rec.get("cards") or counts
+            shards = rec.get("shards") or shards
+        else:
+            rec["cards"] = counts
+            rec["shards"] = shards
         shards_sum = sum(shards.values())
         shards_note = f" | Shards: {shards_sum}" if shards_sum else ""
         log(
@@ -855,29 +866,59 @@ def _check_title_valid(page: Page, slug: str, state: dict) -> bool:
         return False
 
 
+def _collect_manga_slugs_from_url(page: Page, url: str, limit: int = 60) -> list[str]:
+    """Loads a Senkuro page, dismisses overlays, waits for Nuxt manga links to hydrate, and returns unique slugs."""
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=30_000)
+        try:
+            page.wait_for_selector("a[href*='/manga/']", timeout=12_000)
+        except Exception:
+            pass
+        try:
+            page.keyboard.press("Escape")
+        except Exception:
+            pass
+        _human_pause(1.0, 1.8)
+        raw_links = page.eval_on_selector_all(
+            "a[href*='/manga/']",
+            f"els => [...new Set(els.map(e => e.getAttribute('href')))].slice(0, {limit})",
+        )
+        return [s for s in (_normalize_manga_slug(h) for h in raw_links) if s]
+    except Exception:
+        return []
+
+
+def _fetch_bookmark_slugs(page: Page, rec: dict) -> list[str]:
+    """Tries /users/<slug>/bookmarks, then /bookmarks, updating rec['cached_bookmarks'] on success."""
+    slug = rec.get("slug") or ""
+    urls_to_try = []
+    if slug:
+        urls_to_try.append(f"{BASE_URL}/users/{slug}/bookmarks")
+    urls_to_try.append(f"{BASE_URL}/bookmarks")
+    for u in urls_to_try:
+        found = _collect_manga_slugs_from_url(page, u, limit=80)
+        if found:
+            rec["cached_bookmarks"] = found[:40]
+            return found
+    return list(rec.get("cached_bookmarks") or [])
+
+
 def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, min_count: int = 5, add_new_count: int = 0):
     slug = rec.get("slug")
     if not slug:
         return
     try:
-        page.goto(f"{BASE_URL}/users/{slug}/bookmarks", wait_until="domcontentloaded", timeout=25_000)
-        _human_pause(1.5, 2.5)
-        raw_links = page.eval_on_selector_all(
-            "a[href*='/manga/']",
-            "els => [...new Set(els.map(e => e.getAttribute('href')))]",
-        )
-        existing_slugs = {s for s in (_normalize_manga_slug(h) for h in raw_links) if s}
+        existing_list = _fetch_bookmark_slugs(page, rec)
+        existing_slugs = set(existing_list)
         target_total = max(min_count, len(existing_slugs) + add_new_count)
         if len(existing_slugs) >= target_total:
             return
 
         log(f"[{acc_key}] Growing MANHUA bookmarks ({len(existing_slugs)} -> {target_total})...")
-        page.goto(URLS["manhua_chapters"], wait_until="domcontentloaded", timeout=25_000)
-        _human_pause(1.5, 2.5)
-        catalog_links = page.eval_on_selector_all(
-            "a[href*='/manga/']",
-            "els => [...new Set(els.map(e => e.getAttribute('href')))].slice(0, 40)",
-        )
+        catalog_slugs = _collect_manga_slugs_from_url(page, URLS["manhua_chapters"], limit=40)
+        if not catalog_slugs:
+            catalog_slugs = _collect_manga_slugs_from_url(page, f"{BASE_URL}/browse/manga", limit=40)
+        catalog_links = [f"/manga/{s}/chapters" for s in catalog_slugs]
         added = len(existing_slugs)
         consecutive_misses = 0
         for href in catalog_links:
@@ -1023,13 +1064,10 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
 
     _ensure_manhua_bookmarks(page, acc_key, rec, state)
     try:
-        page.goto(f"{BASE_URL}/users/{slug}/bookmarks", wait_until="domcontentloaded", timeout=25_000)
-        _human_pause(1.5, 2.5)
-        raw_links = page.eval_on_selector_all(
-            "a[href*='/manga/']",
-            "els => [...new Set(els.map(e => e.getAttribute('href')))]",
-        )
-        manga_slugs = [s for s in (_normalize_manga_slug(h) for h in raw_links) if s]
+        manga_slugs = _fetch_bookmark_slugs(page, rec)
+        if not manga_slugs:
+            log(f"[{acc_key}] Bookmarks page returned 0 titles; falling back directly to /browse/manga catalog.", "WARN")
+            manga_slugs = _collect_manga_slugs_from_url(page, f"{BASE_URL}/browse/manga", limit=30)
         now_ts = time.time()
         cooldowns = rec.setdefault("title_cooldowns", {})
         for s in list(cooldowns.keys()):
@@ -1587,13 +1625,15 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
         done_today = rec.get("quest_actions_today") or {}
         if done_today.get("date") != today_str_q:
             done_today = {"date": today_str_q}
-        # Trust the live site: if a daily quest shows 0 progress on site, reset any stale local counter for it
+        # Trust the live site: if a daily quest shows 0 progress on site, reset stale local counter AT MOST ONCE per day
+        resets_today = done_today.setdefault("_resets", {})
         for dq in parsed.get("daily", []):
             act_k = dq.get("action")
             if act_k in _QUEST_DAILY_MAX and not dq.get("completed") and int(dq.get("done", 0)) == 0:
-                if int(done_today.get(act_k, 0)) > 0:
-                    log(f"[{acc_key}] Live site shows 0 progress for daily '{act_k}'; resetting stale local counter.")
+                if int(done_today.get(act_k, 0)) > 0 and int(resets_today.get(act_k, 0)) < 1:
+                    log(f"[{acc_key}] Live site shows 0 progress for daily '{act_k}'; resetting stale local counter (1/1).")
                     done_today[act_k] = 0
+                    resets_today[act_k] = 1
         for act_k, cap_v in _QUEST_DAILY_MAX.items():
             already = int(done_today.get(act_k, 0))
             remaining_budget = max(0, cap_v - already)
@@ -1617,6 +1657,8 @@ def _process_personal_quests(page: Page, acc_key: str, rec: dict, state: dict):
             actual_votes = _do_quest_contest_votes(page, acc_key, rec, target=plan["contest_votes"])
             if actual_votes > 0:
                 done_today["contest_votes"] = int(done_today.get("contest_votes", 0)) + actual_votes
+        elif plan.get("contest_votes", 0) == 0:
+            rec["contest_retry_ts"] = 0.0
         if plan["forge_split"] > 0:
             _run_forge_split_once(page, acc_key, rec)
             done_today["forge_split"] = int(done_today.get("forge_split", 0)) + 1
