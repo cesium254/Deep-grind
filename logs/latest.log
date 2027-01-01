@@ -3808,3 +3808,17 @@
 [2027-01-01 14:33:56] [INFO] [acc_1] Autoscroll quanzhi-fashi: 8/25 chapters...
 [2027-01-01 14:33:59] [INFO] [acc_7] Autoscroll quanzhi-fashi: 8/25 chapters...
 [2027-01-01 14:34:00] [INFO] [acc_6] Autoscroll quanzhi-fashi: 8/25 chapters...
+[2027-01-01 14:38:18] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2027-01-01 14:38:18] [INFO] [acc_3] Farming cycle done (title=quanzhi-fashi, chapters=11, drop_clicked=True, drops_today=1/5).
+[2027-01-01 14:38:19] [INFO] [acc_1] Collected card drop (2-stage verified)!
+[2027-01-01 14:38:19] [INFO] [acc_1] Farming cycle done (title=quanzhi-fashi, chapters=11, drop_clicked=True, drops_today=1/4).
+[2027-01-01 14:38:20] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 6 (S:0 A:0 B:2 C:0 D:2 F:2)
+[2027-01-01 14:38:22] [INFO] [acc_6] Collected card drop (2-stage verified)!
+[2027-01-01 14:38:22] [INFO] [acc_6] Farming cycle done (title=quanzhi-fashi, chapters=11, drop_clicked=True, drops_today=1/4).
+[2027-01-01 14:38:22] [INFO] [acc_7] Collected card drop (2-stage verified)!
+[2027-01-01 14:38:22] [INFO] [acc_7] Farming cycle done (title=quanzhi-fashi, chapters=11, drop_clicked=True, drops_today=1/4).
+[2027-01-01 14:38:23] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
+[2027-01-01 14:38:24] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 4 (S:0 A:0 B:0 C:2 D:2 F:0) | Shards: 2
+[2027-01-01 14:38:24] [INFO] [acc_1] Forged 3xF upgrade via GraphQL (left=9).
+[2027-01-01 14:38:26] [INFO] [acc_1] Forged 3xD upgrade via GraphQL (left=8).
+[2027-01-01 14:38:27] [INFO] [acc_1] (veter) Lv.1 | Coins: 5093 | Cards: 3 (S:0 A:0 B:1 C:2 D:0 F:0) | Shards: 1
