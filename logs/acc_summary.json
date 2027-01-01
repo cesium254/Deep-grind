@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:55:02",
+  "updated_at": "2027-01-01 07:56:35",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -37,15 +37,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:43:30",
-          "ok": true,
+          "ts": "2027-01-01 07:55:56",
+          "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 2,
-            "slugs": [
-              "ni-tian-xie-shen",
-              "wo-meizou-suiji-yige-xinziye"
-            ]
+            "count": 0,
+            "slugs": []
           }
         },
         "open_profile_menu": {
@@ -154,7 +151,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:43:52",
+          "ts": "2027-01-01 07:56:02",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -176,28 +173,27 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:43:48",
+          "ts": "2027-01-01 07:55:59",
           "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/users/longer/bookmarks",
           "detail": {
             "reason": "no_autoscroll_bookmark",
-            "slugs": [
-              "wo-meizou-suiji-yige-xinziye",
-              "ni-tian-xie-shen"
-            ],
+            "slugs": [],
             "dom": {
-              "title": "Читать Восставший против неба",
+              "title": "Мои закладки - Senkuro",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
                 "Экосистема",
-                "Читать",
-                "Добавить в список",
-                "Поделиться",
-                "Нашёл ошибку",
-                "16+",
-                "ещё 31",
-                "Оценить",
+                "Выбрать",
+                "Все 0",
+                "Читаю 0",
+                "В планах 0",
+                "Прочитано 0",
+                "Любимое 0",
+                "Отложено 0",
+                "Брошено 0",
+                "Сортировка",
                 "copy"
               ],
               "header": [
@@ -263,23 +259,9 @@
                   "y": 7,
                   "w": 42,
                   "h": 42
-                },
-                {
-                  "t": "more info",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
-                },
-                {
-                  "t": "Оценить",
-                  "x": 0,
-                  "y": 0,
-                  "w": 0,
-                  "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
             }
           }
         },
@@ -434,28 +416,27 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:43:48",
+        "ts": "2027-01-01 07:55:59",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+        "url": "https://senkuro.com/users/longer/bookmarks",
         "detail": {
           "reason": "no_autoscroll_bookmark",
-          "slugs": [
-            "wo-meizou-suiji-yige-xinziye",
-            "ni-tian-xie-shen"
-          ],
+          "slugs": [],
           "dom": {
-            "title": "Читать Восставший против неба",
+            "title": "Мои закладки - Senkuro",
             "buttons": [
               "Смена сайта",
               "Поиск",
               "Экосистема",
-              "Читать",
-              "Добавить в список",
-              "Поделиться",
-              "Нашёл ошибку",
-              "16+",
-              "ещё 31",
-              "Оценить",
+              "Выбрать",
+              "Все 0",
+              "Читаю 0",
+              "В планах 0",
+              "Прочитано 0",
+              "Любимое 0",
+              "Отложено 0",
+              "Брошено 0",
+              "Сортировка",
               "copy"
             ],
             "header": [
@@ -521,23 +502,9 @@
                 "y": 7,
                 "w": 42,
                 "h": 42
-              },
-              {
-                "t": "more info",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
-              },
-              {
-                "t": "Оценить",
-                "x": 0,
-                "y": 0,
-                "w": 0,
-                "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Ni Tian Xie Shen EN: Against the Gods ZH: 逆天邪神 Ссылки MangaUpdates Восставший против неба 2019 Маньхуа 16+ Драма Сокрытие"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Мои закладки Выбрать Все 0 Читаю 0 В планах 0 Прочитано 0 Любимое 0 Отложено 0 Брошено 0 Сортировка Манга Тут ещё нет закладок Но ты можешь найти что-нибудь в подборках Посетить Богиню Современная платформа для чтения манги"
           }
         }
       },
@@ -556,7 +523,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:54:57",
+          "ts": "2027-01-01 07:56:33",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -588,7 +555,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:54:17",
+          "ts": "2027-01-01 07:55:56",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -666,7 +633,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:54:56",
+          "ts": "2027-01-01 07:56:32",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -676,7 +643,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:54:55",
+          "ts": "2027-01-01 07:56:32",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -687,7 +654,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:54:22",
+          "ts": "2027-01-01 07:55:59",
           "ok": false,
           "url": "https://senkuro.com/users/vortex/bookmarks",
           "detail": {
@@ -780,7 +747,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:54:36",
+          "ts": "2027-01-01 07:56:10",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -929,7 +896,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:54:22",
+        "ts": "2027-01-01 07:55:59",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/vortex/bookmarks",
         "detail": {
@@ -1545,7 +1512,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:55:02",
+          "ts": "2027-01-01 07:56:32",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1577,7 +1544,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:54:17",
+          "ts": "2027-01-01 07:55:55",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -1655,7 +1622,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:55:01",
+          "ts": "2027-01-01 07:56:31",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1665,7 +1632,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:55:00",
+          "ts": "2027-01-01 07:56:30",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1676,7 +1643,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:54:21",
+          "ts": "2027-01-01 07:55:57",
           "ok": false,
           "url": "https://senkuro.com/users/veter/bookmarks",
           "detail": {
@@ -1769,7 +1736,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:54:36",
+          "ts": "2027-01-01 07:56:10",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1918,7 +1885,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:54:21",
+        "ts": "2027-01-01 07:55:57",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/veter/bookmarks",
         "detail": {
@@ -2543,7 +2510,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:54:57",
+          "ts": "2027-01-01 07:56:35",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2575,7 +2542,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:54:18",
+          "ts": "2027-01-01 07:55:57",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -2653,7 +2620,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:54:57",
+          "ts": "2027-01-01 07:56:35",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2663,7 +2630,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:54:56",
+          "ts": "2027-01-01 07:56:34",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2674,7 +2641,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:54:22",
+          "ts": "2027-01-01 07:56:00",
           "ok": false,
           "url": "https://senkuro.com/users/forge99/bookmarks",
           "detail": {
@@ -2767,7 +2734,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:54:36",
+          "ts": "2027-01-01 07:56:12",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2907,7 +2874,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:54:22",
+        "ts": "2027-01-01 07:56:00",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/forge99/bookmarks",
         "detail": {
@@ -3014,7 +2981,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:55:00",
+          "ts": "2027-01-01 07:56:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3046,7 +3013,7 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:54:20",
+          "ts": "2027-01-01 07:55:56",
           "ok": false,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
@@ -3124,7 +3091,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:54:59",
+          "ts": "2027-01-01 07:56:32",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3134,7 +3101,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:54:59",
+          "ts": "2027-01-01 07:56:31",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3145,7 +3112,7 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:54:24",
+          "ts": "2027-01-01 07:55:59",
           "ok": false,
           "url": "https://senkuro.com/users/macler/bookmarks",
           "detail": {
@@ -3238,7 +3205,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:54:37",
+          "ts": "2027-01-01 07:56:10",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3387,7 +3354,7 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:54:24",
+        "ts": "2027-01-01 07:55:59",
         "step": "farm_drop",
         "url": "https://senkuro.com/users/macler/bookmarks",
         "detail": {
