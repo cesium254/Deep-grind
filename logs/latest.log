@@ -3909,3 +3909,24 @@
 [2027-01-01 09:10:53] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
 [2027-01-01 09:10:54] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 09:10:55] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 09:11:28] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_6', 'acc_7', 'acc_8']
+[2027-01-01 09:11:45] [INFO] [acc_4] (longer) Lv.1 | Coins: 4989 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 3
+[2027-01-01 09:11:46] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 5432 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2027-01-01 09:11:46] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:47] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:50] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:51] [INFO] [acc_8] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:51] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:51] [INFO] [acc_4] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 09:11:54] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:55] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:57] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:57] [WARN] [acc_8] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:58] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:58] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:11:59] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 09:11:59] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:12:00] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:12:01] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:12:01] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 09:12:03] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
