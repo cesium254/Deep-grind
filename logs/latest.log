@@ -3864,3 +3864,4 @@
 [2027-01-01 18:07:58] [INFO] [acc_8] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=False, drops_today=1/4).
 [2027-01-01 18:08:00] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-01 18:08:00] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 18:08:34] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2']
