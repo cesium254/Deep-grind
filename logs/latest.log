@@ -3112,3 +3112,40 @@
 [2027-01-01 13:20:59] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
 [2027-01-01 13:20:59] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 13:21:05] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 13:21:38] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7']
+[2027-01-01 13:21:55] [INFO] [acc_4] (longer) Lv.1 | Coins: 4989 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 3
+[2027-01-01 13:21:58] [INFO] [acc_5] (sunni) Lv.1 | Coins: 4989 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 1
+[2027-01-01 13:21:59] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:00] [INFO] [acc_4] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:00] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:01] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:03] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:03] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:22:07] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:08] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:09] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:10] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:10] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:11] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 13:22:12] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:12] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:14] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:14] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:15] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:16] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:22:22] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 13:22:22] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 13:22:24] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 13:22:24] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 13:22:25] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 13:22:25] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 13:22:26] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 13:22:26] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 13:22:34] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 13:22:36] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 13:22:36] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 13:22:38] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 13:22:48] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 13:22:48] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 13:22:50] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 13:22:52] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
