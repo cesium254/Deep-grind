@@ -1,6 +1,6 @@
 {
   "version": "3.11",
-  "updated_at": "2027-01-01 07:07:13",
+  "updated_at": "2027-01-01 07:09:00",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -574,7 +574,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:07:11",
+          "ts": "2027-01-01 07:08:58",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -606,16 +606,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:06:55",
+          "ts": "2027-01-01 07:08:43",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 4,
+            "count": 2,
             "slugs": [
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "trong-sinh-do-thi-tu-tien",
-              "wo-meizou-suiji-yige-xinziye"
+              "trong-sinh-do-thi-tu-tien"
             ]
           }
         },
@@ -689,7 +687,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:07:10",
+          "ts": "2027-01-01 07:08:57",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -699,7 +697,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:07:09",
+          "ts": "2027-01-01 07:08:56",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -710,21 +708,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:25",
+          "ts": "2027-01-01 07:08:15",
           "ok": false,
-          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "spare-me-great-lord",
-              "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Маг на полную ставку",
+              "title": "Читать Величайший бандит в истории",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -733,8 +729,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "0+",
-                "ещё 16",
+                "12+",
+                "ещё 17",
                 "Оценить",
                 "copy"
               ],
@@ -815,21 +811,14 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
-                },
-                {
-                  "t": "Все герои",
-                  "x": 1248,
-                  "y": 752,
-                  "w": 95,
-                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:06:41",
+          "ts": "2027-01-01 07:08:26",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -978,21 +967,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:25",
+        "ts": "2027-01-01 07:08:15",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "spare-me-great-lord",
-            "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
             "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Маг на полную ставку",
+            "title": "Читать Величайший бандит в истории",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -1001,8 +988,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "0+",
-              "ещё 16",
+              "12+",
+              "ещё 17",
               "Оценить",
               "copy"
             ],
@@ -1083,16 +1070,9 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1248,
-                "y": 752,
-                "w": 95,
-                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 8 8 8 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
           }
         }
       },
@@ -1665,7 +1645,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:07:12",
+          "ts": "2027-01-01 07:08:59",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1697,14 +1677,12 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:06:56",
+          "ts": "2027-01-01 07:08:44",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 3,
+            "count": 1,
             "slugs": [
-              "god-of-martial-arts",
-              "ni-tian-xie-shen",
               "spare-me-great-lord"
             ]
           }
@@ -1779,7 +1757,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:07:11",
+          "ts": "2027-01-01 07:08:58",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1789,7 +1767,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:07:10",
+          "ts": "2027-01-01 07:08:57",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1800,20 +1778,18 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:27",
+          "ts": "2027-01-01 07:08:16",
           "ok": false,
-          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "wo-meizou-suiji-yige-xinziye",
-              "quanzhi-fashi",
               "ni-tian-xie-shen",
               "god-of-martial-arts",
               "spare-me-great-lord"
             ],
             "dom": {
-              "title": "Читать Маг на полную ставку",
+              "title": "Читать Бог боевых искусств",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -1822,8 +1798,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "0+",
-                "ещё 16",
+                "16+",
+                "ещё 27",
                 "Оценить",
                 "copy"
               ],
@@ -1904,21 +1880,14 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
-                },
-                {
-                  "t": "Все герои",
-                  "x": 1150,
-                  "y": 752,
-                  "w": 95,
-                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:06:41",
+          "ts": "2027-01-01 07:08:28",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -2067,20 +2036,18 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:27",
+        "ts": "2027-01-01 07:08:16",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "url": "https://senkuro.com/manga/god-of-martial-arts",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "wo-meizou-suiji-yige-xinziye",
-            "quanzhi-fashi",
             "ni-tian-xie-shen",
             "god-of-martial-arts",
             "spare-me-great-lord"
           ],
           "dom": {
-            "title": "Читать Маг на полную ставку",
+            "title": "Читать Бог боевых искусств",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -2089,8 +2056,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "0+",
-              "ещё 16",
+              "16+",
+              "ещё 27",
               "Оценить",
               "copy"
             ],
@@ -2171,16 +2138,9 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1150,
-                "y": 752,
-                "w": 95,
-                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 1 1 1 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: God of Martial Arts EN: Peerless Martial God EN: PMG EN: GoMA Ещё Ссылки MangaUpdates Бог боевых искусств 2016 Маньхуа 16"
           }
         }
       },
@@ -2762,7 +2722,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:07:10",
+          "ts": "2027-01-01 07:09:00",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2794,15 +2754,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:06:55",
+          "ts": "2027-01-01 07:08:45",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 4,
+            "count": 2,
             "slugs": [
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye"
             ]
           }
@@ -2877,7 +2835,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:07:10",
+          "ts": "2027-01-01 07:08:59",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2887,7 +2845,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:07:09",
+          "ts": "2027-01-01 07:08:58",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2898,21 +2856,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:25",
+          "ts": "2027-01-01 07:08:16",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "god-of-martial-arts",
-              "spare-me-great-lord",
               "quanzhi-fashi",
               "kaiju-yizuo-shan",
               "wo-meizou-suiji-yige-xinziye",
               "ni-tian-xie-shen"
             ],
             "dom": {
-              "title": "Читать Пощади меня, Великий господин!",
+              "title": "Читать Величайший бандит в истории",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -2922,7 +2878,7 @@
                 "Поделиться",
                 "Нашёл ошибку",
                 "12+",
-                "ещё 22",
+                "ещё 17",
                 "Оценить",
                 "copy"
               ],
@@ -3005,12 +2961,12 @@
                   "h": 0
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+              "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:06:39",
+          "ts": "2027-01-01 07:08:28",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -3150,21 +3106,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:25",
+        "ts": "2027-01-01 07:08:16",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "god-of-martial-arts",
-            "spare-me-great-lord",
             "quanzhi-fashi",
             "kaiju-yizuo-shan",
             "wo-meizou-suiji-yige-xinziye",
             "ni-tian-xie-shen"
           ],
           "dom": {
-            "title": "Читать Пощади меня, Великий господин!",
+            "title": "Читать Величайший бандит в истории",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3174,7 +3128,7 @@
               "Поделиться",
               "Нашёл ошибку",
               "12+",
-              "ещё 22",
+              "ещё 17",
               "Оценить",
               "copy"
             ],
@@ -3257,7 +3211,7 @@
                 "h": 0
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла JA: Spare Me, Great Lord! EN: 악역 플레이어는 강해지고 싶다 EN: 大王饶命 EN: マイナス感情を稼いで無限ガチャ Ещё Ссылки MangaUpdates Пощади меня, Великий госп"
+            "body_snippet": "Поиск Каталог Экосистема 1 1 1 9 9 9 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
           }
         }
       },
@@ -3276,7 +3230,7 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 07:07:13",
+          "ts": "2027-01-01 07:08:59",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3308,16 +3262,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 07:06:57",
+          "ts": "2027-01-01 07:08:43",
           "ok": true,
           "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
           "detail": {
-            "count": 4,
+            "count": 2,
             "slugs": [
-              "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
-              "trong-sinh-do-thi-tu-tien",
-              "wo-meizou-suiji-yige-xinziye"
+              "trong-sinh-do-thi-tu-tien"
             ]
           }
         },
@@ -3391,7 +3343,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 07:07:13",
+          "ts": "2027-01-01 07:08:58",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3401,7 +3353,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 07:07:12",
+          "ts": "2027-01-01 07:08:57",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3412,21 +3364,19 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 07:06:28",
+          "ts": "2027-01-01 07:08:17",
           "ok": false,
-          "url": "https://senkuro.com/manga/quanzhi-fashi",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
             "reason": "no_autoscroll_bookmark",
             "slugs": [
-              "spare-me-great-lord",
-              "quanzhi-fashi",
               "wo-meizou-suiji-yige-xinziye",
               "kaiju-yizuo-shan",
               "ni-tian-xie-shen",
               "trong-sinh-do-thi-tu-tien"
             ],
             "dom": {
-              "title": "Читать Маг на полную ставку",
+              "title": "Читать Величайший бандит в истории",
               "buttons": [
                 "Смена сайта",
                 "Поиск",
@@ -3435,8 +3385,8 @@
                 "Добавить в список",
                 "Поделиться",
                 "Нашёл ошибку",
-                "0+",
-                "ещё 16",
+                "12+",
+                "ещё 17",
                 "Оценить",
                 "copy"
               ],
@@ -3517,21 +3467,14 @@
                   "y": 0,
                   "w": 0,
                   "h": 0
-                },
-                {
-                  "t": "Все герои",
-                  "x": 1150,
-                  "y": 752,
-                  "w": 95,
-                  "h": 24
                 }
               ],
-              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+              "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
             }
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 07:06:42",
+          "ts": "2027-01-01 07:08:28",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
@@ -3680,21 +3623,19 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 07:06:28",
+        "ts": "2027-01-01 07:08:17",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi",
+        "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
         "detail": {
           "reason": "no_autoscroll_bookmark",
           "slugs": [
-            "spare-me-great-lord",
-            "quanzhi-fashi",
             "wo-meizou-suiji-yige-xinziye",
             "kaiju-yizuo-shan",
             "ni-tian-xie-shen",
             "trong-sinh-do-thi-tu-tien"
           ],
           "dom": {
-            "title": "Читать Маг на полную ставку",
+            "title": "Читать Величайший бандит в истории",
             "buttons": [
               "Смена сайта",
               "Поиск",
@@ -3703,8 +3644,8 @@
               "Добавить в список",
               "Поделиться",
               "Нашёл ошибку",
-              "0+",
-              "ещё 16",
+              "12+",
+              "ещё 17",
               "Оценить",
               "copy"
             ],
@@ -3785,16 +3726,9 @@
                 "y": 0,
                 "w": 0,
                 "h": 0
-              },
-              {
-                "t": "Все герои",
-                "x": 1150,
-                "y": 752,
-                "w": 95,
-                "h": 24
               }
             ],
-            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Издательства TA Tencent Animation Страна производства Китай Другие названия тайтла ZH: Quanzhi Fashi EN: Versatile Mage EN: Full-Time Magister Ссылки Официальный сайт Wikiped"
+            "body_snippet": "Поиск Каталог Экосистема 2 2 2 0 0 0 Читать Добавить в список Поделиться Нашёл ошибку Страна производства Китай Другие названия тайтла ZH: Kaiju yizuo shan EN: 퀘스트 : 지상 최고의 산적 EN: Starting with a mountain EN: It Starts With A Mountain Ещё Ссылки MangaUpdates В"
           }
         }
       },

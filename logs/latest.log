@@ -3256,3 +3256,44 @@ Call log:
 [2027-01-01 07:07:11] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
 [2027-01-01 07:07:12] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
 [2027-01-01 07:07:13] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 07:07:47] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_7']
+[2027-01-01 07:08:01] [INFO] [acc_3] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:08:02] [INFO] [acc_6] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:08:02] [INFO] [acc_1] Growing MANHUA bookmarks (3 -> 5)...
+[2027-01-01 07:08:03] [INFO] [acc_7] Growing MANHUA bookmarks (4 -> 5)...
+[2027-01-01 07:08:11] [INFO] [acc_3] Cleaned blacklisted bookmark from DB: wo-meizou-suiji-yige-xinziye
+[2027-01-01 07:08:12] [INFO] [acc_6] Cleaned blacklisted bookmark from DB: quanzhi-fashi
+[2027-01-01 07:08:12] [INFO] [acc_7] Cleaned blacklisted bookmark from DB: wo-meizou-suiji-yige-xinziye
+[2027-01-01 07:08:13] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: ni-tian-xie-shen
+[2027-01-01 07:08:15] [INFO] [acc_3] Cleaned blacklisted bookmark from DB: kaiju-yizuo-shan
+[2027-01-01 07:08:15] [WARN] [acc_3] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:08:16] [INFO] [acc_6] Cleaned blacklisted bookmark from DB: kaiju-yizuo-shan
+[2027-01-01 07:08:16] [WARN] [acc_6] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:08:16] [INFO] [acc_1] Cleaned blacklisted bookmark from DB: god-of-martial-arts
+[2027-01-01 07:08:16] [WARN] [acc_1] No readable bookmark with native autoscroll found among 3 bookmarks.
+[2027-01-01 07:08:16] [INFO] [acc_7] Cleaned blacklisted bookmark from DB: kaiju-yizuo-shan
+[2027-01-01 07:08:16] [WARN] [acc_7] No readable bookmark with native autoscroll found among 4 bookmarks.
+[2027-01-01 07:08:17] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:08:19] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:08:19] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:08:19] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 07:08:26] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:08:26] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:08:28] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:08:28] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:08:28] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:08:28] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:08:28] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 07:08:28] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 07:08:38] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:08:38] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:08:38] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:08:40] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 07:08:40] [INFO] [acc_3] Growing MANHUA bookmarks (2 -> 5)...
+[2027-01-01 07:08:40] [INFO] [acc_7] Growing MANHUA bookmarks (2 -> 5)...
+[2027-01-01 07:08:41] [INFO] [acc_1] Growing MANHUA bookmarks (1 -> 5)...
+[2027-01-01 07:08:42] [INFO] [acc_6] Growing MANHUA bookmarks (2 -> 5)...
+[2027-01-01 07:08:58] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 07:08:59] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 07:08:59] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 07:09:00] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
