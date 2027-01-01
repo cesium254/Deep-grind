@@ -12,7 +12,7 @@
     },
     {
       "title": "Прочитать 15 глав манги",
-      "done": 0,
+      "done": 4,
       "target": 15,
       "completed": false,
       "action": "passive_or_other"
@@ -114,7 +114,7 @@
     },
     {
       "title": "Добавить 20 закладок",
-      "done": 0,
+      "done": 5,
       "target": 20,
       "completed": false,
       "action": "add_bookmark"
@@ -147,7 +147,10 @@
     "date": "2027-01-01",
     "rate_titles": 3,
     "share_titles": 3,
-    "add_bookmark": 3
+    "add_bookmark": 3,
+    "_resets": {
+      "rate_titles": 1
+    }
   },
   "ignored_quests": [
     "Объединить карты",
@@ -156,6 +159,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-01 13:47:33",
-  "version": "3.11"
+  "updated_at": "2027-01-01 14:21:56",
+  "version": "3.13"
 }

@@ -35,21 +35,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798803427.762093,
+      "last_active_ts": 1798806127.864981,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.17",
-      "last_sync_ts": 1798804894.3591075,
+      "last_sync_ts": 1798806127.86498,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 1
+        "add_bookmark": 2,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
@@ -63,11 +66,11 @@
       "forge_crafts_today": 0,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi",
-        "spare-me-great-lord"
+        "quanzhi-fashi"
       ]
     },
     "acc_5": {
@@ -203,21 +206,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 2,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798804054.1230936,
+      "last_active_ts": 1798806117.2643657,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.27",
-      "last_sync_ts": 1798804893.5971856,
+      "last_sync_ts": 1798806117.2643645,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 3
+        "add_bookmark": 3,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
@@ -257,21 +263,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798804055.4454932,
+      "last_active_ts": 1798806108.9408433,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798804886.4063163,
+      "last_sync_ts": 1798806108.940842,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 3
+        "add_bookmark": 3,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
@@ -311,21 +320,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798804052.2424793,
+      "last_active_ts": 1798806109.502363,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798804889.16489,
+      "last_sync_ts": 1798806109.5023603,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 3
+        "add_bookmark": 3,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
@@ -365,21 +377,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798804022.425633,
+      "last_active_ts": 1798806117.3793585,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798804885.2701292,
+      "last_sync_ts": 1798806117.3793573,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 1
+        "add_bookmark": 2,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
@@ -393,11 +408,11 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "spare-me-great-lord",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi",
-        "spare-me-great-lord"
+        "quanzhi-fashi"
       ]
     },
     "acc_6": {
@@ -419,21 +434,24 @@
       "drops_date": "2027-01-01",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "",
+      "quests_checked_date": "2027-01-01",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798804054.9753997,
+      "last_active_ts": 1798806114.419146,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.24",
-      "last_sync_ts": 1798804893.471612,
+      "last_sync_ts": 1798806114.4191425,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-01",
         "rate_titles": 3,
         "share_titles": 3,
-        "add_bookmark": 3
+        "add_bookmark": 3,
+        "_resets": {
+          "rate_titles": 1
+        }
       },
       "shards": {
         "R": 0,
