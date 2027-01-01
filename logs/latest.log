@@ -4176,3 +4176,38 @@
 [2027-01-01 12:36:22] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
 [2027-01-01 12:36:23] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
 [2027-01-01 12:36:23] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 12:36:56] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_5', 'acc_6', 'acc_7']
+[2027-01-01 12:37:16] [INFO] [acc_4] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:16] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:18] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:19] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:21] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:21] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 12:37:23] [WARN] [acc_4] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:24] [WARN] [acc_1] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:26] [WARN] [acc_3] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:27] [WARN] [acc_5] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:28] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:28] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:29] [WARN] [acc_6] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:29] [WARN] [acc_7] No readable bookmark with native autoscroll found among 0 bookmarks.
+[2027-01-01 12:37:31] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:31] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:33] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:33] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 12:37:39] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 12:37:39] [INFO] [acc_1] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 12:37:40] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 12:37:40] [INFO] [acc_3] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 12:37:42] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 12:37:42] [INFO] [acc_7] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 12:37:43] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'add_bookmark': 1}
+[2027-01-01 12:37:43] [INFO] [acc_6] Live site shows 0 progress for daily 'rate_titles'; resetting stale local counter.
+[2027-01-01 12:37:50] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 12:37:51] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 12:37:51] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 12:37:52] [INFO] [acc_7] Quest done: rate=True, share=False on 3 titles.
+[2027-01-01 12:38:04] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 12:38:04] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 12:38:05] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 12:38:06] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
