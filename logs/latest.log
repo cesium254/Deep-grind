@@ -3665,3 +3665,5 @@
 [2027-01-01 13:53:19] [INFO] [acc_7] Added MANHUA bookmark: spare-me-great-lord
 [2027-01-01 13:53:20] [INFO] [acc_4] Added MANHUA bookmark: spare-me-great-lord
 [2027-01-01 13:53:21] [INFO] [acc_5] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:58:52] [INFO] === Deep Grind v3.13 started (event=push) | Accounts: 8 | Saved sessions: 8 | Parallel workers: 8 ===
+[2027-01-01 13:58:52] [INFO] Version upgrade 3.12 -> 3.13: reset bad_titles to 5 verified permanent titles & queued live reconciliation on all accounts.
