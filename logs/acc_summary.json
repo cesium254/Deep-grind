@@ -1,11 +1,11 @@
 {
-  "version": "3.11",
-  "updated_at": "2027-01-01 13:47:35",
+  "version": "3.12",
+  "updated_at": "2027-01-01 13:53:21",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:21:55",
+          "ts": "2027-01-01 13:52:35",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -37,12 +37,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:45:12",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:20",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -523,9 +525,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:47:35",
+          "ts": "2027-01-01 13:52:33",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -555,12 +557,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:46:52",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:18",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -1003,7 +1007,7 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:23:40",
+          "ts": "2027-01-01 13:52:32",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1035,12 +1039,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:46:54",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:13",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -1512,9 +1518,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:47:32",
+          "ts": "2027-01-01 13:52:33",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -1544,12 +1550,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:46:49",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:15",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -1992,7 +2000,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:21:58",
+          "ts": "2027-01-01 13:52:35",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -2024,12 +2032,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:45:12",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:21",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -2510,9 +2520,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:47:34",
+          "ts": "2027-01-01 13:52:32",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -2542,12 +2552,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:46:54",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -2981,9 +2993,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:47:34",
+          "ts": "2027-01-01 13:52:34",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -3013,12 +3025,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:46:53",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:19",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {
@@ -3461,7 +3475,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 13:25:24",
+          "ts": "2027-01-01 13:52:33",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -3493,12 +3507,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 13:36:57",
-          "ok": false,
-          "url": "https://senkuro.com/browse/manga/order_by/chapters/types/manhua",
+          "ts": "2027-01-01 13:53:18",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord",
           "detail": {
-            "count": 0,
-            "slugs": []
+            "count": 1,
+            "slugs": [
+              "spare-me-great-lord"
+            ]
           }
         },
         "open_profile_menu": {

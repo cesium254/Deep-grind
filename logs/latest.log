@@ -3623,3 +3623,45 @@
 [2027-01-01 13:50:20] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
 [2027-01-01 13:50:48] [INFO] [acc_5] Opera VPN ready (AM #1) on :18086 -> IP 77.111.246.14
 [2027-01-01 13:51:15] [INFO] [acc_6] Opera VPN ready (AM #1) on :18087 -> IP 77.111.246.10
+[2027-01-01 13:51:43] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.27
+[2027-01-01 13:52:12] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.28
+[2027-01-01 13:52:32] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5044 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-01 13:52:32] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5000 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
+[2027-01-01 13:52:33] [INFO] [acc_1] (veter) Lv.1 | Coins: 4999 | Cards: 6 (S:0 A:0 B:1 C:1 D:2 F:2) | Shards: 1
+[2027-01-01 13:52:33] [INFO] [acc_3] (vortex) Lv.1 | Coins: 4979 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-01 13:52:33] [INFO] [acc_8] (natervibe) Lv.1 | Coins: 5432 | Cards: 2 (S:0 A:0 B:0 C:1 D:1 F:0) | Shards: 2
+[2027-01-01 13:52:34] [INFO] [acc_7] (macler) Lv.1 | Coins: 5011 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 2
+[2027-01-01 13:52:35] [INFO] [acc_4] (longer) Lv.1 | Coins: 4989 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 3
+[2027-01-01 13:52:35] [INFO] [acc_5] (sunni) Lv.1 | Coins: 4989 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 1
+[2027-01-01 13:52:36] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:36] [INFO] [acc_2] Live reconcile complete: live_cards=4, drops_today=0.
+[2027-01-01 13:52:36] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:36] [INFO] [acc_6] Live reconcile complete: live_cards=3, drops_today=0.
+[2027-01-01 13:52:36] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:36] [INFO] [acc_1] Live reconcile complete: live_cards=6, drops_today=0.
+[2027-01-01 13:52:37] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:37] [INFO] [acc_3] Live reconcile complete: live_cards=5, drops_today=0.
+[2027-01-01 13:52:37] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:37] [INFO] [acc_8] Live reconcile complete: live_cards=2, drops_today=0.
+[2027-01-01 13:52:37] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:37] [INFO] [acc_7] Live reconcile complete: live_cards=3, drops_today=0.
+[2027-01-01 13:52:39] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:39] [INFO] [acc_5] Live reconcile complete: live_cards=5, drops_today=0.
+[2027-01-01 13:52:40] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-01 13:52:40] [INFO] [acc_4] Live reconcile complete: live_cards=3, drops_today=0.
+[2027-01-01 13:53:05] [INFO] [acc_1] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:05] [INFO] [acc_2] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:06] [INFO] [acc_6] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:07] [INFO] [acc_8] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:07] [INFO] [acc_3] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:08] [INFO] [acc_7] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:09] [INFO] [acc_4] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:09] [INFO] [acc_5] Growing MANHUA bookmarks (0 -> 5)...
+[2027-01-01 13:53:13] [INFO] [acc_2] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:15] [INFO] [acc_1] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:17] [INFO] [acc_6] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:18] [INFO] [acc_8] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:18] [INFO] [acc_3] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:19] [INFO] [acc_7] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:20] [INFO] [acc_4] Added MANHUA bookmark: spare-me-great-lord
+[2027-01-01 13:53:21] [INFO] [acc_5] Added MANHUA bookmark: spare-me-great-lord
