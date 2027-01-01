@@ -33,7 +33,7 @@ jobs:
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}
         run: |
           BOT_VER=$(grep -m1 'BOT_VERSION' config.py | cut -d'"' -f2)
-          BOT_VER="${BOT_VER:-3.11}"
+          BOT_VER="${BOT_VER:-3.13}"
           if [ -n "$TELEGRAM_BOT_KEY" ] && [ -n "$TELEGRAM_USER_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_KEY}/sendMessage" \
               -d "chat_id=${TELEGRAM_USER_ID}" \
@@ -97,7 +97,7 @@ jobs:
             git push -u origin db
           fi
 
-      - name: Run Deep Grind
+      - name: Run Deep Grind v3.13
         env:
           TELEGRAM_BOT_KEY: ${{ secrets.TELEGRAM_BOT_KEY }}
           TELEGRAM_USER_ID: ${{ secrets.TELEGRAM_USER_ID }}

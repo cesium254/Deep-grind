@@ -835,35 +835,49 @@ def _normalize_manga_slug(href: str) -> str | None:
     return m.group(1) if m else None
 
 
-def _check_title_valid(page: Page, slug: str, state: dict) -> bool:
+def _check_title_valid(page: Page, slug: str, state: dict) -> str:
+    """Returns 'ok' (ready), 'bad' (confirmed permanent 404/DMCA), or 'lag' (site outage/slow load — NEVER blacklist)."""
     if slug in state.get("bad_titles", []):
-        return False
+        return "bad"
     try:
-        page.goto(f"{BASE_URL}/manga/{slug}", wait_until="domcontentloaded", timeout=25_000)
+        resp = page.goto(f"{BASE_URL}/manga/{slug}", wait_until="domcontentloaded", timeout=25_000)
+        if resp is not None and (resp.status >= 500 or resp.status == 429):
+            return "lag"
         _human_pause(1.2, 2.0)
         _dismiss_age_gate(page)
-        txt = page.locator("body").inner_text(timeout=3000)
+        txt = page.locator("body").inner_text(timeout=4000)
+        txt_lower = txt.lower()
         if (
-            "Как ты обнаружил" in txt
-            or "страницу, которой нет" in txt
-            or "Главы удалены по требованию правообладателя" in txt
+            "как ты обнаружил" in txt_lower
+            or "страницу, которой нет" in txt_lower
+            or "главы удалены по требованию правообладателя" in txt_lower
         ):
             if slug not in state.setdefault("bad_titles", []):
                 state["bad_titles"].append(slug)
-            return False
+            return "bad"
+        if (
+            len(txt.strip()) < 80
+            or "502 bad gateway" in txt_lower
+            or "503 service" in txt_lower
+            or "504 gateway" in txt_lower
+            or "bad gateway" in txt_lower
+            or "service unavailable" in txt_lower
+            or "cloudflare" in txt_lower
+            or "checking your browser" in txt_lower
+        ):
+            return "lag"
         read_check = page.locator(
             "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
             "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
             "button:has-text('Начать читать'), a:has-text('Начать читать'), "
             "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
         ).first
-        if not read_check.is_visible(timeout=2000):
-            if slug not in state.setdefault("bad_titles", []):
-                state["bad_titles"].append(slug)
-            return False
-        return True
+        if not read_check.is_visible(timeout=6000):
+            # Never blacklist on missing read button alone — site lag/slow hydration causes false bans
+            return "lag"
+        return "ok"
     except Exception:
-        return False
+        return "lag"
 
 
 def _collect_manga_slugs_from_url(page: Page, url: str, limit: int = 60) -> list[str]:
@@ -927,7 +941,11 @@ def _ensure_manhua_bookmarks(page: Page, acc_key: str, rec: dict, state: dict, m
             t_slug = _normalize_manga_slug(href)
             if not t_slug or t_slug in existing_slugs:
                 continue
-            if not _check_title_valid(page, t_slug, state):
+            t_status = _check_title_valid(page, t_slug, state)
+            if t_status == "lag":
+                log(f"[{acc_key}] Site lag while checking catalog title {t_slug}; pausing bookmark growth.", "WARN")
+                break
+            if t_status != "ok":
                 continue
             try:
                 # If already in 'Читаю', count it and move on
@@ -1127,18 +1145,24 @@ def _farm_one_card_drop(page: Page, acc_key: str, rec: dict, state: dict) -> boo
         max_chapters = max(CHAPTERS_PER_DROP, 25)  # Hard cap in REAL chapters; cooldown starts ONLY on actual drop
 
         for cand in candidates:
-            if not _check_title_valid(page, cand, state):
-                _blacklist_and_remove(cand, "DMCA/invalid")
+            t_status = _check_title_valid(page, cand, state)
+            if t_status == "bad":
+                _blacklist_and_remove(cand, "DMCA/404")
                 continue
+            if t_status == "lag":
+                log(f"[{acc_key}] Site lag/slow load on {cand} — keeping bookmark intact, backing off 30 min.", "WARN")
+                rec["next_retry_ts"] = max(float(rec.get("next_retry_ts", 0)), time.time() + 1800)
+                return False
             btn_loc = page.locator(
                 "button.button--accent:has-text('Продолжить'), a.button--accent:has-text('Продолжить'), "
                 "button.button--accent:has-text('Читать'), a.button--accent:has-text('Читать'), "
                 "button:has-text('Начать читать'), a:has-text('Начать читать'), "
                 "a:has-text('Продолжить'), a:has-text('Читать'), button:has-text('Читать')"
             ).first
-            if not btn_loc.is_visible(timeout=3000):
-                _blacklist_and_remove(cand, "no_read_button")
-                continue
+            if not btn_loc.is_visible(timeout=6000):
+                log(f"[{acc_key}] Read button did not render on {cand} (possible site lag) — keeping bookmark intact, backing off 30 min.", "WARN")
+                rec["next_retry_ts"] = max(float(rec.get("next_retry_ts", 0)), time.time() + 1800)
+                return False
 
             btn_loc.click()
             _human_pause(2.2, 3.2)
@@ -1321,7 +1345,12 @@ def _do_quest_rate_and_share(page: Page, acc_key: str, state: dict, do_rate: boo
             if done >= max(1, target):
                 break
             t_slug = _normalize_manga_slug(href)
-            if not t_slug or not _check_title_valid(page, t_slug, state):
+            if not t_slug:
+                continue
+            q_status = _check_title_valid(page, t_slug, state)
+            if q_status == "lag":
+                break
+            if q_status != "ok":
                 continue
             if do_share:
                 try:
@@ -2029,12 +2058,17 @@ def run_account_cycle(
         _activate_pending_promos(page, acc_key, state)
 
         did_work = False
+        site_lag_hit = False
         # 1. On Mon-Sat (or /testfarm): READ CHAPTERS & COLLECT CARD DROP FIRST so 3h 02m cooldown starts immediately!
         if not is_sunday:
             cooldown_ok = (time.time() - float(rec.get("last_drop_ts", 0))) >= DROP_COOLDOWN_SECONDS
             if cooldown_ok and rec["drops_today"] < rec["drops_target"]:
+                prev_retry = float(rec.get("next_retry_ts", 0))
                 if _farm_one_card_drop(page, acc_key, rec, state):
                     did_work = True
+                elif float(rec.get("next_retry_ts", 0)) > max(prev_retry, time.time() + 1200):
+                    # Site lag detected — respect 30-min backoff and skip extra requests this cycle
+                    site_lag_hit = True
                 else:
                     # Disputed case (no drop after reading): verify /settings/cards for an active cooldown
                     site_drop_ts = _check_cards_history_last_drop(page, acc_key)
@@ -2042,12 +2076,15 @@ def run_account_cycle(
                         rec["last_drop_ts"] = site_drop_ts
                         rec["next_retry_ts"] = 0.0
                     else:
-                        rec["next_retry_ts"] = time.time() + 600
+                        rec["next_retry_ts"] = max(float(rec.get("next_retry_ts", 0)), time.time() + 600)
 
         # 2. Personal quests AFTER reading (every day including Sunday)
-        if rec.get("quests_checked_date") != today_str or (
-            float(rec.get("contest_retry_ts", 0)) > 0
-            and time.time() >= float(rec.get("contest_retry_ts", 0))
+        if not site_lag_hit and (
+            rec.get("quests_checked_date") != today_str
+            or (
+                float(rec.get("contest_retry_ts", 0)) > 0
+                and time.time() >= float(rec.get("contest_retry_ts", 0))
+            )
         ):
             _process_personal_quests(page, acc_key, rec, state)
             if rec.get("quests_checked_date") == today_str:
@@ -2056,12 +2093,13 @@ def run_account_cycle(
                 rec["next_retry_ts"] = max(float(rec.get("next_retry_ts", 0)), time.time() + 600)
 
         # 3. Sunday Hardcore packs + Daily Forge craft
-        if is_sunday and rec.get("sunday_pack_date") != today_str:
-            _roll_hardcore_packs(page, acc_key, rec)
-            did_work = True
-        _run_forge_craft(page, acc_key, rec)
+        if not site_lag_hit:
+            if is_sunday and rec.get("sunday_pack_date") != today_str:
+                _roll_hardcore_packs(page, acc_key, rec)
+                did_work = True
+            _run_forge_craft(page, acc_key, rec)
 
-        if did_work:
+        if did_work and not site_lag_hit:
             rec["next_retry_ts"] = 0.0
             _sync_profile_and_cards(page, acc, rec)
             rec["last_sync_ts"] = time.time()

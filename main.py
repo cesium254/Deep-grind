@@ -277,8 +277,14 @@ def main():
     if EVENT_NAME == "push" or state.get("version") != BOT_VERSION:
         prev_ver = state.get("version", "")
         if prev_ver != BOT_VERSION:
-            if "spare-me-great-lord" in state.get("bad_titles", []):
-                state["bad_titles"] = [s for s in state["bad_titles"] if s != "spare-me-great-lord"]
+            # Reset bad_titles to verified permanent bad titles so healthy titles banned during site outages are restored
+            state["bad_titles"] = [
+                "order_by",
+                "apotheosis",
+                "the-devil-butler",
+                "wu-lian-dian-feng",
+                "xing-wu-shen-jue",
+            ]
             for acc_k, rec in state.get("accounts", {}).items():
                 if not isinstance(rec, dict):
                     continue
@@ -286,7 +292,8 @@ def main():
                 rec["needs_live_reconcile"] = True
                 rec["quests_checked_date"] = ""
                 rec["contest_retry_ts"] = 0.0
-            log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: queued live reconciliation (cards, cooldown, quests) on all accounts.")
+                rec["next_retry_ts"] = 0.0
+            log(f"Version upgrade {prev_ver} -> {BOT_VERSION}: reset bad_titles to 5 verified permanent titles & queued live reconciliation on all accounts.")
         state["version"] = BOT_VERSION
         save_state(state)
         git_sync_db(f"start-v{BOT_VERSION}")
