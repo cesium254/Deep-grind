@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 14:26:06",
+  "updated_at": "2027-01-01 14:29:37",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2516,15 +2516,15 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 14:22:07",
+          "ts": "2027-01-01 14:29:37",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176806579331492/pages/1",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 1,
             "coins": 5432,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2532,7 +2532,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 0
+              "F": 1
             },
             "shards_total": 2,
             "shards": {
@@ -2669,9 +2669,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 14:22:07",
+          "ts": "2027-01-01 14:29:37",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176806579331492/pages/1",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2690,14 +2690,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 14:21:21",
-          "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/2",
+          "ts": "2027-01-01 14:29:36",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176806008906148/pages/11",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "quanzhi-fashi",
+            "chapters": 3,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2856,8 +2856,8 @@
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 1,
         "coins": 5432,
-        "cards_total": 2,
-        "drops_today": 0,
+        "cards_total": 3,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-01",
         "last_ip": "77.111.246.17",
         "session_ok": true
