@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 18:27:59",
+  "updated_at": "2027-01-02 18:46:56",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1172,9 +1172,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 15:19:17",
+          "ts": "2027-01-02 18:46:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874002458861999/pages/10",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -1194,13 +1194,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 15:19:16",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874002458861999/pages/10",
+          "ts": "2027-01-02 18:46:54",
+          "ok": false,
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 10,
-            "drop_clicked": true,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
@@ -1355,14 +1355,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 14:46:50",
+        "ts": "2027-01-02 18:46:54",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
-          "chapters": 5,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 3
         }
       },
       "meta": {
@@ -2181,9 +2181,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 15:05:33",
+          "ts": "2027-01-02 18:46:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -2205,13 +2205,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 15:05:33",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "ts": "2027-01-02 18:46:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
@@ -2368,25 +2368,25 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:56",
+        "ts": "2027-01-02 18:46:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 3
         }
       },
       "meta": {
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 2,
-        "coins": 5425,
+        "coins": 5500,
         "cards_total": 6,
         "drops_today": 3,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.22",
+        "last_ip": "77.111.246.21",
         "session_ok": true
       }
     },
@@ -2549,11 +2549,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 15:05:36",
+          "ts": "2027-01-02 18:46:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 3,
             "available": 7
           }
@@ -2571,13 +2571,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 15:05:33",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "ts": "2027-01-02 18:46:52",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
@@ -2723,25 +2723,25 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 11:03:23",
+        "ts": "2027-01-02 18:46:52",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 0,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 3
         }
       },
       "meta": {
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 2,
-        "coins": 5846,
+        "coins": 5921,
         "cards_total": 2,
         "drops_today": 3,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.19",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     }
