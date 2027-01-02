@@ -4157,3 +4157,11 @@
 [2027-01-02 11:51:15] [INFO] [acc_2] Forged 3xD upgrade via GraphQL (left=8).
 [2027-01-02 11:51:15] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5377 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 3
 [2027-01-02 12:35:49] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2027-01-02 13:45:21] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
+[2027-01-02 13:45:26] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4
+[2027-01-02 13:45:33] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 13:45:41] [INFO] [acc_4] Quest done: rate=True, share=False on 3 titles.
+[2027-01-02 13:45:54] [INFO] [acc_4] Quest done: voted 5 times in card contest.
+[2027-01-02 13:45:56] [INFO] [acc_4] Growing MANHUA bookmarks (8 -> 9)...
+[2027-01-02 13:46:03] [INFO] [acc_4] Added MANHUA bookmark: wo-shi-daxian-zun
+[2027-01-02 13:46:15] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4

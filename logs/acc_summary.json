@@ -1,18 +1,18 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 11:51:15",
+  "updated_at": "2027-01-02 13:46:16",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:41:27",
+          "ts": "2027-01-02 13:46:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176821813043620/pages/1",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-            "level": 1,
-            "coins": 5366,
+            "level": 2,
+            "coins": 5403,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -37,11 +37,11 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 10:43:19",
+          "ts": "2027-01-02 13:46:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/wo-shi-daxian-zun",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
               "kaiju-yizuo-shan",
@@ -50,7 +50,8 @@
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
-              "wo-meizou-suiji-yige-xinziye"
+              "wo-meizou-suiji-yige-xinziye",
+              "wo-shi-daxian-zun"
             ]
           }
         },
@@ -160,17 +161,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:41:26",
+          "ts": "2027-01-02 13:46:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176821813043620/pages/1",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 2,
             "available": 8
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 10:43:33",
+          "ts": "2027-01-02 13:46:14",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -193,7 +194,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 10:43:01",
+          "ts": "2027-01-02 13:45:33",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -356,8 +357,8 @@
       "meta": {
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-        "level": 1,
-        "coins": 5366,
+        "level": 2,
+        "coins": 5403,
         "cards_total": 3,
         "drops_today": 2,
         "quests_checked_date": "2027-01-02",
