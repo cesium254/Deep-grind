@@ -4,13 +4,6 @@
   "verified_after_run": true,
   "daily": [
     {
-      "title": "Завершить 3 задания",
-      "done": 2,
-      "target": 3,
-      "completed": false,
-      "action": "passive_or_other"
-    },
-    {
       "title": "Посмотреть 3 аниме эпизода",
       "done": 0,
       "target": 3,
@@ -32,11 +25,11 @@
       "action": "contest_votes"
     },
     {
-      "title": "Расколоть карту",
-      "done": 0,
+      "title": "Завершить 3 задания",
+      "done": 1,
       "target": 1,
-      "completed": false,
-      "action": "forge_split"
+      "completed": true,
+      "action": "passive_or_other"
     },
     {
       "title": "Подписаться на команду",
@@ -44,6 +37,13 @@
       "target": 1,
       "completed": true,
       "action": "subscribe_team"
+    },
+    {
+      "title": "Расколоть карту",
+      "done": 1,
+      "target": 1,
+      "completed": true,
+      "action": "forge_split"
     }
   ],
   "weekly": [
@@ -114,7 +114,7 @@
     },
     {
       "title": "Добавить 20 закладок",
-      "done": 6,
+      "done": 7,
       "target": 20,
       "completed": false,
       "action": "add_bookmark"
@@ -140,7 +140,7 @@
     "like_comments": 0,
     "contest_votes": 5,
     "subscribe_team": 0,
-    "forge_split": 1,
+    "forge_split": 0,
     "add_bookmark": 1
   },
   "quest_actions_today": {
@@ -149,10 +149,10 @@
       "forge_split": 1
     },
     "subscribe_team": 1,
-    "rate_titles": 6,
-    "contest_votes": 5,
+    "rate_titles": 9,
+    "contest_votes": 10,
     "forge_split": 1,
-    "add_bookmark": 2
+    "add_bookmark": 3
   },
   "ignored_quests": [
     "Посмотреть 3 аниме эпизода",
@@ -162,6 +162,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-02 11:04:09",
+  "updated_at": "2027-01-02 14:07:37",
   "version": "3.13"
 }

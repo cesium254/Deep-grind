@@ -114,7 +114,7 @@
     },
     {
       "title": "Добавить 20 закладок",
-      "done": 6,
+      "done": 7,
       "target": 20,
       "completed": false,
       "action": "add_bookmark"
@@ -128,7 +128,7 @@
     },
     {
       "title": "Переплавить карты 12 раз",
-      "done": 1,
+      "done": 3,
       "target": 12,
       "completed": false,
       "action": "passive_or_other"
@@ -147,10 +147,10 @@
     "date": "2027-01-02",
     "_resets": {},
     "subscribe_team": 1,
-    "rate_titles": 6,
-    "contest_votes": 5,
+    "rate_titles": 9,
+    "contest_votes": 10,
     "forge_split": 1,
-    "add_bookmark": 2
+    "add_bookmark": 3
   },
   "ignored_quests": [
     "Посмотреть 3 аниме эпизода",
@@ -160,6 +160,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-02 11:04:11",
+  "updated_at": "2027-01-02 14:07:35",
   "version": "3.13"
 }

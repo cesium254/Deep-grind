@@ -4174,3 +4174,32 @@
 [2027-01-02 13:48:14] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 1, 'add_bookmark': 1}
 [2027-01-02 13:48:16] [INFO] [acc_4] Contest empty after 0 votes; will retry with next 3h farm cycle.
 [2027-01-02 13:48:29] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4
+[2027-01-02 14:06:26] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_8']
+[2027-01-02 14:06:37] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 6 (S:0 A:0 B:2 C:1 D:2 F:1)
+[2027-01-02 14:06:37] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2) | Shards: 1
+[2027-01-02 14:06:38] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5533 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
+[2027-01-02 14:06:38] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5846 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-02 14:06:47] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:06:48] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:06:48] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:06:48] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:06:58] [INFO] [acc_3] Quest done: rate=True, share=False on 3 titles.
+[2027-01-02 14:06:58] [INFO] [acc_1] Quest done: rate=True, share=False on 3 titles.
+[2027-01-02 14:06:59] [INFO] [acc_8] Quest done: rate=True, share=False on 3 titles.
+[2027-01-02 14:06:59] [INFO] [acc_6] Quest done: rate=True, share=False on 3 titles.
+[2027-01-02 14:07:13] [INFO] [acc_3] Quest done: voted 5 times in card contest.
+[2027-01-02 14:07:14] [INFO] [acc_6] Quest done: voted 5 times in card contest.
+[2027-01-02 14:07:14] [INFO] [acc_1] Quest done: voted 5 times in card contest.
+[2027-01-02 14:07:15] [INFO] [acc_8] Quest done: voted 5 times in card contest.
+[2027-01-02 14:07:17] [INFO] [acc_1] Growing MANHUA bookmarks (7 -> 8)...
+[2027-01-02 14:07:17] [INFO] [acc_3] Growing MANHUA bookmarks (7 -> 8)...
+[2027-01-02 14:07:17] [INFO] [acc_6] Growing MANHUA bookmarks (7 -> 8)...
+[2027-01-02 14:07:18] [INFO] [acc_8] Growing MANHUA bookmarks (8 -> 9)...
+[2027-01-02 14:07:24] [INFO] [acc_3] Added MANHUA bookmark: kaiju-yizuo-shan
+[2027-01-02 14:07:24] [INFO] [acc_1] Added MANHUA bookmark: kaiju-yizuo-shan
+[2027-01-02 14:07:25] [INFO] [acc_6] Added MANHUA bookmark: kaiju-yizuo-shan
+[2027-01-02 14:07:26] [INFO] [acc_8] Added MANHUA bookmark: wo-shi-daxian-zun
+[2027-01-02 14:07:36] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5533 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
+[2027-01-02 14:07:37] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 6 (S:0 A:0 B:2 C:1 D:2 F:1)
+[2027-01-02 14:07:38] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5846 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-02 14:07:38] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2) | Shards: 1

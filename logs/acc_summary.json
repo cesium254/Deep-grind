@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 13:48:29",
+  "updated_at": "2027-01-02 14:07:38",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -369,9 +369,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:26:15",
+          "ts": "2027-01-02 14:07:37",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -401,13 +401,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 11:03:53",
+          "ts": "2027-01-02 14:07:24",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -487,9 +488,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:26:15",
+          "ts": "2027-01-02 14:07:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -497,7 +498,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 11:04:06",
+          "ts": "2027-01-02 14:07:36",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -520,7 +521,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 11:03:32",
+          "ts": "2027-01-02 14:06:48",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1052,9 +1053,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:25:05",
+          "ts": "2027-01-02 14:07:38",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594797834232193/pages/12",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -1084,13 +1085,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 11:03:56",
+          "ts": "2027-01-02 14:07:24",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -1170,9 +1172,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:25:04",
+          "ts": "2027-01-02 14:07:38",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594797834232193/pages/12",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
             "used_today": 3,
@@ -1180,14 +1182,13 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 11:04:09",
+          "ts": "2027-01-02 14:07:37",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "forge_split",
               "add_bookmark"
             ]
           }
@@ -1204,14 +1205,13 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 11:03:33",
+          "ts": "2027-01-02 14:06:47",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
@@ -1220,7 +1220,7 @@
               "like_comments": 0,
               "contest_votes": 5,
               "subscribe_team": 0,
-              "forge_split": 1,
+              "forge_split": 0,
               "add_bookmark": 1
             },
             "counts": {
@@ -1746,14 +1746,14 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:26:17",
+          "ts": "2027-01-02 14:07:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 2,
-            "coins": 5458,
+            "coins": 5533,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1778,13 +1778,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 11:03:58",
+          "ts": "2027-01-02 14:07:25",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -1864,17 +1865,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:26:17",
+          "ts": "2027-01-02 14:07:36",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 3,
             "available": 7
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 11:04:11",
+          "ts": "2027-01-02 14:07:35",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1897,7 +1898,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 11:03:34",
+          "ts": "2027-01-02 14:06:48",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2052,7 +2053,7 @@
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 2,
-        "coins": 5458,
+        "coins": 5533,
         "cards_total": 2,
         "drops_today": 2,
         "quests_checked_date": "2027-01-02",
@@ -2392,9 +2393,9 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:26:21",
+          "ts": "2027-01-02 14:07:38",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/1",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
@@ -2424,11 +2425,11 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 11:03:58",
+          "ts": "2027-01-02 14:07:26",
           "ok": true,
-          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
+          "url": "https://senkuro.com/manga/wo-shi-daxian-zun",
           "detail": {
-            "count": 8,
+            "count": 9,
             "slugs": [
               "god-of-martial-arts",
               "kaiju-yizuo-shan",
@@ -2437,7 +2438,8 @@
               "quanzhi-fashi",
               "spare-me-great-lord",
               "trong-sinh-do-thi-tu-tien",
-              "wo-meizou-suiji-yige-xinziye"
+              "wo-meizou-suiji-yige-xinziye",
+              "wo-shi-daxian-zun"
             ]
           }
         },
@@ -2547,17 +2549,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:26:20",
+          "ts": "2027-01-02 14:07:38",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/1",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 2,
             "available": 8
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 11:04:10",
+          "ts": "2027-01-02 14:07:37",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2580,7 +2582,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 11:03:36",
+          "ts": "2027-01-02 14:06:48",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
