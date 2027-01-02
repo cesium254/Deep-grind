@@ -1,26 +1,26 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 18:48:22",
+  "updated_at": "2027-01-02 19:00:18",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 16:51:15",
+          "ts": "2027-01-02 19:00:18",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873949811958191/pages/11",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 2,
             "coins": 5403,
-            "cards_total": 2,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 2,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "shards_total": 4,
@@ -161,9 +161,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 18:26:26",
+          "ts": "2027-01-02 19:00:18",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873949811958191/pages/11",
           "detail": {
             "forged": 0,
             "used_today": 3,
@@ -183,14 +183,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 18:26:24",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463993681764764/pages/2",
+          "ts": "2027-01-02 19:00:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873949811958191/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 5,
-            "drop_clicked": false,
-            "drops_today": 3
+            "title": "ni-tian-xie-shen",
+            "chapters": 10,
+            "drop_clicked": true,
+            "drops_today": 4
           }
         },
         "quests_modal": {
@@ -359,8 +359,8 @@
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 2,
         "coins": 5403,
-        "cards_total": 2,
-        "drops_today": 3,
+        "cards_total": 3,
+        "drops_today": 4,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.246.126",
         "session_ok": true
