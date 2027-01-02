@@ -4041,3 +4041,4 @@
 [2027-01-02 07:42:20] [INFO] [acc_1] (veter) Lv.2 | Coins: 5385 | Cards: 3 (S:0 A:0 B:2 C:0 D:1 F:0) | Shards: 1
 [2027-01-02 07:42:21] [INFO] [acc_7] Forged 3xF upgrade via GraphQL (left=9).
 [2027-01-02 07:42:22] [INFO] [acc_7] (macler) Lv.2 | Coins: 5388 | Cards: 4 (S:0 A:0 B:0 C:2 D:2 F:0) | Shards: 3
+[2027-01-02 07:42:55] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
