@@ -19,7 +19,7 @@
     "acc_8": {
       "slug": "natervibe",
       "level": 2,
-      "coins": 5494,
+      "coins": 5690,
       "cards": {
         "R": 0,
         "S": 0,
@@ -27,32 +27,32 @@
         "B": 0,
         "C": 1,
         "D": 1,
-        "F": 2
+        "F": 1
       },
       "last_drop_ts": 1798820653.1180887,
       "drops_today": 0,
       "drops_target": 4,
       "drops_date": "2027-01-02",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
-      "contest_retry_ts": 0.0,
+      "quests_checked_date": "2027-01-02",
+      "contest_retry_ts": 1798878340.683745,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798820655.0561795,
+      "last_active_ts": 1798867451.7688518,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
       "last_ip": "77.111.246.25",
-      "last_sync_ts": 1798866230.9870427,
+      "last_sync_ts": 1798867451.76885,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 2,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 7,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -63,15 +63,15 @@
         "D": 1,
         "F": 0
       },
-      "forge_crafts_today": 0,
+      "forge_crafts_today": 1,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
         "god-of-martial-arts",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     },
     "acc_5": {
@@ -193,15 +193,15 @@
     "acc_7": {
       "slug": "macler",
       "level": 1,
-      "coins": 5073,
+      "coins": 5269,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 0,
         "C": 2,
-        "D": 2,
-        "F": 0
+        "D": 1,
+        "F": 2
       },
       "last_drop_ts": 1798820653.1596086,
       "drops_today": 0,
@@ -209,24 +209,24 @@
       "drops_date": "2027-01-02",
       "forge_used_today": 0,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
+      "quests_checked_date": "2027-01-02",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798820655.1343558,
+      "last_active_ts": 1798867459.0746348,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
       "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798866234.2052004,
+      "last_sync_ts": 1798867459.0746315,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 3,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 10,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -240,24 +240,24 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     },
     "acc_3": {
       "slug": "vortex",
-      "level": 1,
-      "coins": 5219,
+      "level": 2,
+      "coins": 5415,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 2,
-        "C": 1,
-        "D": 0,
+        "C": 0,
+        "D": 2,
         "F": 0
       },
       "last_drop_ts": 1798820653.8615012,
@@ -266,24 +266,24 @@
       "drops_date": "2027-01-02",
       "forge_used_today": 2,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
-      "contest_retry_ts": 0.0,
+      "quests_checked_date": "2027-01-02",
+      "contest_retry_ts": 1798878336.9063857,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798820661.6629238,
+      "last_active_ts": 1798867443.3516016,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
       "last_ip": "77.111.244.209",
-      "last_sync_ts": 1798866233.2415955,
+      "last_sync_ts": 1798867443.351597,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 3,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 5,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -297,17 +297,17 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     },
     "acc_1": {
       "slug": "veter",
       "level": 1,
-      "coins": 5164,
+      "coins": 5360,
       "cards": {
         "R": 0,
         "S": 0,
@@ -323,24 +323,24 @@
       "drops_date": "2027-01-02",
       "forge_used_today": 3,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
-      "contest_retry_ts": 0.0,
+      "quests_checked_date": "2027-01-02",
+      "contest_retry_ts": 1798878338.8288531,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798820660.555269,
+      "last_active_ts": 1798867443.951826,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798866230.8030233,
+      "last_sync_ts": 1798867443.9518247,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 3,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 5,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -354,17 +354,17 @@
       "forge_crafts_today": 0,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     },
     "acc_2": {
       "slug": "sadly",
       "level": 1,
-      "coins": 5062,
+      "coins": 5258,
       "cards": {
         "R": 0,
         "S": 0,
@@ -372,32 +372,32 @@
         "B": 0,
         "C": 1,
         "D": 2,
-        "F": 2
+        "F": 1
       },
       "last_drop_ts": 1798819933.235342,
       "drops_today": 0,
       "drops_target": 5,
       "drops_date": "2027-01-02",
-      "forge_used_today": 0,
+      "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
+      "quests_checked_date": "2027-01-02",
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798819934.8376498,
+      "last_active_ts": 1798867458.9810033,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798866231.1602123,
+      "last_sync_ts": 1798867458.9810016,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 2,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 10,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -409,20 +409,20 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 0,
+      "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
         "god-of-martial-arts",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     },
     "acc_6": {
       "slug": "forge99",
       "level": 1,
-      "coins": 5106,
+      "coins": 5302,
       "cards": {
         "R": 0,
         "S": 0,
@@ -430,7 +430,7 @@
         "B": 0,
         "C": 1,
         "D": 2,
-        "F": 2
+        "F": 1
       },
       "last_drop_ts": 1798820654.3436933,
       "drops_today": 0,
@@ -438,24 +438,24 @@
       "drops_date": "2027-01-02",
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
-      "quests_checked_date": "2027-01-01",
-      "contest_retry_ts": 0.0,
+      "quests_checked_date": "2027-01-02",
+      "contest_retry_ts": 1798878340.0421522,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798820657.2327929,
+      "last_active_ts": 1798867449.234994,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
       "last_ip": "77.111.246.10",
-      "last_sync_ts": 1798866232.930557,
+      "last_sync_ts": 1798867449.234992,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
+        "_resets": {},
+        "subscribe_team": 1,
         "rate_titles": 3,
-        "share_titles": 3,
-        "add_bookmark": 3,
-        "_resets": {
-          "rate_titles": 1
-        }
+        "contest_votes": 5,
+        "forge_split": 1,
+        "add_bookmark": 1
       },
       "shards": {
         "R": 0,
@@ -467,13 +467,13 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 0,
+      "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "spare-me-great-lord",
-        "ni-tian-xie-shen"
+        "spare-me-great-lord"
       ]
     }
   },

@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 07:22:19",
+  "updated_at": "2027-01-02 07:24:19",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -371,22 +371,22 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:53",
+          "ts": "2027-01-02 07:24:03",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-            "level": 1,
-            "coins": 5219,
-            "cards_total": 3,
+            "level": 2,
+            "coins": 5415,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 2,
-              "C": 1,
-              "D": 0,
+              "C": 0,
+              "D": 2,
               "F": 0
             },
             "shards_total": 0,
@@ -403,12 +403,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:17",
+          "ts": "2027-01-02 07:23:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -487,53 +488,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:24:20",
+          "ts": "2027-01-02 07:24:02",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
-            "forged": 2,
+            "forged": 0,
             "used_today": 2,
             "available": 8
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:21:47",
+          "ts": "2027-01-02 07:24:01",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:24:13",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:54",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:24",
+          "ts": "2027-01-02 07:23:06",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -668,24 +675,24 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 18:07:53",
+        "ts": "2027-01-02 07:22:54",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-        "level": 1,
-        "coins": 5041,
-        "cards_total": 3,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
+        "level": 2,
+        "coins": 5415,
+        "cards_total": 4,
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.209",
         "session_ok": true
       }
@@ -693,15 +700,15 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:51",
+          "ts": "2027-01-02 07:24:18",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 5062,
-            "cards_total": 5,
+            "coins": 5258,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -709,7 +716,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 2
+              "F": 1
             },
             "shards_total": 3,
             "shards": {
@@ -725,13 +732,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:21:42",
+          "ts": "2027-01-02 07:24:01",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -846,53 +854,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:12:14",
+          "ts": "2027-01-02 07:24:18",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/sadly",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 1,
+            "used_today": 1,
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:21:56",
+          "ts": "2027-01-02 07:24:14",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:12:13",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:20",
+          "ts": "2027-01-02 07:23:05",
           "ok": true,
           "url": "https://senkuro.com/users/sadly",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -1018,24 +1032,24 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 17:47:56",
+        "ts": "2027-01-02 07:22:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 5062,
-        "cards_total": 5,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
+        "coins": 5258,
+        "cards_total": 4,
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.210",
         "session_ok": true
       }
@@ -1043,14 +1057,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:50",
+          "ts": "2027-01-02 07:24:03",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 1,
-            "coins": 5164,
+            "coins": 5360,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1075,12 +1089,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:16",
+          "ts": "2027-01-02 07:23:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1159,53 +1174,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:24:19",
+          "ts": "2027-01-02 07:24:03",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 3,
             "available": 7
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:21:47",
+          "ts": "2027-01-02 07:24:02",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:24:14",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:25",
+          "ts": "2027-01-02 07:23:06",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -1340,24 +1361,24 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 18:07:54",
+        "ts": "2027-01-02 07:22:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 1,
-        "coins": 5164,
+        "coins": 5360,
         "cards_total": 2,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.37",
         "session_ok": true
       }
@@ -1731,15 +1752,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:52",
+          "ts": "2027-01-02 07:24:09",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 1,
-            "coins": 5106,
-            "cards_total": 5,
+            "coins": 5302,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1747,7 +1768,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 2
+              "F": 1
             },
             "shards_total": 2,
             "shards": {
@@ -1763,12 +1784,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:23",
+          "ts": "2027-01-02 07:23:52",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1847,53 +1869,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:24:16",
+          "ts": "2027-01-02 07:24:08",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
-            "forged": 0,
+            "forged": 1,
             "used_today": 1,
             "available": 9
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:21:53",
+          "ts": "2027-01-02 07:24:05",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:24:14",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:55",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:32",
+          "ts": "2027-01-02 07:23:08",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -2019,48 +2047,48 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 18:07:53",
+        "ts": "2027-01-02 07:22:55",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 1,
-        "coins": 5106,
-        "cards_total": 5,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.244.210",
+        "coins": 5302,
+        "cards_total": 4,
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
+        "last_ip": "77.111.246.10",
         "session_ok": true
       }
     },
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:54",
+          "ts": "2027-01-02 07:24:19",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 1,
-            "coins": 5073,
-            "cards_total": 4,
+            "coins": 5269,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 2,
-              "D": 2,
-              "F": 0
+              "D": 1,
+              "F": 2
             },
             "shards_total": 3,
             "shards": {
@@ -2076,12 +2104,13 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:02:23",
+          "ts": "2027-01-02 07:24:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen",
+          "url": "https://senkuro.com/manga/god-of-martial-arts",
           "detail": {
-            "count": 5,
+            "count": 6,
             "slugs": [
+              "god-of-martial-arts",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -2160,9 +2189,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:24:14",
+          "ts": "2027-01-02 07:24:18",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/macler",
           "detail": {
             "forged": 0,
             "used_today": 0,
@@ -2170,43 +2199,49 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:21:56",
+          "ts": "2027-01-02 07:24:17",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:24:13",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:56",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:34",
+          "ts": "2027-01-02 07:23:08",
           "ok": true,
           "url": "https://senkuro.com/users/macler",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -2341,40 +2376,40 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 18:07:58",
+        "ts": "2027-01-02 07:22:56",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
         "level": 1,
-        "coins": 5073,
-        "cards_total": 4,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.126",
+        "coins": 5269,
+        "cards_total": 5,
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
+        "last_ip": "77.111.246.26",
         "session_ok": true
       }
     },
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:50",
+          "ts": "2027-01-02 07:24:11",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 2,
-            "coins": 5494,
-            "cards_total": 4,
+            "coins": 5690,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2382,7 +2417,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 2
+              "F": 1
             },
             "shards_total": 2,
             "shards": {
@@ -2398,13 +2433,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:21:53",
+          "ts": "2027-01-02 07:23:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -2519,53 +2555,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 18:24:14",
+          "ts": "2027-01-02 07:24:11",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 1,
+            "used_today": 1,
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:22:06",
+          "ts": "2027-01-02 07:24:07",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 18:24:13",
-          "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "ts": "2027-01-02 07:22:52",
+          "ok": false,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 0,
-            "drop_clicked": true,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 13,
+            "drop_clicked": false,
+            "drops_today": 0
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:21:33",
+          "ts": "2027-01-02 07:23:03",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -2691,25 +2733,25 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 18:07:58",
+        "ts": "2027-01-02 07:22:52",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/7",
+        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
         "detail": {
-          "title": "trong-sinh-do-thi-tu-tien",
-          "chapters": 15,
+          "title": "ni-tian-xie-shen",
+          "chapters": 13,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 0
         }
       },
       "meta": {
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 2,
-        "coins": 5494,
-        "cards_total": 4,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.14",
+        "coins": 5690,
+        "cards_total": 3,
+        "drops_today": 0,
+        "quests_checked_date": "2027-01-02",
+        "last_ip": "77.111.246.25",
         "session_ok": true
       }
     }

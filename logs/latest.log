@@ -3959,3 +3959,65 @@
 [2027-01-02 07:22:09] [INFO] [acc_4] Forged 3xF upgrade via GraphQL (left=9).
 [2027-01-02 07:22:11] [INFO] [acc_4] (longer) Lv.1 | Coins: 5247 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 4
 [2027-01-02 07:22:19] [INFO] [acc_5] (sunni) Lv.1 | Coins: 5313 | Cards: 6 (S:0 A:0 B:0 C:2 D:2 F:2) | Shards: 2
+[2027-01-02 07:22:52] [INFO] [acc_8] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/4).
+[2027-01-02 07:22:53] [INFO] [acc_2] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2027-01-02 07:22:53] [INFO] [acc_1] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/4).
+[2027-01-02 07:22:54] [INFO] [acc_3] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2027-01-02 07:22:55] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:22:55] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:22:55] [INFO] [acc_6] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/4).
+[2027-01-02 07:22:56] [INFO] [acc_7] Farming cycle done (title=ni-tian-xie-shen, chapters=13, drop_clicked=False, drops_today=0/5).
+[2027-01-02 07:22:56] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:22:57] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:22:58] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:22:58] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 07:23:03] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:05] [INFO] [acc_2] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:06] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:06] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:08] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:08] [INFO] [acc_7] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:23:10] [INFO] [acc_8] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:11] [INFO] [acc_2] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:12] [INFO] [acc_3] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:13] [INFO] [acc_1] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:15] [INFO] [acc_7] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:16] [INFO] [acc_6] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:23:20] [INFO] [acc_8] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:20] [INFO] [acc_2] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:22] [INFO] [acc_3] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:22] [INFO] [acc_1] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:24] [INFO] [acc_7] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:25] [INFO] [acc_6] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:23:36] [INFO] [acc_3] Contest empty after 5 votes; will retry with next 3h farm cycle.
+[2027-01-02 07:23:38] [INFO] [acc_3] Split 1xC card via GraphQL for quest.
+[2027-01-02 07:23:38] [INFO] [acc_1] Contest empty after 5 votes; will retry with next 3h farm cycle.
+[2027-01-02 07:23:40] [INFO] [acc_6] Contest empty after 5 votes; will retry with next 3h farm cycle.
+[2027-01-02 07:23:40] [INFO] [acc_8] Contest empty after 7 votes; will retry with next 3h farm cycle.
+[2027-01-02 07:23:41] [INFO] [acc_3] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-02 07:23:41] [INFO] [acc_6] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:23:41] [INFO] [acc_8] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:23:42] [INFO] [acc_1] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-02 07:23:44] [INFO] [acc_6] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-02 07:23:45] [INFO] [acc_8] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-02 07:23:48] [INFO] [acc_3] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-02 07:23:49] [INFO] [acc_2] Quest done: voted 10 times in card contest.
+[2027-01-02 07:23:50] [INFO] [acc_2] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:23:51] [INFO] [acc_1] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-02 07:23:52] [INFO] [acc_6] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-02 07:23:52] [INFO] [acc_7] Quest done: voted 10 times in card contest.
+[2027-01-02 07:23:53] [INFO] [acc_7] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:23:53] [INFO] [acc_8] Added MANHUA bookmark: martial-god-asura
+[2027-01-02 07:23:54] [INFO] [acc_2] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-02 07:23:55] [INFO] [acc_7] Growing MANHUA bookmarks (5 -> 6)...
+[2027-01-02 07:24:01] [INFO] [acc_2] Added MANHUA bookmark: martial-god-asura
+[2027-01-02 07:24:03] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5415 | Cards: 4 (S:0 A:0 B:2 C:0 D:2 F:0)
+[2027-01-02 07:24:03] [INFO] [acc_1] (veter) Lv.1 | Coins: 5360 | Cards: 2 (S:0 A:0 B:2 C:0 D:0 F:0) | Shards: 1
+[2027-01-02 07:24:04] [INFO] [acc_7] Added MANHUA bookmark: god-of-martial-arts
+[2027-01-02 07:24:08] [INFO] [acc_6] Forged 3xF upgrade via GraphQL (left=9).
+[2027-01-02 07:24:09] [INFO] [acc_6] (forge99) Lv.1 | Coins: 5302 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 2
+[2027-01-02 07:24:10] [INFO] [acc_8] Forged 3xF upgrade via GraphQL (left=9).
+[2027-01-02 07:24:11] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5690 | Cards: 3 (S:0 A:0 B:0 C:1 D:1 F:1) | Shards: 2
+[2027-01-02 07:24:18] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=9).
+[2027-01-02 07:24:18] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5258 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 3
+[2027-01-02 07:24:19] [INFO] [acc_7] (macler) Lv.1 | Coins: 5269 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 3
