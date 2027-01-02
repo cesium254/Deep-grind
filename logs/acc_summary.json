@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 14:12:54",
+  "updated_at": "2027-01-02 14:46:53",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1172,13 +1172,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 14:12:50",
+          "ts": "2027-01-02 14:46:53",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
-            "used_today": 3,
-            "available": 7
+            "used_today": 0,
+            "available": 10
           }
         },
         "quests_done": {
@@ -1194,13 +1194,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:25:03",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594797834232193/pages/12",
+          "ts": "2027-01-02 14:46:50",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 14,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
             "drops_today": 2
           }
         },
@@ -1355,14 +1355,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 11:03:20",
+        "ts": "2027-01-02 14:46:50",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176811226620324/pages/11",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992540914076/pages/2",
         "detail": {
-          "title": "quanzhi-fashi",
-          "chapters": 1,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 2
         }
       },
       "meta": {
