@@ -4316,3 +4316,6 @@
 [2027-01-02 18:07:26] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
 [2027-01-02 18:26:24] [INFO] [acc_4] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=3/5).
 [2027-01-02 18:26:26] [INFO] [acc_4] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 18:26:59] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_7', 'acc_8']
+[2027-01-02 18:27:00] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
+[2027-01-02 18:27:24] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.21
