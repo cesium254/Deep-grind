@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 11:41:27",
+  "updated_at": "2027-01-02 11:47:49",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1379,23 +1379,23 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:23:59",
+          "ts": "2027-01-02 11:47:49",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/2",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 2,
             "coins": 5432,
-            "cards_total": 6,
+            "cards_total": 1,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
-              "B": 0,
-              "C": 2,
-              "D": 2,
-              "F": 2
+              "B": 1,
+              "C": 0,
+              "D": 0,
+              "F": 0
             },
             "shards_total": 2,
             "shards": {
@@ -1533,13 +1533,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:27:20",
+          "ts": "2027-01-02 11:47:48",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/2",
           "detail": {
-            "forged": 0,
-            "used_today": 1,
-            "available": 9
+            "forged": 3,
+            "used_today": 4,
+            "available": 6
           }
         },
         "quests_done": {
@@ -1557,14 +1557,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:27:17",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
+          "ts": "2027-01-02 11:47:38",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176814363959716/pages/11",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 7,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "quanzhi-fashi",
+            "chapters": 4,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -1735,8 +1735,8 @@
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 2,
         "coins": 5432,
-        "cards_total": 6,
-        "drops_today": 1,
+        "cards_total": 1,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.209",
         "session_ok": true

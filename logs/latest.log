@@ -4145,3 +4145,9 @@
 [2027-01-02 11:41:26] [INFO] [acc_4] Forged 3xF upgrade via GraphQL (left=8).
 [2027-01-02 11:41:27] [INFO] [acc_4] (longer) Lv.1 | Coins: 5366 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4
 [2027-01-02 11:42:01] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_5']
+[2027-01-02 11:47:38] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2027-01-02 11:47:38] [INFO] [acc_5] Farming cycle done (title=quanzhi-fashi, chapters=4, drop_clicked=True, drops_today=2/4).
+[2027-01-02 11:47:42] [INFO] [acc_5] Forged 3xF upgrade via GraphQL (left=8).
+[2027-01-02 11:47:45] [INFO] [acc_5] Forged 3xD upgrade via GraphQL (left=7).
+[2027-01-02 11:47:48] [INFO] [acc_5] Forged 3xC upgrade via GraphQL (left=6).
+[2027-01-02 11:47:49] [INFO] [acc_5] (sunni) Lv.2 | Coins: 5432 | Cards: 1 (S:0 A:0 B:1 C:0 D:0 F:0) | Shards: 2
