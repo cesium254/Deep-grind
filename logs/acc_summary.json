@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 18:26:26",
+  "updated_at": "2027-01-02 18:27:59",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -1053,9 +1053,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:19:18",
+          "ts": "2027-01-02 18:27:59",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874002458861999/pages/10",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -2064,14 +2064,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:05:34",
+          "ts": "2027-01-02 18:27:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 2,
-            "coins": 5425,
+            "coins": 5500,
             "cards_total": 6,
             "cards": {
               "R": 0,
@@ -2393,14 +2393,14 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:05:37",
+          "ts": "2027-01-02 18:27:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 2,
-            "coins": 5846,
+            "coins": 5921,
             "cards_total": 2,
             "cards": {
               "R": 0,

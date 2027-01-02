@@ -4319,3 +4319,7 @@
 [2027-01-02 18:26:59] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_7', 'acc_8']
 [2027-01-02 18:27:00] [INFO] [acc_1] Opera VPN ready (NL-244) on :18082 -> IP 77.111.244.37
 [2027-01-02 18:27:24] [INFO] [acc_7] Opera VPN ready (AM #1) on :18088 -> IP 77.111.246.21
+[2027-01-02 18:27:51] [INFO] [acc_8] Opera VPN ready (AM #1) on :18089 -> IP 77.111.246.10
+[2027-01-02 18:27:58] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5921 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
+[2027-01-02 18:27:58] [INFO] [acc_7] (macler) Lv.2 | Coins: 5500 | Cards: 6 (S:0 A:0 B:0 C:2 D:2 F:2) | Shards: 3
+[2027-01-02 18:27:59] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 6 (S:0 A:0 B:2 C:0 D:2 F:2) | Shards: 1
