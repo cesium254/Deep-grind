@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 15:19:18",
+  "updated_at": "2027-01-02 15:25:50",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -696,23 +696,23 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:07:25",
+          "ts": "2027-01-02 15:25:20",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 2,
             "coins": 5414,
-            "cards_total": 4,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 2,
-              "D": 0,
-              "F": 2
+              "D": 1,
+              "F": 0
             },
             "shards_total": 3,
             "shards": {
@@ -850,13 +850,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:51:15",
+          "ts": "2027-01-02 15:25:19",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176809246908836/pages/1",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
           "detail": {
             "forged": 1,
-            "used_today": 2,
-            "available": 8
+            "used_today": 3,
+            "available": 7
           }
         },
         "quests_done": {
@@ -874,14 +874,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:51:11",
+          "ts": "2027-01-02 15:25:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176808693260708/pages/10",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 8,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 3
           }
         },
         "quests_modal": {
@@ -1041,10 +1041,10 @@
       "meta": {
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-        "level": 1,
-        "coins": 5377,
-        "cards_total": 4,
-        "drops_today": 2,
+        "level": 2,
+        "coins": 5414,
+        "cards_total": 3,
+        "drops_today": 3,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.210",
         "session_ok": true
@@ -1380,15 +1380,15 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:07:26",
+          "ts": "2027-01-02 15:25:50",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/12",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 2,
             "coins": 5469,
-            "cards_total": 1,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1396,7 +1396,7 @@
               "B": 1,
               "C": 0,
               "D": 0,
-              "F": 0
+              "F": 1
             },
             "shards_total": 2,
             "shards": {
@@ -1534,11 +1534,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:47:48",
+          "ts": "2027-01-02 15:25:49",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/2",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/12",
           "detail": {
-            "forged": 3,
+            "forged": 0,
             "used_today": 4,
             "available": 6
           }
@@ -1558,14 +1558,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:47:38",
+          "ts": "2027-01-02 15:25:48",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176814363959716/pages/11",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/12",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 4,
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
             "drop_clicked": true,
-            "drops_today": 2
+            "drops_today": 3
           }
         },
         "quests_modal": {
@@ -1735,9 +1735,9 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 2,
-        "coins": 5432,
-        "cards_total": 1,
-        "drops_today": 2,
+        "coins": 5469,
+        "cards_total": 2,
+        "drops_today": 3,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.209",
         "session_ok": true

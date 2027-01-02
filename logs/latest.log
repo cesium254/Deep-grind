@@ -4287,3 +4287,10 @@
 [2027-01-02 15:19:16] [INFO] [acc_1] Collected card drop (2-stage verified)!
 [2027-01-02 15:19:16] [INFO] [acc_1] Farming cycle done (title=ni-tian-xie-shen, chapters=10, drop_clicked=True, drops_today=3/4).
 [2027-01-02 15:19:18] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 6 (S:0 A:0 B:2 C:0 D:2 F:2) | Shards: 1
+[2027-01-02 15:25:15] [INFO] [acc_2] Collected card drop (2-stage verified)!
+[2027-01-02 15:25:15] [INFO] [acc_2] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=3/5).
+[2027-01-02 15:25:19] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=7).
+[2027-01-02 15:25:20] [INFO] [acc_2] (sadly) Lv.2 | Coins: 5414 | Cards: 3 (S:0 A:0 B:0 C:2 D:1 F:0) | Shards: 3
+[2027-01-02 15:25:48] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2027-01-02 15:25:48] [INFO] [acc_5] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=3/4).
+[2027-01-02 15:25:50] [INFO] [acc_5] (sunni) Lv.2 | Coins: 5469 | Cards: 2 (S:0 A:0 B:1 C:0 D:0 F:1) | Shards: 2
