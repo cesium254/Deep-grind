@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 07:24:19",
+  "updated_at": "2027-01-02 07:42:22",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -371,15 +371,15 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:03",
+          "ts": "2027-01-02 07:42:19",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 2,
-            "coins": 5415,
-            "cards_total": 4,
+            "coins": 5534,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -387,7 +387,7 @@
               "B": 2,
               "C": 0,
               "D": 2,
-              "F": 0
+              "F": 1
             },
             "shards_total": 0,
             "shards": {
@@ -488,9 +488,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:02",
+          "ts": "2027-01-02 07:42:18",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -512,14 +512,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:54",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -689,9 +689,9 @@
         "slug": "vortex",
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 2,
-        "coins": 5415,
-        "cards_total": 4,
-        "drops_today": 0,
+        "coins": 5534,
+        "cards_total": 5,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.209",
         "session_ok": true
@@ -700,15 +700,15 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:18",
+          "ts": "2027-01-02 07:42:20",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
             "level": 1,
-            "coins": 5258,
-            "cards_total": 4,
+            "coins": 5377,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -716,7 +716,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 3,
             "shards": {
@@ -854,11 +854,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:18",
+          "ts": "2027-01-02 07:42:19",
           "ok": true,
-          "url": "https://senkuro.com/users/sadly",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
@@ -878,14 +878,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:53",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:18",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1046,9 +1046,9 @@
         "slug": "sadly",
         "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
         "level": 1,
-        "coins": 5258,
-        "cards_total": 4,
-        "drops_today": 0,
+        "coins": 5377,
+        "cards_total": 5,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.210",
         "session_ok": true
@@ -1057,22 +1057,22 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:03",
+          "ts": "2027-01-02 07:42:20",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
-            "level": 1,
-            "coins": 5360,
-            "cards_total": 2,
+            "level": 2,
+            "coins": 5385,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 2,
               "C": 0,
-              "D": 0,
+              "D": 1,
               "F": 0
             },
             "shards_total": 1,
@@ -1174,9 +1174,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:03",
+          "ts": "2027-01-02 07:42:20",
           "ok": true,
-          "url": "https://senkuro.com/users/veter",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "forged": 0,
             "used_today": 3,
@@ -1198,14 +1198,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:53",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:19",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -1374,10 +1374,10 @@
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
-        "level": 1,
-        "coins": 5360,
-        "cards_total": 2,
-        "drops_today": 0,
+        "level": 2,
+        "coins": 5385,
+        "cards_total": 3,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.37",
         "session_ok": true
@@ -1752,15 +1752,15 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:09",
+          "ts": "2027-01-02 07:42:17",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-            "level": 1,
-            "coins": 5302,
-            "cards_total": 4,
+            "level": 2,
+            "coins": 5458,
+            "cards_total": 5,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1768,7 +1768,7 @@
               "B": 0,
               "C": 1,
               "D": 2,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -1869,11 +1869,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:08",
+          "ts": "2027-01-02 07:42:17",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
@@ -1893,14 +1893,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:55",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:16",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2060,10 +2060,10 @@
       "meta": {
         "slug": "forge99",
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-        "level": 1,
-        "coins": 5302,
-        "cards_total": 4,
-        "drops_today": 0,
+        "level": 2,
+        "coins": 5458,
+        "cards_total": 5,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.246.10",
         "session_ok": true
@@ -2072,23 +2072,23 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:19",
+          "ts": "2027-01-02 07:42:22",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-            "level": 1,
-            "coins": 5269,
-            "cards_total": 5,
+            "level": 2,
+            "coins": 5388,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 2,
-              "D": 1,
-              "F": 2
+              "D": 2,
+              "F": 0
             },
             "shards_total": 3,
             "shards": {
@@ -2189,13 +2189,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:18",
+          "ts": "2027-01-02 07:42:21",
           "ok": true,
-          "url": "https://senkuro.com/users/macler",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 1,
+            "used_today": 1,
+            "available": 9
           }
         },
         "quests_done": {
@@ -2213,14 +2213,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:56",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2389,10 +2389,10 @@
       "meta": {
         "slug": "macler",
         "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-        "level": 1,
-        "coins": 5269,
-        "cards_total": 5,
-        "drops_today": 0,
+        "level": 2,
+        "coins": 5388,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.246.26",
         "session_ok": true
@@ -2401,15 +2401,15 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:24:11",
+          "ts": "2027-01-02 07:42:18",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 2,
-            "coins": 5690,
-            "cards_total": 3,
+            "coins": 5846,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
@@ -2417,7 +2417,7 @@
               "B": 0,
               "C": 1,
               "D": 1,
-              "F": 1
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -2555,11 +2555,11 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:24:11",
+          "ts": "2027-01-02 07:42:18",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
@@ -2579,14 +2579,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:22:52",
-          "ok": false,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+          "ts": "2027-01-02 07:42:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 13,
-            "drop_clicked": false,
-            "drops_today": 0
+            "title": "spare-me-great-lord",
+            "chapters": 2,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
@@ -2747,9 +2747,9 @@
         "slug": "natervibe",
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 2,
-        "coins": 5690,
-        "cards_total": 3,
-        "drops_today": 0,
+        "coins": 5846,
+        "cards_total": 4,
+        "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.246.25",
         "session_ok": true
