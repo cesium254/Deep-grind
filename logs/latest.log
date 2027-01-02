@@ -4348,3 +4348,4 @@
 [2027-01-02 19:07:21] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 19:07:22] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 19:07:22] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 19:07:56] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_7', 'acc_8']
