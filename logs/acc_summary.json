@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 18:46:56",
+  "updated_at": "2027-01-02 18:48:22",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -369,9 +369,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:40:19",
+          "ts": "2027-01-02 18:48:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874002458861999/pages/10",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -696,9 +696,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:25:20",
+          "ts": "2027-01-02 18:48:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -1380,14 +1380,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:25:50",
+          "ts": "2027-01-02 18:48:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/12",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 2,
-            "coins": 5469,
+            "coins": 5544,
             "cards_total": 2,
             "cards": {
               "R": 0,
@@ -1746,9 +1746,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:40:17",
+          "ts": "2027-01-02 18:48:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85874002458861999/pages/10",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
