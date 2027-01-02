@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 14:46:53",
+  "updated_at": "2027-01-02 14:47:40",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -2064,9 +2064,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:26:08",
+          "ts": "2027-01-02 14:47:40",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176822316360100/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
