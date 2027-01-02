@@ -4173,3 +4173,4 @@
 [2027-01-02 13:48:01] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
 [2027-01-02 13:48:14] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 1, 'add_bookmark': 1}
 [2027-01-02 13:48:16] [INFO] [acc_4] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2027-01-02 13:48:29] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4
