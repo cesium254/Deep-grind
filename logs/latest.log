@@ -4165,3 +4165,8 @@
 [2027-01-02 13:45:56] [INFO] [acc_4] Growing MANHUA bookmarks (8 -> 9)...
 [2027-01-02 13:46:03] [INFO] [acc_4] Added MANHUA bookmark: wo-shi-daxian-zun
 [2027-01-02 13:46:15] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4
+[2027-01-02 13:46:48] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
+[2027-01-02 13:47:01] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 3, 'add_bookmark': 1}
+[2027-01-02 13:47:05] [INFO] [acc_4] Quest done: rate=True, share=False on 1 titles.
+[2027-01-02 13:47:15] [INFO] [acc_4] Quest done: voted 3 times in card contest.
+[2027-01-02 13:47:28] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 4

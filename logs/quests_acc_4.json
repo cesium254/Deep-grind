@@ -19,7 +19,7 @@
     },
     {
       "title": "Проголосовать за 10 карт",
-      "done": 5,
+      "done": 9,
       "target": 10,
       "completed": false,
       "action": "contest_votes"
@@ -114,7 +114,7 @@
     },
     {
       "title": "Добавить 20 закладок",
-      "done": 8,
+      "done": 9,
       "target": 20,
       "completed": false,
       "action": "add_bookmark"
@@ -136,19 +136,19 @@
   ],
   "plan_today": {
     "share_titles": 0,
-    "rate_titles": 3,
+    "rate_titles": 1,
     "like_comments": 0,
-    "contest_votes": 5,
+    "contest_votes": 3,
     "subscribe_team": 0,
     "forge_split": 0,
-    "add_bookmark": 1
+    "add_bookmark": 0
   },
   "quest_actions_today": {
     "date": "2027-01-02",
     "_resets": {},
     "subscribe_team": 1,
-    "rate_titles": 9,
-    "contest_votes": 12,
+    "rate_titles": 10,
+    "contest_votes": 15,
     "forge_split": 1,
     "add_bookmark": 3
   },
@@ -160,6 +160,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-02 13:46:14",
+  "updated_at": "2027-01-02 13:47:27",
   "version": "3.13"
 }

@@ -1,11 +1,11 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 13:46:16",
+  "updated_at": "2027-01-02 13:47:29",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 13:46:15",
+          "ts": "2027-01-02 13:47:28",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -161,7 +161,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 13:46:15",
+          "ts": "2027-01-02 13:47:28",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -171,7 +171,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 13:46:14",
+          "ts": "2027-01-02 13:47:27",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -194,7 +194,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 13:45:33",
+          "ts": "2027-01-02 13:47:01",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -207,7 +207,7 @@
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 5,
+              "contest_votes": 3,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
