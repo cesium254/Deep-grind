@@ -77,8 +77,8 @@
     },
     "acc_5": {
       "slug": "sunni",
-      "level": 1,
-      "coins": 5313,
+      "level": 2,
+      "coins": 5432,
       "cards": {
         "R": 0,
         "S": 0,
@@ -98,11 +98,11 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798867339.1197405,
+      "last_active_ts": 1798879376.772706,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
       "last_ip": "77.111.246.126",
-      "last_sync_ts": 1798867339.1197386,
-      "next_retry_ts": 0.0,
+      "last_sync_ts": 1798878239.7750137,
+      "next_retry_ts": 1798879975.8387926,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-02",
@@ -125,6 +125,7 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "martial-god-asura",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
@@ -136,7 +137,7 @@
     "acc_4": {
       "slug": "longer",
       "level": 1,
-      "coins": 5247,
+      "coins": 5366,
       "cards": {
         "R": 0,
         "S": 0,
@@ -153,23 +154,23 @@
       "forge_used_today": 1,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2027-01-02",
-      "contest_retry_ts": 1798878224.7281463,
+      "contest_retry_ts": 1798890310.416133,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798867331.054326,
+      "last_active_ts": 1798879414.5284562,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
       "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798867331.0543237,
+      "last_sync_ts": 1798879414.5284543,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-02",
         "_resets": {},
         "subscribe_team": 1,
-        "rate_titles": 3,
+        "rate_titles": 6,
         "contest_votes": 7,
         "forge_split": 1,
-        "add_bookmark": 1
+        "add_bookmark": 2
       },
       "shards": {
         "R": 0,
@@ -183,12 +184,13 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "spare-me-great-lord",
+        "martial-god-asura",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "god-of-martial-arts",
-        "spare-me-great-lord"
+        "god-of-martial-arts"
       ]
     },
     "acc_7": {

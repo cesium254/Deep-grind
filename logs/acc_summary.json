@@ -1,13 +1,13 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 10:23:59",
+  "updated_at": "2027-01-02 10:43:34",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:23:58",
+          "ts": "2027-01-02 10:43:34",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -37,13 +37,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 07:21:55",
+          "ts": "2027-01-02 10:43:19",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -159,59 +160,55 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:22:10",
+          "ts": "2027-01-02 10:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 1,
             "available": 9
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 07:22:06",
+          "ts": "2027-01-02 10:43:33",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:21:03",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873596198642095/pages/11",
+          "ts": "2027-01-02 10:42:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 07:21:10",
+          "ts": "2027-01-02 10:43:01",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 10,
-              "subscribe_team": 1,
-              "forge_split": 1,
+              "contest_votes": 5,
+              "subscribe_team": 0,
+              "forge_split": 0,
               "add_bookmark": 1
             },
             "counts": {
@@ -346,21 +343,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 21:13:37",
+        "ts": "2027-01-02 10:42:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
+          "title": "spare-me-great-lord",
           "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 5247,
+        "coins": 5366,
         "cards_total": 4,
         "drops_today": 1,
         "quests_checked_date": "2027-01-02",
@@ -1540,9 +1537,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:22:18",
+          "ts": "2027-01-02 10:42:56",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1564,13 +1561,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:21:03",
-          "ok": true,
-          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873596198642095/pages/11",
+          "ts": "2027-01-02 10:42:53",
+          "ok": false,
+          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
           "detail": {
-            "title": "ni-tian-xie-shen",
-            "chapters": 11,
-            "drop_clicked": true,
+            "title": "spare-me-great-lord",
+            "chapters": 4,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1727,21 +1724,21 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-01 21:13:48",
+        "ts": "2027-01-02 10:42:53",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
+        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
         "detail": {
-          "title": "wo-meizou-suiji-yige-xinziye",
+          "title": "spare-me-great-lord",
           "chapters": 4,
           "drop_clicked": false,
-          "drops_today": 2
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-        "level": 1,
-        "coins": 5313,
+        "level": 2,
+        "coins": 5432,
         "cards_total": 6,
         "drops_today": 1,
         "quests_checked_date": "2027-01-02",
