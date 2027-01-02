@@ -145,24 +145,24 @@
         "A": 0,
         "B": 0,
         "C": 1,
-        "D": 1,
-        "F": 2
+        "D": 2,
+        "F": 0
       },
-      "last_drop_ts": 1798867263.3530774,
-      "drops_today": 1,
+      "last_drop_ts": 1798882883.356798,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2027-01-02",
-      "forge_used_today": 1,
+      "forge_used_today": 2,
       "forge_reset_ts": 0.0,
       "quests_checked_date": "2027-01-02",
       "contest_retry_ts": 1798890310.416133,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798880605.274438,
+      "last_active_ts": 1798882887.3224745,
       "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
-      "last_ip": "77.111.246.14",
-      "last_sync_ts": 1798879414.5284543,
-      "next_retry_ts": 1798881204.0968988,
+      "last_ip": "77.111.246.21",
+      "last_sync_ts": 1798882887.3224735,
+      "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
         "date": "2027-01-02",
@@ -183,16 +183,16 @@
         "F": 0
       },
       "toolbar_miss_counts": {},
-      "forge_crafts_today": 1,
+      "forge_crafts_today": 2,
       "cached_bookmarks": [
+        "god-of-martial-arts",
         "kaiju-yizuo-shan",
         "spare-me-great-lord",
         "martial-god-asura",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi",
-        "god-of-martial-arts"
+        "quanzhi-fashi"
       ]
     },
     "acc_7": {
