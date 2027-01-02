@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 11:04:13",
+  "updated_at": "2027-01-02 11:08:17",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -694,9 +694,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:20",
+          "ts": "2027-01-02 11:08:16",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -2062,14 +2062,14 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:22",
+          "ts": "2027-01-02 11:08:17",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
             "level": 2,
-            "coins": 5388,
+            "coins": 5425,
             "cards_total": 4,
             "cards": {
               "R": 0,
