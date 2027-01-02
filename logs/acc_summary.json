@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 16:51:15",
+  "updated_at": "2027-01-02 18:26:26",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -161,9 +161,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 16:51:14",
+          "ts": "2027-01-02 18:26:26",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 3,
@@ -183,13 +183,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 15:05:02",
-          "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593381551989121/pages/12",
+          "ts": "2027-01-02 18:26:24",
+          "ok": false,
+          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463993681764764/pages/2",
           "detail": {
-            "title": "trong-sinh-do-thi-tu-tien",
-            "chapters": 15,
-            "drop_clicked": true,
+            "title": "wo-meizou-suiji-yige-xinziye",
+            "chapters": 5,
+            "drop_clicked": false,
             "drops_today": 3
           }
         },
@@ -344,14 +344,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 11:03:21",
+        "ts": "2027-01-02 18:26:24",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
+        "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463993681764764/pages/2",
         "detail": {
-          "title": "god-of-martial-arts",
-          "chapters": 0,
+          "title": "wo-meizou-suiji-yige-xinziye",
+          "chapters": 5,
           "drop_clicked": false,
-          "drops_today": 1
+          "drops_today": 3
         }
       },
       "meta": {
