@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 13:47:29",
+  "updated_at": "2027-01-02 13:48:14",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -194,7 +194,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 13:47:01",
+          "ts": "2027-01-02 13:48:14",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -207,7 +207,7 @@
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 3,
+              "contest_votes": 1,
               "subscribe_team": 0,
               "forge_split": 0,
               "add_bookmark": 1
