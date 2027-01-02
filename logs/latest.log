@@ -4308,3 +4308,8 @@
 [2027-01-02 15:40:17] [INFO] [acc_3] Farming cycle done (title=ni-tian-xie-shen, chapters=10, drop_clicked=True, drops_today=3/5).
 [2027-01-02 15:40:17] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5533 | Cards: 3 (S:0 A:0 B:0 C:2 D:0 F:1) | Shards: 2
 [2027-01-02 15:40:19] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 7 (S:0 A:0 B:2 C:1 D:2 F:2)
+[2027-01-02 16:50:24] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
+[2027-01-02 16:50:48] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.126
+[2027-01-02 16:50:59] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 1, 'add_bookmark': 1}
+[2027-01-02 16:51:02] [INFO] [acc_4] Contest empty after 0 votes; will retry with next 3h farm cycle.
+[2027-01-02 16:51:15] [INFO] [acc_4] (longer) Lv.2 | Coins: 5403 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 4

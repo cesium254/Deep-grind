@@ -1,13 +1,13 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 15:40:19",
+  "updated_at": "2027-01-02 16:51:15",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 15:05:06",
+          "ts": "2027-01-02 16:51:15",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/1",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
@@ -161,17 +161,17 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 15:05:06",
+          "ts": "2027-01-02 16:51:14",
           "ok": true,
-          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74593382004973953/pages/1",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 1,
+            "forged": 0,
             "used_today": 3,
             "available": 7
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 13:48:28",
+          "ts": "2027-01-02 16:51:14",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -194,7 +194,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 13:48:14",
+          "ts": "2027-01-02 16:50:59",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
@@ -362,7 +362,7 @@
         "cards_total": 2,
         "drops_today": 3,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.21",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
