@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 10:44:25",
+  "updated_at": "2027-01-02 11:04:13",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -160,9 +160,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 10:43:33",
+          "ts": "2027-01-02 11:03:25",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -182,12 +182,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 10:42:53",
+          "ts": "2027-01-02 11:03:21",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
+            "title": "god-of-martial-arts",
+            "chapters": 0,
             "drop_clicked": false,
             "drops_today": 1
           }
@@ -343,12 +343,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 10:42:53",
+        "ts": "2027-01-02 11:03:21",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "god-of-martial-arts",
+          "chapters": 0,
           "drop_clicked": false,
           "drops_today": 1
         }
@@ -368,9 +368,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:44:22",
+          "ts": "2027-01-02 11:04:08",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -400,13 +400,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 07:23:48",
+          "ts": "2027-01-02 11:03:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -485,9 +486,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:42:18",
+          "ts": "2027-01-02 11:04:07",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/users/vortex",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -495,49 +496,45 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 07:24:01",
+          "ts": "2027-01-02 11:04:06",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:42:17",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "ts": "2027-01-02 11:03:20",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/11",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 0,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 07:23:06",
+          "ts": "2027-01-02 11:03:32",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 10,
-              "subscribe_team": 1,
-              "forge_split": 1,
+              "contest_votes": 5,
+              "subscribe_team": 0,
+              "forge_split": 0,
               "add_bookmark": 1
             },
             "counts": {
@@ -672,14 +669,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:54",
+        "ts": "2027-01-02 11:03:20",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/11",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "quanzhi-fashi",
+          "chapters": 0,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1054,23 +1051,23 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:44:23",
+          "ts": "2027-01-02 11:04:10",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 2,
             "coins": 5460,
-            "cards_total": 3,
+            "cards_total": 4,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 2,
               "C": 0,
-              "D": 1,
-              "F": 0
+              "D": 0,
+              "F": 2
             },
             "shards_total": 1,
             "shards": {
@@ -1086,13 +1083,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 07:23:51",
+          "ts": "2027-01-02 11:03:56",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1171,9 +1169,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:42:20",
+          "ts": "2027-01-02 11:04:10",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/users/veter",
           "detail": {
             "forged": 0,
             "used_today": 3,
@@ -1181,39 +1179,37 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 07:24:02",
+          "ts": "2027-01-02 11:04:09",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
               "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:42:19",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "ts": "2027-01-02 11:03:20",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176811226620324/pages/11",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 1,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 07:23:06",
+          "ts": "2027-01-02 11:03:33",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
               "forge_split",
               "add_bookmark"
             ],
@@ -1221,8 +1217,8 @@
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 10,
-              "subscribe_team": 1,
+              "contest_votes": 5,
+              "subscribe_team": 0,
               "forge_split": 1,
               "add_bookmark": 1
             },
@@ -1358,22 +1354,22 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:53",
+        "ts": "2027-01-02 11:03:20",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176811226620324/pages/11",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "quanzhi-fashi",
+          "chapters": 1,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
         "slug": "veter",
         "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
         "level": 2,
-        "coins": 5385,
-        "cards_total": 3,
+        "coins": 5460,
+        "cards_total": 4,
         "drops_today": 1,
         "quests_checked_date": "2027-01-02",
         "last_ip": "77.111.244.37",
@@ -1749,9 +1745,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:44:25",
+          "ts": "2027-01-02 11:04:13",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -1781,13 +1777,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 07:23:52",
+          "ts": "2027-01-02 11:03:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1866,9 +1863,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:42:17",
+          "ts": "2027-01-02 11:04:12",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/users/forge99",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1876,49 +1873,45 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 07:24:05",
+          "ts": "2027-01-02 11:04:11",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:42:16",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "ts": "2027-01-02 11:03:22",
+          "ok": false,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/10",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "quanzhi-fashi",
+            "chapters": 0,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 07:23:08",
+          "ts": "2027-01-02 11:03:34",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 10,
-              "subscribe_team": 1,
-              "forge_split": 1,
+              "contest_votes": 5,
+              "subscribe_team": 0,
+              "forge_split": 0,
               "add_bookmark": 1
             },
             "counts": {
@@ -2044,14 +2037,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:55",
+        "ts": "2027-01-02 11:03:22",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/10",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "quanzhi-fashi",
+          "chapters": 0,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -2398,9 +2391,9 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 10:44:25",
+          "ts": "2027-01-02 11:04:12",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
@@ -2430,13 +2423,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-02 07:23:53",
+          "ts": "2027-01-02 11:03:58",
           "ok": true,
-          "url": "https://senkuro.com/manga/martial-god-asura",
+          "url": "https://senkuro.com/manga/kaiju-yizuo-shan",
           "detail": {
-            "count": 7,
+            "count": 8,
             "slugs": [
               "god-of-martial-arts",
+              "kaiju-yizuo-shan",
               "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
@@ -2552,9 +2546,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:42:18",
+          "ts": "2027-01-02 11:04:11",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -2562,49 +2556,45 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 07:24:07",
+          "ts": "2027-01-02 11:04:10",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active_executed": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:42:17",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "ts": "2027-01-02 11:03:23",
+          "ok": false,
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "god-of-martial-arts",
+            "chapters": 0,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 07:23:03",
+          "ts": "2027-01-02 11:03:36",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
             "active": [
               "rate_titles",
               "contest_votes",
-              "subscribe_team",
-              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 10,
-              "subscribe_team": 1,
-              "forge_split": 1,
+              "contest_votes": 5,
+              "subscribe_team": 0,
+              "forge_split": 0,
               "add_bookmark": 1
             },
             "counts": {
@@ -2730,14 +2720,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:52",
+        "ts": "2027-01-02 11:03:23",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "god-of-martial-arts",
+          "chapters": 0,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
