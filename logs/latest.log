@@ -4123,3 +4123,17 @@
 [2027-01-02 11:26:08] [INFO] [acc_7] (macler) Lv.2 | Coins: 5425 | Cards: 5 (S:0 A:0 B:0 C:2 D:2 F:1) | Shards: 3
 [2027-01-02 11:26:10] [INFO] [acc_6] Collected card drop (2-stage verified)!
 [2027-01-02 11:26:10] [INFO] [acc_6] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=2/4).
+[2027-01-02 11:26:13] [INFO] [acc_6] Forged 3xF upgrade via GraphQL (left=8).
+[2027-01-02 11:26:14] [INFO] [acc_3] Collected card drop (2-stage verified)!
+[2027-01-02 11:26:14] [INFO] [acc_3] Farming cycle done (title=trong-sinh-do-thi-tu-tien, chapters=15, drop_clicked=True, drops_today=2/5).
+[2027-01-02 11:26:15] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 6 (S:0 A:0 B:2 C:1 D:2 F:1)
+[2027-01-02 11:26:17] [INFO] [acc_6] Forged 3xD upgrade via GraphQL (left=7).
+[2027-01-02 11:26:17] [INFO] [acc_8] Collected card drop (2-stage verified)!
+[2027-01-02 11:26:17] [INFO] [acc_8] Farming cycle done (title=quanzhi-fashi, chapters=15, drop_clicked=True, drops_today=2/4).
+[2027-01-02 11:26:17] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5458 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
+[2027-01-02 11:26:20] [INFO] [acc_8] Forged 3xF upgrade via GraphQL (left=8).
+[2027-01-02 11:26:21] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5846 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
+[2027-01-02 11:27:17] [INFO] [acc_5] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/4).
+[2027-01-02 11:27:18] [INFO] [acc_2] Farming cycle done (title=god-of-martial-arts, chapters=7, drop_clicked=False, drops_today=1/5).
+[2027-01-02 11:27:19] [INFO] [acc_5] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 11:27:20] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).

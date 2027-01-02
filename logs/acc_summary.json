@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 11:26:10",
+  "updated_at": "2027-01-02 11:27:21",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -368,21 +368,21 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:04:08",
+          "ts": "2027-01-02 11:26:15",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 2,
             "coins": 5534,
-            "cards_total": 5,
+            "cards_total": 6,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 2,
-              "C": 0,
+              "C": 1,
               "D": 2,
               "F": 1
             },
@@ -486,9 +486,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:04:07",
+          "ts": "2027-01-02 11:26:15",
           "ok": true,
-          "url": "https://senkuro.com/users/vortex",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
           "detail": {
             "forged": 0,
             "used_today": 2,
@@ -508,14 +508,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:03:20",
-          "ok": false,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176810740081060/pages/11",
+          "ts": "2027-01-02 11:26:14",
+          "ok": true,
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798236885377/pages/12",
           "detail": {
-            "title": "quanzhi-fashi",
-            "chapters": 0,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "trong-sinh-do-thi-tu-tien",
+            "chapters": 15,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -684,10 +684,10 @@
         "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
         "level": 2,
         "coins": 5534,
-        "cards_total": 5,
-        "drops_today": 1,
+        "cards_total": 6,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.244.209",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
@@ -848,9 +848,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 07:42:19",
+          "ts": "2027-01-02 11:27:20",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/settings/cards",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -872,13 +872,13 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 07:42:18",
-          "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "ts": "2027-01-02 11:27:18",
+          "ok": false,
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 2,
-            "drop_clicked": true,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
+            "drop_clicked": false,
             "drops_today": 1
           }
         },
@@ -1026,14 +1026,14 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 07:22:53",
+        "ts": "2027-01-02 11:27:18",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873665220108719/pages/7",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "ni-tian-xie-shen",
-          "chapters": 13,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
-          "drops_today": 0
+          "drops_today": 1
         }
       },
       "meta": {
@@ -1533,7 +1533,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 10:42:56",
+          "ts": "2027-01-02 11:27:20",
           "ok": true,
           "url": "https://senkuro.com/settings/cards",
           "detail": {
@@ -1557,12 +1557,12 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 10:42:53",
+          "ts": "2027-01-02 11:27:17",
           "ok": false,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
           "detail": {
-            "title": "spare-me-great-lord",
-            "chapters": 4,
+            "title": "god-of-martial-arts",
+            "chapters": 7,
             "drop_clicked": false,
             "drops_today": 1
           }
@@ -1720,12 +1720,12 @@
         }
       },
       "last_error": {
-        "ts": "2027-01-02 10:42:53",
+        "ts": "2027-01-02 11:27:17",
         "step": "farm_drop",
-        "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004807423091101/pages/4",
+        "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160809864971820/pages/23",
         "detail": {
-          "title": "spare-me-great-lord",
-          "chapters": 4,
+          "title": "god-of-martial-arts",
+          "chapters": 7,
           "drop_clicked": false,
           "drops_today": 1
         }
@@ -1738,30 +1738,30 @@
         "cards_total": 6,
         "drops_today": 1,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.126",
+        "last_ip": "77.111.244.209",
         "session_ok": true
       }
     },
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:04:13",
+          "ts": "2027-01-02 11:26:17",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
             "level": 2,
             "coins": 5458,
-            "cards_total": 5,
+            "cards_total": 2,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
-              "C": 1,
-              "D": 2,
-              "F": 2
+              "C": 2,
+              "D": 0,
+              "F": 0
             },
             "shards_total": 2,
             "shards": {
@@ -1863,13 +1863,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:04:12",
+          "ts": "2027-01-02 11:26:17",
           "ok": true,
-          "url": "https://senkuro.com/users/forge99",
+          "url": "https://senkuro.com/manga/trong-sinh-do-thi-tu-tien/chapters/74594798622761345/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 1,
-            "available": 9
+            "forged": 2,
+            "used_today": 3,
+            "available": 7
           }
         },
         "quests_done": {
@@ -2052,10 +2052,10 @@
         "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
         "level": 2,
         "coins": 5458,
-        "cards_total": 5,
-        "drops_today": 1,
+        "cards_total": 2,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.10",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
@@ -2391,23 +2391,23 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:04:12",
+          "ts": "2027-01-02 11:26:21",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/1",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
             "level": 2,
             "coins": 5846,
-            "cards_total": 4,
+            "cards_total": 3,
             "cards": {
               "R": 0,
               "S": 0,
               "A": 0,
               "B": 0,
               "C": 1,
-              "D": 1,
-              "F": 2
+              "D": 2,
+              "F": 0
             },
             "shards_total": 2,
             "shards": {
@@ -2546,13 +2546,13 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 11:04:11",
+          "ts": "2027-01-02 11:26:20",
           "ok": true,
-          "url": "https://senkuro.com/users/natervibe",
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/1",
           "detail": {
-            "forged": 0,
-            "used_today": 1,
-            "available": 9
+            "forged": 1,
+            "used_today": 2,
+            "available": 8
           }
         },
         "quests_done": {
@@ -2568,14 +2568,14 @@
           }
         },
         "farm_drop": {
-          "ts": "2027-01-02 11:03:23",
-          "ok": false,
-          "url": "https://senkuro.com/manga/god-of-martial-arts/chapters/133160591526282796/pages/24",
+          "ts": "2027-01-02 11:26:17",
+          "ok": true,
+          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176814363959716/pages/11",
           "detail": {
-            "title": "god-of-martial-arts",
-            "chapters": 0,
-            "drop_clicked": false,
-            "drops_today": 1
+            "title": "quanzhi-fashi",
+            "chapters": 15,
+            "drop_clicked": true,
+            "drops_today": 2
           }
         },
         "quests_modal": {
@@ -2735,10 +2735,10 @@
         "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
         "level": 2,
         "coins": 5846,
-        "cards_total": 4,
-        "drops_today": 1,
+        "cards_total": 3,
+        "drops_today": 2,
         "quests_checked_date": "2027-01-02",
-        "last_ip": "77.111.246.25",
+        "last_ip": "77.111.246.19",
         "session_ok": true
       }
     }
