@@ -150,7 +150,7 @@
     },
     "subscribe_team": 1,
     "rate_titles": 10,
-    "contest_votes": 20,
+    "contest_votes": 25,
     "forge_split": 1,
     "add_bookmark": 3
   },
@@ -162,6 +162,6 @@
     "Объединить карты 3 раза",
     "Объединить карты 9 раз"
   ],
-  "updated_at": "2027-01-02 14:10:30",
+  "updated_at": "2027-01-02 14:11:56",
   "version": "3.13"
 }

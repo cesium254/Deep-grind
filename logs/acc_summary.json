@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 14:10:32",
+  "updated_at": "2027-01-02 14:11:58",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -369,7 +369,7 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:53",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -488,7 +488,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:52",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -498,7 +498,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 14:10:30",
+          "ts": "2027-01-02 14:11:52",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -521,7 +521,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 14:10:02",
+          "ts": "2027-01-02 14:11:26",
           "ok": true,
           "url": "https://senkuro.com/users/vortex",
           "detail": {
@@ -1053,7 +1053,7 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:58",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1172,7 +1172,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:57",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1182,7 +1182,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 14:10:30",
+          "ts": "2027-01-02 14:11:56",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1205,7 +1205,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 14:10:02",
+          "ts": "2027-01-02 14:11:27",
           "ok": true,
           "url": "https://senkuro.com/users/veter",
           "detail": {
@@ -1746,7 +1746,7 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:54",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1865,7 +1865,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:53",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1875,7 +1875,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 14:10:30",
+          "ts": "2027-01-02 14:11:53",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -1898,7 +1898,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 14:10:01",
+          "ts": "2027-01-02 14:11:26",
           "ok": true,
           "url": "https://senkuro.com/users/forge99",
           "detail": {
@@ -2393,7 +2393,7 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 14:10:32",
+          "ts": "2027-01-02 14:11:49",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2549,7 +2549,7 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-02 14:10:31",
+          "ts": "2027-01-02 14:11:49",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2559,7 +2559,7 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-02 14:10:30",
+          "ts": "2027-01-02 14:11:48",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
@@ -2582,7 +2582,7 @@
           }
         },
         "quests_modal": {
-          "ts": "2027-01-02 14:10:03",
+          "ts": "2027-01-02 14:11:25",
           "ok": true,
           "url": "https://senkuro.com/users/natervibe",
           "detail": {
