@@ -1,18 +1,18 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 07:42:22",
+  "updated_at": "2027-01-02 10:23:59",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:22:11",
+          "ts": "2027-01-02 10:23:58",
           "ok": true,
-          "url": "https://senkuro.com/users/longer",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 5247,
+            "coins": 5366,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1386,14 +1386,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:22:19",
+          "ts": "2027-01-02 10:23:59",
           "ok": true,
-          "url": "https://senkuro.com/users/sunni",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-            "level": 1,
-            "coins": 5313,
+            "level": 2,
+            "coins": 5432,
             "cards_total": 6,
             "cards": {
               "R": 0,

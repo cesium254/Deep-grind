@@ -4043,3 +4043,6 @@
 [2027-01-02 07:42:22] [INFO] [acc_7] (macler) Lv.2 | Coins: 5388 | Cards: 4 (S:0 A:0 B:0 C:2 D:2 F:0) | Shards: 3
 [2027-01-02 07:42:55] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 [2027-01-02 08:30:13] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+[2027-01-02 10:23:52] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4', 'acc_5']
+[2027-01-02 10:23:58] [INFO] [acc_4] (longer) Lv.1 | Coins: 5366 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 4
+[2027-01-02 10:23:59] [INFO] [acc_5] (sunni) Lv.2 | Coins: 5432 | Cards: 6 (S:0 A:0 B:0 C:2 D:2 F:2) | Shards: 2
