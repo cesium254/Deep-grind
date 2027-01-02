@@ -4246,3 +4246,12 @@
 [2027-01-02 14:11:53] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 6 (S:0 A:0 B:2 C:1 D:2 F:1)
 [2027-01-02 14:11:54] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5533 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
 [2027-01-02 14:11:58] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2) | Shards: 1
+[2027-01-02 14:12:30] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_6', 'acc_8']
+[2027-01-02 14:12:50] [INFO] [acc_1] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:12:51] [INFO] [acc_1] (veter) Lv.2 | Coins: 5554 | Cards: 5 (S:0 A:0 B:2 C:0 D:1 F:2) | Shards: 1
+[2027-01-02 14:12:52] [INFO] [acc_3] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:12:52] [INFO] [acc_6] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:12:53] [INFO] [acc_8] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 5, 'add_bookmark': 1}
+[2027-01-02 14:12:53] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 6 (S:0 A:0 B:2 C:1 D:2 F:1)
+[2027-01-02 14:12:54] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5533 | Cards: 2 (S:0 A:0 B:0 C:2 D:0 F:0) | Shards: 2
+[2027-01-02 14:12:54] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5846 | Cards: 3 (S:0 A:0 B:0 C:1 D:2 F:0) | Shards: 2
