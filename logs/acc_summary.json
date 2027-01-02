@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 15:06:41",
+  "updated_at": "2027-01-02 15:07:26",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -696,14 +696,14 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:51:15",
+          "ts": "2027-01-02 15:07:25",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176809246908836/pages/1",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
-            "level": 1,
-            "coins": 5377,
+            "level": 2,
+            "coins": 5414,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -1380,14 +1380,14 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 11:47:49",
+          "ts": "2027-01-02 15:07:26",
           "ok": true,
-          "url": "https://senkuro.com/manga/quanzhi-fashi/chapters/55176818424045988/pages/2",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 2,
-            "coins": 5432,
+            "coins": 5469,
             "cards_total": 1,
             "cards": {
               "R": 0,

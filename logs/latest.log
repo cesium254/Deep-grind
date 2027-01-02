@@ -4278,3 +4278,6 @@
 [2027-01-02 15:06:39] [INFO] [acc_3] Farming cycle done (title=wo-meizou-suiji-yige-xinziye, chapters=5, drop_clicked=False, drops_today=2/5).
 [2027-01-02 15:06:40] [INFO] [acc_6] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 15:06:41] [INFO] [acc_3] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 15:07:14] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_5']
+[2027-01-02 15:07:25] [INFO] [acc_2] (sadly) Lv.2 | Coins: 5414 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 3
+[2027-01-02 15:07:26] [INFO] [acc_5] (sunni) Lv.2 | Coins: 5469 | Cards: 1 (S:0 A:0 B:1 C:0 D:0 F:0) | Shards: 2
