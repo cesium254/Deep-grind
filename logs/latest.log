@@ -4329,3 +4329,5 @@
 [2027-01-02 18:46:54] [INFO] [acc_8] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 18:46:55] [INFO] [acc_7] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 18:46:55] [INFO] [acc_1] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
+[2027-01-02 18:47:29] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_2', 'acc_3', 'acc_4', 'acc_5', 'acc_6']
+[2027-01-02 18:47:44] [INFO] [acc_2] Opera VPN ready (EU #2) on :18083 -> IP 77.111.244.209
