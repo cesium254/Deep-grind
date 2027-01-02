@@ -1,6 +1,6 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 10:43:34",
+  "updated_at": "2027-01-02 10:44:25",
   "accounts": {
     "acc_4": {
       "steps": {
@@ -368,9 +368,9 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:19",
+          "ts": "2027-01-02 10:44:22",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
@@ -1054,14 +1054,14 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:20",
+          "ts": "2027-01-02 10:44:23",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
             "level": 2,
-            "coins": 5385,
+            "coins": 5460,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -1749,9 +1749,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:17",
+          "ts": "2027-01-02 10:44:25",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -2398,9 +2398,9 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:42:18",
+          "ts": "2027-01-02 10:44:25",
           "ok": true,
-          "url": "https://senkuro.com/manga/spare-me-great-lord/chapters/79004808278729117/pages/6",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",

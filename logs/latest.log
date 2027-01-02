@@ -4056,3 +4056,8 @@
 [2027-01-02 10:43:13] [INFO] [acc_4] Growing MANHUA bookmarks (7 -> 8)...
 [2027-01-02 10:43:19] [INFO] [acc_4] Added MANHUA bookmark: kaiju-yizuo-shan
 [2027-01-02 10:43:34] [INFO] [acc_4] (longer) Lv.1 | Coins: 5366 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 4
+[2027-01-02 10:44:07] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_3', 'acc_4', 'acc_6', 'acc_8']
+[2027-01-02 10:44:22] [INFO] [acc_3] (vortex) Lv.2 | Coins: 5534 | Cards: 5 (S:0 A:0 B:2 C:0 D:2 F:1)
+[2027-01-02 10:44:23] [INFO] [acc_1] (veter) Lv.2 | Coins: 5460 | Cards: 3 (S:0 A:0 B:2 C:0 D:1 F:0) | Shards: 1
+[2027-01-02 10:44:25] [INFO] [acc_6] (forge99) Lv.2 | Coins: 5458 | Cards: 5 (S:0 A:0 B:0 C:1 D:2 F:2) | Shards: 2
+[2027-01-02 10:44:25] [INFO] [acc_8] (natervibe) Lv.2 | Coins: 5846 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 2
