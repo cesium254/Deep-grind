@@ -4139,3 +4139,4 @@
 [2027-01-02 11:27:20] [INFO] [acc_2] Checked /settings/cards ('Выпало'): ts=clear(>=3h).
 [2027-01-02 11:27:53] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_4']
 [2027-01-02 11:28:18] [INFO] [acc_4] Opera VPN ready (AM #1) on :18085 -> IP 77.111.246.21
+[2027-01-02 11:37:01] [INFO] [acc_4] Autoscroll quanzhi-fashi: 8/25 chapters...
