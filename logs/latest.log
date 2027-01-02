@@ -4021,3 +4021,4 @@
 [2027-01-02 07:24:18] [INFO] [acc_2] Forged 3xF upgrade via GraphQL (left=9).
 [2027-01-02 07:24:18] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5258 | Cards: 4 (S:0 A:0 B:0 C:1 D:2 F:1) | Shards: 3
 [2027-01-02 07:24:19] [INFO] [acc_7] (macler) Lv.1 | Coins: 5269 | Cards: 5 (S:0 A:0 B:0 C:2 D:1 F:2) | Shards: 3
+[2027-01-02 07:24:53] [INFO] Phase 2 (Parallel work, workers=8, sunday=False): ['acc_1', 'acc_2', 'acc_3', 'acc_6', 'acc_7', 'acc_8']
