@@ -1,11 +1,11 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-01 21:13:51",
+  "updated_at": "2027-01-02 07:03:54",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 20:54:43",
+          "ts": "2027-01-02 07:03:54",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -364,14 +364,14 @@
     "acc_3": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:24:21",
+          "ts": "2027-01-02 07:03:53",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "vortex",
             "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
             "level": 1,
-            "coins": 5041,
+            "coins": 5219,
             "cards_total": 3,
             "cards": {
               "R": 0,
@@ -686,9 +686,9 @@
     "acc_2": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:12:14",
+          "ts": "2027-01-02 07:03:51",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "sadly",
             "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
@@ -1036,9 +1036,9 @@
     "acc_1": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:24:20",
+          "ts": "2027-01-02 07:03:50",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "veter",
             "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
@@ -1358,7 +1358,7 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 20:54:50",
+          "ts": "2027-01-02 07:03:53",
           "ok": true,
           "url": "https://senkuro.com/",
           "detail": {
@@ -1717,9 +1717,9 @@
     "acc_6": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:24:17",
+          "ts": "2027-01-02 07:03:52",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "forge99",
             "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
@@ -2030,9 +2030,9 @@
     "acc_7": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:24:15",
+          "ts": "2027-01-02 07:03:54",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "macler",
             "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
@@ -2352,9 +2352,9 @@
     "acc_8": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-01 18:24:15",
+          "ts": "2027-01-02 07:03:50",
           "ok": true,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463990997410204/pages/4",
+          "url": "https://senkuro.com/",
           "detail": {
             "slug": "natervibe",
             "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
