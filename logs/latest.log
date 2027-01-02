@@ -4156,3 +4156,4 @@
 [2027-01-02 11:51:11] [INFO] [acc_2] Farming cycle done (title=quanzhi-fashi, chapters=8, drop_clicked=True, drops_today=2/5).
 [2027-01-02 11:51:15] [INFO] [acc_2] Forged 3xD upgrade via GraphQL (left=8).
 [2027-01-02 11:51:15] [INFO] [acc_2] (sadly) Lv.1 | Coins: 5377 | Cards: 4 (S:0 A:0 B:0 C:2 D:0 F:2) | Shards: 3
+[2027-01-02 12:35:49] [WARN] Telegram poll_commands error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
