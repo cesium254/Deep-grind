@@ -41,7 +41,7 @@
       "title_cooldowns": {},
       "last_active_ts": 1798880652.2805653,
       "user_id": "VVNFUjoyNjQwMzEzNDQ4Nzc2NTE0OTA",
-      "last_ip": "77.111.246.25",
+      "last_ip": "77.111.246.19",
       "last_sync_ts": 1798880652.2805634,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
@@ -66,6 +66,7 @@
       "forge_crafts_today": 1,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "kaiju-yizuo-shan",
         "god-of-martial-arts",
         "spare-me-great-lord",
         "martial-god-asura",
@@ -100,7 +101,7 @@
       "title_cooldowns": {},
       "last_active_ts": 1798879376.772706,
       "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
-      "last_ip": "77.111.246.126",
+      "last_ip": "77.111.244.209",
       "last_sync_ts": 1798878239.7750137,
       "next_retry_ts": 1798879975.8387926,
       "needs_live_reconcile": false,
@@ -125,13 +126,13 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "spare-me-great-lord",
         "martial-god-asura",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "god-of-martial-arts",
-        "spare-me-great-lord"
+        "god-of-martial-arts"
       ]
     },
     "acc_4": {
@@ -197,7 +198,7 @@
     "acc_7": {
       "slug": "macler",
       "level": 2,
-      "coins": 5388,
+      "coins": 5425,
       "cards": {
         "R": 0,
         "S": 0,
@@ -205,10 +206,10 @@
         "B": 0,
         "C": 2,
         "D": 2,
-        "F": 0
+        "F": 1
       },
-      "last_drop_ts": 1798868537.2620661,
-      "drops_today": 1,
+      "last_drop_ts": 1798881967.549876,
+      "drops_today": 2,
       "drops_target": 5,
       "drops_date": "2027-01-02",
       "forge_used_today": 1,
@@ -217,10 +218,10 @@
       "contest_retry_ts": 0.0,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798868542.1117885,
+      "last_active_ts": 1798881968.639345,
       "user_id": "VVNFUjoyNjQwMzA5NzQ3NzIyNjY1MzA",
-      "last_ip": "77.111.246.26",
-      "last_sync_ts": 1798868542.111787,
+      "last_ip": "77.111.246.22",
+      "last_sync_ts": 1798881968.6393442,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -244,12 +245,12 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "spare-me-great-lord",
         "god-of-martial-arts",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
-        "quanzhi-fashi",
-        "spare-me-great-lord"
+        "quanzhi-fashi"
       ]
     },
     "acc_3": {
@@ -277,7 +278,7 @@
       "title_cooldowns": {},
       "last_active_ts": 1798880648.4214144,
       "user_id": "VVNFUjoyNjQwMjkxNTIzMzA0MDEzMTQ",
-      "last_ip": "77.111.244.209",
+      "last_ip": "77.111.246.126",
       "last_sync_ts": 1798880648.421412,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
@@ -302,6 +303,7 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 0,
       "cached_bookmarks": [
+        "martial-god-asura",
         "quanzhi-fashi",
         "spare-me-great-lord",
         "god-of-martial-arts",
@@ -313,18 +315,18 @@
     "acc_1": {
       "slug": "veter",
       "level": 2,
-      "coins": 5460,
+      "coins": 5554,
       "cards": {
         "R": 0,
         "S": 0,
         "A": 0,
         "B": 2,
         "C": 0,
-        "D": 0,
+        "D": 1,
         "F": 2
       },
-      "last_drop_ts": 1798868539.0713296,
-      "drops_today": 1,
+      "last_drop_ts": 1798881903.5344791,
+      "drops_today": 2,
       "drops_target": 4,
       "drops_date": "2027-01-02",
       "forge_used_today": 3,
@@ -333,10 +335,10 @@
       "contest_retry_ts": 1798891543.9109905,
       "sunday_pack_date": "",
       "title_cooldowns": {},
-      "last_active_ts": 1798880650.7599063,
+      "last_active_ts": 1798881905.8753612,
       "user_id": "VVNFUjoyNjQwMjgxMzYxMzQ0MjgxOTQ",
       "last_ip": "77.111.244.37",
-      "last_sync_ts": 1798880650.7599049,
+      "last_sync_ts": 1798881905.87536,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -362,6 +364,7 @@
       "forge_crafts_today": 0,
       "toolbar_miss_counts": {},
       "cached_bookmarks": [
+        "martial-god-asura",
         "quanzhi-fashi",
         "spare-me-great-lord",
         "god-of-martial-arts",
@@ -396,7 +399,7 @@
       "last_active_ts": 1798868540.1234167,
       "user_id": "VVNFUjoyNjQwMjg3NDI5NDk1NTM2OTg",
       "last_ip": "77.111.244.210",
-      "last_sync_ts": 1798868540.1234145,
+      "last_sync_ts": 1798880897.023474,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
       "quest_actions_today": {
@@ -420,13 +423,13 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "spare-me-great-lord",
         "martial-god-asura",
         "ni-tian-xie-shen",
         "wo-meizou-suiji-yige-xinziye",
         "trong-sinh-do-thi-tu-tien",
         "quanzhi-fashi",
-        "god-of-martial-arts",
-        "spare-me-great-lord"
+        "god-of-martial-arts"
       ]
     },
     "acc_6": {
@@ -454,7 +457,7 @@
       "title_cooldowns": {},
       "last_active_ts": 1798880653.0220342,
       "user_id": "VVNFUjoyNjQwMzA1NjE5MDE3NTc5ODY",
-      "last_ip": "77.111.246.10",
+      "last_ip": "77.111.246.14",
       "last_sync_ts": 1798880653.022033,
       "next_retry_ts": 0.0,
       "needs_live_reconcile": false,
@@ -479,6 +482,7 @@
       "toolbar_miss_counts": {},
       "forge_crafts_today": 1,
       "cached_bookmarks": [
+        "martial-god-asura",
         "quanzhi-fashi",
         "spare-me-great-lord",
         "god-of-martial-arts",
