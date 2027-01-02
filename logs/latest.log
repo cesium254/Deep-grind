@@ -3938,3 +3938,24 @@
 [2027-01-02 07:16:37] [INFO] [acc_6] Autoscroll ni-tian-xie-shen: 8/25 chapters...
 [2027-01-02 07:16:37] [INFO] [acc_4] Autoscroll ni-tian-xie-shen: 8/25 chapters...
 [2027-01-02 07:16:37] [INFO] [acc_7] Autoscroll ni-tian-xie-shen: 8/25 chapters...
+[2027-01-02 07:21:03] [INFO] [acc_4] Collected card drop (2-stage verified)!
+[2027-01-02 07:21:03] [INFO] [acc_4] Farming cycle done (title=ni-tian-xie-shen, chapters=11, drop_clicked=True, drops_today=1/5).
+[2027-01-02 07:21:03] [INFO] [acc_5] Collected card drop (2-stage verified)!
+[2027-01-02 07:21:03] [INFO] [acc_5] Farming cycle done (title=ni-tian-xie-shen, chapters=11, drop_clicked=True, drops_today=1/4).
+[2027-01-02 07:21:10] [INFO] [acc_4] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:21:12] [INFO] [acc_5] Quests parsed (D=6, W=7, M=5) | Plan today: {'rate_titles': 3, 'contest_votes': 10, 'subscribe_team': 1, 'forge_split': 1, 'add_bookmark': 1}
+[2027-01-02 07:21:17] [INFO] [acc_4] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:21:19] [INFO] [acc_5] Quest done: subscribe/unsubscribe unnamed_manga.
+[2027-01-02 07:21:26] [INFO] [acc_4] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:21:26] [INFO] [acc_5] Quest done: rate=True, share=False on 2 titles.
+[2027-01-02 07:21:44] [INFO] [acc_4] Contest empty after 7 votes; will retry with next 3h farm cycle.
+[2027-01-02 07:21:45] [INFO] [acc_4] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:21:48] [INFO] [acc_4] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-02 07:21:53] [INFO] [acc_5] Quest done: voted 10 times in card contest.
+[2027-01-02 07:21:54] [INFO] [acc_5] Split 1xD card via GraphQL for quest.
+[2027-01-02 07:21:55] [INFO] [acc_4] Added MANHUA bookmark: martial-god-asura
+[2027-01-02 07:21:57] [INFO] [acc_5] Growing MANHUA bookmarks (6 -> 7)...
+[2027-01-02 07:22:04] [INFO] [acc_5] Added MANHUA bookmark: martial-god-asura
+[2027-01-02 07:22:09] [INFO] [acc_4] Forged 3xF upgrade via GraphQL (left=9).
+[2027-01-02 07:22:11] [INFO] [acc_4] (longer) Lv.1 | Coins: 5247 | Cards: 4 (S:0 A:0 B:0 C:1 D:1 F:2) | Shards: 4
+[2027-01-02 07:22:19] [INFO] [acc_5] (sunni) Lv.1 | Coins: 5313 | Cards: 6 (S:0 A:0 B:0 C:2 D:2 F:2) | Shards: 2

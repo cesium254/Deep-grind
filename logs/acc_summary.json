@@ -1,18 +1,18 @@
 {
   "version": "3.13",
-  "updated_at": "2027-01-02 07:03:54",
+  "updated_at": "2027-01-02 07:22:19",
   "accounts": {
     "acc_4": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:54",
+          "ts": "2027-01-02 07:22:11",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
             "slug": "longer",
             "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
             "level": 1,
-            "coins": 5051,
+            "coins": 5247,
             "cards_total": 4,
             "cards": {
               "R": 0,
@@ -37,13 +37,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:06:05",
+          "ts": "2027-01-02 07:21:55",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -158,53 +159,59 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 21:13:39",
+          "ts": "2027-01-02 07:22:10",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/users/longer",
           "detail": {
-            "forged": 0,
-            "used_today": 0,
-            "available": 10
+            "forged": 1,
+            "used_today": 1,
+            "available": 9
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:06:18",
+          "ts": "2027-01-02 07:22:06",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 21:13:37",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
+          "ts": "2027-01-02 07:21:03",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873596198642095/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 11,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:05:46",
+          "ts": "2027-01-02 07:21:10",
           "ok": true,
           "url": "https://senkuro.com/users/longer",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -353,11 +360,11 @@
         "slug": "longer",
         "user_id": "VVNFUjoyNjQwMjk0OTk5NTQzMTY4MzQ",
         "level": 1,
-        "coins": 5051,
+        "coins": 5247,
         "cards_total": 4,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.27",
+        "drops_today": 1,
+        "quests_checked_date": "2027-01-02",
+        "last_ip": "77.111.246.14",
         "session_ok": true
       }
     },
@@ -1358,15 +1365,15 @@
     "acc_5": {
       "steps": {
         "profile_sync": {
-          "ts": "2027-01-02 07:03:53",
+          "ts": "2027-01-02 07:22:19",
           "ok": true,
-          "url": "https://senkuro.com/",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "slug": "sunni",
             "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
             "level": 1,
-            "coins": 5117,
-            "cards_total": 4,
+            "coins": 5313,
+            "cards_total": 6,
             "cards": {
               "R": 0,
               "S": 0,
@@ -1374,7 +1381,7 @@
               "B": 0,
               "C": 2,
               "D": 2,
-              "F": 0
+              "F": 2
             },
             "shards_total": 2,
             "shards": {
@@ -1390,13 +1397,14 @@
           }
         },
         "bookmarks": {
-          "ts": "2027-01-01 14:06:03",
+          "ts": "2027-01-02 07:22:04",
           "ok": true,
-          "url": "https://senkuro.com/manga/god-of-martial-arts",
+          "url": "https://senkuro.com/manga/martial-god-asura",
           "detail": {
-            "count": 6,
+            "count": 7,
             "slugs": [
               "god-of-martial-arts",
+              "martial-god-asura",
               "ni-tian-xie-shen",
               "quanzhi-fashi",
               "spare-me-great-lord",
@@ -1511,9 +1519,9 @@
           }
         },
         "forge_craft": {
-          "ts": "2027-01-01 21:13:51",
+          "ts": "2027-01-02 07:22:18",
           "ok": true,
-          "url": "https://senkuro.com/settings/cards",
+          "url": "https://senkuro.com/users/sunni",
           "detail": {
             "forged": 0,
             "used_today": 1,
@@ -1521,43 +1529,49 @@
           }
         },
         "quests_done": {
-          "ts": "2027-01-01 14:06:17",
+          "ts": "2027-01-02 07:22:17",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active_executed": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ]
           }
         },
         "farm_drop": {
-          "ts": "2027-01-01 21:13:48",
-          "ok": false,
-          "url": "https://senkuro.com/manga/wo-meizou-suiji-yige-xinziye/chapters/56463992255701404/pages/2",
+          "ts": "2027-01-02 07:21:03",
+          "ok": true,
+          "url": "https://senkuro.com/manga/ni-tian-xie-shen/chapters/85873596198642095/pages/11",
           "detail": {
-            "title": "wo-meizou-suiji-yige-xinziye",
-            "chapters": 4,
-            "drop_clicked": false,
-            "drops_today": 2
+            "title": "ni-tian-xie-shen",
+            "chapters": 11,
+            "drop_clicked": true,
+            "drops_today": 1
           }
         },
         "quests_modal": {
-          "ts": "2027-01-01 14:05:45",
+          "ts": "2027-01-02 07:21:12",
           "ok": true,
           "url": "https://senkuro.com/users/sunni",
           "detail": {
             "active": [
               "rate_titles",
+              "contest_votes",
+              "subscribe_team",
+              "forge_split",
               "add_bookmark"
             ],
             "plan_today": {
               "share_titles": 0,
               "rate_titles": 3,
               "like_comments": 0,
-              "contest_votes": 0,
-              "subscribe_team": 0,
-              "forge_split": 0,
+              "contest_votes": 10,
+              "subscribe_team": 1,
+              "forge_split": 1,
               "add_bookmark": 1
             },
             "counts": {
@@ -1706,11 +1720,11 @@
         "slug": "sunni",
         "user_id": "VVNFUjoyNjQwMzAyMDg0MjI1OTQwODI",
         "level": 1,
-        "coins": 5117,
-        "cards_total": 4,
-        "drops_today": 2,
-        "quests_checked_date": "2027-01-01",
-        "last_ip": "77.111.246.10",
+        "coins": 5313,
+        "cards_total": 6,
+        "drops_today": 1,
+        "quests_checked_date": "2027-01-02",
+        "last_ip": "77.111.246.126",
         "session_ok": true
       }
     },
